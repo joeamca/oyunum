@@ -116,3 +116,8 @@ Not: Rekorlara herkes yazabildiği için hile yapılabilir. İleride sunucu tara
 - **Kadro:** 20 çalışan portreli (img/p). Yöneticiler (CTO/CFO/COO) kadrodan atanır, istasyonların şefleri kartın köşesinde görünür, sızıntı mini oyunundaki şüpheliler gerçek çalışanlardır, şirket içi olaylarda konuya göre ilgili çalışan konuşur. Bazı çalışanların birden çok görünümü var; her oyunda rastgele biri seçilir.
 - **Ajanlar:** Lara Veyra, Elara Solace, Bianca Rossi, Mei Lin, Zeynep Kılıç ve Yiğit Keskin portreli. Hangi ajanın geleceği ve hangi rakip için çalıştığı her oyunda rastgele.
 - **İşe alım ve köstebek:** "Başvuru" olayı: aday bazen gerçek bir yetenek, bazen kılık değiştirmiş ajan. Referans araştırması ajanı yakalar; doğrudan işe alınan ajan köstebek olur, rakibi güçlendirir ve birkaç yıl sonra yakalanır.
+
+## v0.10 — Diyalog ekranı ve daha rastgele olaylar
+- Olaylar görsel roman tarzı açılır: bulanık sahne arka planı, büyük karakter portresi, isim etiketli diyalog kutusu, daktilo efekti, dokununca ilerleme, "Atla" düğmesi, sonra seçenekler.
+- İstasyon şefleri ikonun köşesinde küçük rozet (telefonda taşma düzeltildi).
+- Rastgelelik: her olayın bekleme süresi 3-6 yıl arası rastgele, ağırlıklar her yıl oynar, 2029 sonrası %30 ihtimalle aynı yıl ikinci (farklı kategoride) bir olay, mini oyunlar sabit aralıkla değil rastgele gelir.
