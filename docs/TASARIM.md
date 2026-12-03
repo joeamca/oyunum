@@ -72,6 +72,16 @@ Kriz dolu bir piyasada nesilden nesile ayakta kalmaya çalışan bir aile teknol
 - **Alt menü (v0.5.1):** sekmeler ayrı ekranlara dönüştü. Ekranın altında telefon uygulaması gibi sabit bir menü var: Üretim (hat, danışman, hedefler, yönetim ayarları, hisse), Ürün, Pazar (rakipler, karşı istihbarat dosyası, ortaklıklar, hisse yapısı), Aile, Ağaçlar (seçici açar), Hedefler (hedefler, başarımlar, rekorlar, haberler). Yılı bitir düğmesi menünün hemen üstünde, her ekrandan erişilebilir.
 - Danışman, kâra katkısı olmayan bir darboğaz genişletmesini artık önermiyor.
 
+## v0.6 eğlence güncellemesi
+
+- **Mini oyunlar:** kalite kontrol (9 saniyede 6 çatlak çipi bul; yanlış dokunuş puan siler), lansman sunumu (3 tur, ibre yeşil alanda durdurulur, her tur daha hızlı ve dar; coşku lansman talebini ve inceleme puanını belirler), pazarlık (müşterinin 3 sabır hakkı, +%10/+%25/+%40 istekleri, kabul olasılığı istekle düşer). En geç iki yılda bir mini oyun gelir.
+- **Sosyal medya:** 13 komik ve güncel paylaşım (Başkan Rook, rakip CEO'lar, yayıncı, kripto meraklısı, hisse forumu, RGB sever, kutu açılışı, lise robotik takımı). Her yıl %55 ihtimalle gelir ve esprili cevaplar şansa bağlı olarak viral olur.
+- **Yetenek ağacı v2:** etkiler büyütüldü. Üç dalda "ya bu ya o" seçimi var: Karanlık fabrika / Mutlu fabrika, Uzun ömürlü tasarım / Deneysel çekirdek, Lobi ofisi / Hayran kulübü. Bazı teknolojilerin bedeli var (itibar kaybı, hatalı parti riski, sık soruşturma). Teknoloji açılınca kâr, üretim ve pazar payının önce/sonra değerleri gösterilir.
+- **Ajan garantisi:** ilk ajan, CEO bekârsa 2028'de mutlaka gelir.
+- **Darboğaz düzeltmesi:** talep üretimden azsa istasyonda darboğaz yazmaz, pazarda "Talep az" çıkar. Gerçek darboğaza "Fazla mesai" (bu yıl +%20) düğmesi gelir.
+- **Daha dramatik olaylar:** olay sıklığı arttı, olumsuz etkiler %25, olumlu talep ve fiyat etkileri %20 güçlendi.
+- **Arayüz:** Fredoka yazı tipi, oyun tarzı basmalı düğmeler, yeşil "Yılı bitir ▶", renkli arka plan, yıl sonunda kasadan uçan kâr ya da zarar, zarar edince sallanan üst çubuk, zıplayan menü simgeleri.
+
 ## Yol haritası
 
 1. Denge ayarı: kazanma oranı, olay sıklığı ve genişletme maliyetleri. Şu anki sayılar ilk tahmin.

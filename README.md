@@ -29,11 +29,13 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - **Ajanlar:** rakipler sana çekici ajanlar gönderir. Tanışma, evlenme teklifi, evden sızan bilgiler, maskenin düşmesi ve çift ajan seçeneği var.
 - **İflas:** kasa yıl sonunda eksideyse uyarı gelir. Ertesi yıl da eksideysen oyun biter.
 - **Puan ve rekorlar:** oyun sonunda puan alırsın, en iyi 10 skor saklanır.
+- **Mini oyunlar:** kalite kontrolde çatlak çipleri yakala, lansmanda ibreyi yeşilde durdur, pazarlıkta müşterinin sabrı bitmeden fiyatı yükselt.
+- **Sosyal medya:** Başkan, rakip CEO'lar ve yayıncılar hakkında paylaşım yapar. Esprili cevaplar viral olabilir ya da ters tepebilir.
 - Kararsız kalırsan Danışman Nermin'in önerisine tek tıkla uyabilirsin. Her şeyin açıklaması sağ üstteki **Rehber**'de.
 - Üç zorluk seviyesi var. Oyun tarayıcıya otomatik kaydedilir.
 
 ## Durum
 
-Prototip v0.5. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
+Prototip v0.6. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
 
 Bütün şirketler, kişiler ve ülkeler kurgusaldır. Olaylar gerçek gündemden esinlenir ama gerçek bir şirketi ya da kişiyi temsil etmez.

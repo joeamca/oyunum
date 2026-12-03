@@ -14,7 +14,7 @@
 <link rel="icon" type="image/png" href="icons/favicon-64.png">
 <title>Silikon Hanedanı</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Fredoka:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: oyunbaz, sıcak, herkesin anlayacağı kısa Türkçe
    IDEA: üretim hattı bir devre kartı; ürün ikonları istasyondan istasyona akar; olaylar konuşan karakterlerle gelen manşetler
@@ -229,6 +229,49 @@ details p,details li{font-size:15px;margin:6px 0}details ul{padding-left:20px;ma
 .nav2 button.nokta::after{content:"";position:absolute;top:6px;left:calc(50% + 9px);width:9px;height:9px;border-radius:50%;background:#ff5566;box-shadow:0 0 0 2px #0d0f14}
 .ekb{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}.ekb h2{margin:0;font-size:clamp(24px,3vw,34px);line-height:1.05}.ekb p{margin:0;color:var(--mut)}
 .ayir{border:0;border-top:1px solid var(--line);margin:24px 0}
+/* v0.6 eğlenceli oyun teması */
+[hidden]{display:none!important}
+:root{--h:"Fredoka","Chakra Petch",system-ui,sans-serif;--bg:light-dark(#eef2fb,#10121b);--panel:light-dark(#ffffff,#1a1d29);--line:light-dark(#dde3f0,#2c3142);--cu:light-dark(#f26b1d,#ff8a3d);--soft:light-dark(#f3f6fd,#151826)}
+h1,h2,h3,.num,.stat b,.ozet b,.skor,.harf,.ad,.grup{font-family:var(--h);letter-spacing:.2px}
+body{background:radial-gradient(1100px 600px at 8% -10%,light-dark(#ffe6cf,#2a1830),transparent 60%),radial-gradient(900px 500px at 110% 12%,light-dark(#d9f0ff,#12273a),transparent 60%),var(--bg);background-attachment:fixed}
+.top{background:linear-gradient(120deg,#1b1f3b,#2b1d45 55%,#43203a)}
+.stat{background:rgb(255 255 255/.08);border-radius:12px;padding:4px 10px}
+button{border-radius:12px}
+.ana{background:linear-gradient(180deg,#ff9a4d,#f2711c);border:0;color:#fff;box-shadow:0 4px 0 #b5520f;border-radius:14px}
+.ana:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #b5520f}
+#bitir{background:linear-gradient(180deg,#45e08f,#16a34a)!important;border:0!important;box-shadow:0 5px 0 #0f7a36;border-radius:16px;font-family:var(--h);font-size:20px;letter-spacing:.3px}
+#bitir::after{content:"  ▶"}
+#bitir:active{transform:translateY(4px);box-shadow:0 1px 0 #0f7a36}
+.secb{border-width:2px;border-radius:16px;box-shadow:0 3px 0 var(--line);transition:transform .12s,border-color .12s}
+.secb:hover:not(:disabled){transform:translateY(-2px);border-color:var(--cu)}
+.panel,.dan,.hd,.kart{border-radius:20px}
+.ist{border-radius:18px;border-width:2px}
+.ikn{border-radius:14px;background:linear-gradient(180deg,light-dark(#fff,#232838),light-dark(#edf1fa,#1a1e2b))}
+.dtag{animation:nab .8s ease-in-out infinite alternate}@keyframes nab{to{transform:scale(1.1)}}
+.dtag.az{background:#7c3aed;animation:none}
+#mbox{border-radius:24px;border-top-width:8px}
+.nav2 button[aria-current=page] svg{animation:zipla .45s}@keyframes zipla{40%{transform:translateY(-6px) scale(1.18)}}
+.ucan{position:fixed;z-index:40;font-family:var(--h);font-weight:700;font-size:24px;pointer-events:none;animation:ucus 1.5s ease-out forwards;text-shadow:0 2px 0 rgb(0 0 0/.3)}
+@keyframes ucus{to{transform:translateY(-70px) scale(1.2);opacity:0}}
+.sars{animation:sars .45s}@keyframes sars{20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+.mesai{border-color:#f2c94c!important}
+.kk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0}
+.kk button{aspect-ratio:1;padding:6px;min-height:0;display:grid;place-items:center;border-width:2px;border-radius:16px}
+.kk svg{width:100%;height:100%;max-width:58px}
+.kk .bulundu{background:color-mix(in srgb,#16a34a 22%,var(--panel));border-color:#16a34a;opacity:1}
+.kk .hata{background:color-mix(in srgb,#ff3b5c 20%,var(--panel));border-color:#ff3b5c;opacity:1}
+.sure{height:12px;border-radius:8px;background:var(--line);overflow:hidden;margin-top:8px}.sure i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#ff5566,#f2c94c,#45e08f)}
+.ibre{position:relative;height:54px;border-radius:16px;background:var(--soft);border:2px solid var(--line);overflow:hidden;margin:16px 0}
+.ibre .yesil{position:absolute;top:0;bottom:0;background:linear-gradient(180deg,#45e08f,#16a34a);opacity:.9;border-radius:10px}
+.ibre .ig{position:absolute;top:-2px;bottom:-2px;width:8px;margin-left:-4px;background:var(--ink);border-radius:4px;box-shadow:0 0 0 2px var(--panel)}
+.kalp{color:#ff3b5c;font-size:24px;letter-spacing:2px}
+.post{border:1px solid var(--line);border-radius:20px;padding:14px 16px;background:var(--soft);animation:gel .35s ease-out}
+.post .ph{display:flex;gap:10px;align-items:center}.post .ph b{display:block;font-family:var(--h);font-size:17px}.post .ph span{color:var(--mut);font-size:14px}
+.post .ph .tik{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#1d9bf0;color:#fff;font-size:11px;margin-left:4px;vertical-align:2px}
+.post p{font-size:18px;line-height:1.45;margin:10px 0}.post .st{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mut);font-size:14px}
+.yb2{display:inline-block;font-size:12px;border-radius:99px;padding:1px 8px;background:#7c3aed;color:#fff;margin-left:6px;vertical-align:2px}
+.dg.dis2{opacity:.45;border-style:dashed}
+.once{display:grid;grid-template-columns:1fr auto auto auto;gap:4px 10px;align-items:center;font-size:16px;margin:12px 0}.once b{font-family:var(--h);font-size:20px}.once .ok2{color:var(--ok)}.once .no2{color:var(--red)}
 @media(max-width:900px){
  .hat{flex-direction:column}
  .ist{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 12px;padding:12px}
@@ -311,9 +354,9 @@ const OZ={
 const OK=Object.keys(OZ);
 const ESOZ={varlikli:{ad:"Varlıklı aileden",a:"Düğünde kasaya para girer"},muhendis:{ad:"Mühendis",a:"Ar-Ge %20 daha verimli"},sosyal:{ad:"Geniş çevreli",a:"İtibar +8, itibar kazancı artar"},
  doktor:{ad:"Doktor",a:"Sağlık riskin azalır"},aileci:{ad:"Kalabalık aile ister",a:"Çocuk sahibi olma şansı artar"},sanatci:{ad:"Ünlü sanatçı",a:"Markan güçlenir, pazar payı +2 puan"}};
-const ZR={kolay:{ad:"Kolay",a:"Bol para, yumuşak krizler, anlayışlı kurul · puan ×0,7",para:150,kriz:.6,kurul:45,olay:.6,kurt:2},
- normal:{ad:"Normal",a:"Dengeli başlangıç · puan ×1",para:90,kriz:1,kurul:55,olay:.75,kurt:1},
- zor:{ad:"Zor",a:"Az para, sert krizler, titiz kurul · puan ×1,4",para:60,kriz:1.3,kurul:62,olay:.85,kurt:0}};
+const ZR={kolay:{ad:"Kolay",a:"Bol para, yumuşak krizler, anlayışlı kurul · puan ×0,7",para:150,kriz:.6,kurul:45,olay:.8,kurt:2},
+ normal:{ad:"Normal",a:"Dengeli başlangıç · puan ×1",para:90,kriz:1,kurul:55,olay:.9,kurt:1},
+ zor:{ad:"Zor",a:"Az para, sert krizler, titiz kurul · puan ×1,4",para:60,kriz:1.3,kurul:62,olay:.95,kurt:0}};
 const SEG={oyun:{ad:"Oyun kartı",a:"İstikrarlı pazar, orta büyüme",b:220,g:.03,f:3},yz:{ad:"Yapay zekâ çipi",a:"Hızlı büyür, pahalı satar, çok oynak",b:150,g:.07,f:4.2},mobil:{ad:"Mobil çip",a:"Dev pazar, düşük fiyat",b:300,g:.035,f:2.1}};
 const KON={eko:{ad:"Ekonomik",a:"Ucuz, çok satar",t:1.3,f:.78},ana:{ad:"Ana akım",a:"Dengeli",t:1,f:1},pre:{ad:"Premium",a:"Pahalı, itibar getirir",t:.75,f:1.4}};
 const OZL={hiz:{ad:"Hız",a:"Kalite +1"},verim:{ad:"Verimlilik",a:"Giderler %8 az"},guven:{ad:"Güvenilirlik",a:"Krizlerden %25 az etkilenir"}};
@@ -356,7 +399,7 @@ const yonetici=rol=>{const c=R()<.5?"k":"e";return{id:R().toString(36).slice(2,8
 function tr(k,d){let v=S.ceo.oz.reduce((v,o)=>OZ[o][k]===undefined?v:(k==="pay"?v+OZ[o][k]:v*OZ[o][k]),d);const e=S.ceo.es&&S.ceo.es.oz;
  if(e==="muhendis"&&k==="rd")v*=1.2;if(e==="sanatci"&&k==="pay")v+=.02;if(e==="sosyal"&&k==="itb")v*=1.3;return v}
 const modC=(t,id)=>S.mods.filter(m=>m.t===t&&(!id||m.id===id)).reduce((v,m)=>v*m.c,1);
-function ek(t,c,k,ad,id){if(c<1&&(t==="link"||t==="talep")){let f=tr("kriz",1)*ZR[S.zr].kriz*(S.urun.ozel==="guven"?.75:1);if(id==="bel"&&S.flag.yedek)f*=.5;if(t==="link"&&ar("cok"))f*=.7;if(id==="ham"&&ortA("kuzey"))f*=.6;c=Math.max(.2,1-(1-c)*f)}S.mods.push({t,c:+c.toFixed(3),k,ad,id})}
+function ek(t,c,k,ad,id){if(c<1&&(t==="link"||t==="talep")){let f=tr("kriz",1)*ZR[S.zr].kriz*(S.urun.ozel==="guven"?.75:1);if(id==="bel"&&S.flag.yedek)f*=.5;if(t==="link"&&ar("cok"))f*=.6;if(id==="ham"&&ortA("kuzey"))f*=.6;c=Math.max(.2,1-(1-c)*f*1.25)}if(c>1&&(t==="talep"||t==="fiyat"))c=1+(c-1)*1.2;S.mods.push({t,c:+c.toFixed(3),k,ad,id})}
 const pa=n=>{S.para+=n};
 const itb=n=>{S.itibar=cl(S.itibar+(n>0?n*tr("itb",1):n),0,100)};
 const hb=t=>{S.haber.unshift({y:S.yil,t});S.haber.length=Math.min(S.haber.length,40)};
@@ -367,6 +410,116 @@ const tok=s=>String(s).replace(/#(\d+)/g,(_,n)=>M(+n)+"M");
 const tam=()=>`${S.ceo.ad} ${S.soy}`;
 const LS={get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let TUM=LS.get("sh-ba")||[];
+let OYi=null,OYr=null;
+function oyunDur(){if(OYi){clearInterval(OYi);OYi=null}if(OYr){cancelAnimationFrame(OYr);OYr=null}}
+const ytS=()=>R()<(ar("hayran")?.8:.5);
+function ucan(v){const b=document.querySelectorAll("#stats .stat b")[2];if(!b)return;const r=b.getBoundingClientRect(),d=document.createElement("div");d.className="ucan";d.textContent=(v>=0?"+":"−")+fm(Math.abs(v));d.style.left=Math.max(8,r.left)+"px";d.style.top=(r.top+18)+"px";d.style.color=v>=0?"#45e08f":"#ff5566";document.body.append(d);setTimeout(()=>d.remove(),1600);if(v<0){const t=$(".top");t.classList.add("sars");setTimeout(()=>t.classList.remove("sars"),500)}}
+function kaliteKontrol(){
+ S.sonMini=S.yil;const n=20,boz=new Set();while(boz.size<6)boz.add(Math.floor(R()*n));
+ let bul=0,yan=0,bitti=false;
+ const son=()=>{if(bitti)return;bitti=true;oyunDur();const o=anlik(),puan=bul-yan;let t;
+  if(puan>=5){itb(6);ek("talep",1.08,1,"Kusursuz kalite");S.flag.kk=1;t=`Harika! ${bul} hatalı çipi yakaladın. Müşteriler kalitene hayran.`;konfeti()}
+  else if(puan>=3){itb(2);t=`Fena değil. ${bul} hatalı çip yakalandı, birkaçı kaçtı.`}
+  else{itb(-6);ek("talep",.9,1,"Geri çağırma");t="Hatalı çipler piyasaya çıktı, ürünler geri çağrıldı. Sosyal medya yıkılıyor."}
+  sonuc(puan>=5?"Kalite şampiyonu!":puan>=3?"İdare eder":"Geri çağırma!",t,fark(o),"#16a34a")};
+ goster(`<p class="et">Mini oyun · kalite kontrol</p><h2>Çatlak çipleri yakala!</h2><p>Kırmızı çatlaklı 6 çip var. Hepsine dokun ama sağlam çiplere dokunma. Süren 9 saniye!</p><div class="sure"><i id="kk-s"></i></div>
+ <div class="kk">${Array.from({length:n},(_,i)=>`<button data-a="t" data-i="${i}" aria-label="Çip ${i+1}"><svg viewBox="0 0 24 24" style="color:${S.urun.renk}"><use href="#i-cip"/>${boz.has(i)?'<path d="M8.5 7.5l3.2 3.6-2.4 2.2 3.6 3.4 1.6-2.1 2.2 1.8" stroke="#ff2d55" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>':""}</svg></button>`).join("")}</div>
+ <p id="kk-d" class="not" style="margin:0">Bulunan: 0/6</p><div class="sec"><button data-a="oto">Ekibe bırak (şansa kalır)</button></div>`,
+ {t:el=>{if(bitti)return;const i=+el.dataset.i;el.disabled=true;if(boz.has(i)){bul++;el.classList.add("bulundu")}else{yan++;el.classList.add("hata")}$("#kk-d").textContent=`Bulunan: ${bul}/6 · yanlış: ${yan}`;if(bul===6)son()},
+  oto:()=>{bul=R()<.5?5:3;yan=R()<.5?0:1;son()}},"#16a34a");
+ const t0=Date.now();OYi=setInterval(()=>{const k=1-(Date.now()-t0)/9000,e=$("#kk-s");if(e)e.style.width=Math.max(0,k*100)+"%";if(k<=0)son()},80);
+}
+function sunum(){
+ S.sonMini=S.yil;const u=S.urun;let tur=0,isa=0,pos=0,dir=1,hiz=.95,zone=[0,0],bitti=false,last=0;
+ const yeniZ=()=>{const w=24-tur*5,a=8+R()*(84-w);zone=[a,a+w]};yeniZ();
+ const dongu=()=>{last=performance.now();const f=t=>{const dt=Math.min(3,(t-last)/16.7);last=t;pos+=dir*hiz*dt;if(pos>=100){pos=100;dir=-1}if(pos<=0){pos=0;dir=1}const g=$("#ig");if(!g)return;g.style.left=pos+"%";OYr=requestAnimationFrame(f)};OYr=requestAnimationFrame(f)};
+ const bit=()=>{if(bitti)return;bitti=true;oyunDur();ek("talep",1.1+isa*.12,1,"Lansman heyecanı");lansman(isa)};
+ const dur=()=>{if(bitti)return;const hit=pos>=zone[0]&&pos<=zone[1];if(hit){isa++;toast("<b>Kalabalık coştu!</b> Alkışlar yükseliyor.")}else toast("Salondan ses gelmedi... biri esnedi.");tur++;if(tur>=3)return bit();hiz+=.45;yeniZ();ciz();dongu()};
+ const ciz=()=>goster(`<p class="et">Mini oyun · lansman sunumu</p><h2>${esc(u.ad)} sahnede!</h2><div class="cift">${cip(u.ad,u.renk,104,"parla")}</div>
+  <p style="text-align:center;margin:4px 0">İbre yeşil alana girdiği an <b>Şimdi!</b> düğmesine bas. Tur ${tur+1}/3 · coşku <b style="color:#f2a01c">${"★".repeat(isa)}${"☆".repeat(3-isa)}</b></p>
+  <div class="ibre"><div class="yesil" style="left:${zone[0]}%;width:${zone[1]-zone[0]}%"></div><div class="ig" id="ig" style="left:${pos}%"></div></div>
+  <div class="sec"><button class="ana" data-a="dur" style="font-size:22px;min-height:60px;font-family:var(--h)">Şimdi!</button><button data-a="gec">Sunumu kısa kes</button></div>`,{dur,gec:bit},u.renk);
+ ciz();dongu();
+}
+function pazarlik(){
+ S.sonMini=S.yil;const m=pick(["Mobiq","Nimbus Bulut","Pixelon","Otonova"]),cn=R()<.5?"k":"e",mk={id:"pz"+m+cn,ad:adVer(cn),cins:cn,yas:41,unv:`${m} satın alma müdürü`};
+ let sabir=3,iste=0,tur=0;const SOZ=["Bu fiyat kabul edilemez! Benimle dalga mı geçiyorsunuz?","Hmm... biraz fazla değil mi? Bir daha düşünün.","Patronum beni kovar ama... neyse, bakalım."];
+ const anlas=()=>{const o=anlik(),f=(90+iste)/100;ek("talep",1.15,3,`${m} sözleşmesi`);ek("fiyat",f,3,`${m} fiyatı`);if(iste>=40){itb(3);S.flag.pz=1;konfeti()}
+  sonuc(iste>=40?"Efsane pazarlık!":"Anlaşma tamam",`${m} ile normal fiyatın %${90+iste}'ine 3 yıllık sözleşme imzalandı.`,fark(o),"#7c3aed")};
+ const ciz=soz=>goster(`<p class="et">Mini oyun · pazarlık</p>${sahne(mk,soz)}<h2>${m} 3 yıllık sözleşme istiyor</h2>
+  <p>Teklif: normal fiyatın <b>%${90+iste}</b>'i. Daha fazlasını isteyebilirsin ama müşterinin sabrı sınırlı.</p><p style="margin:0">Sabır: <span class="kalp">${"♥".repeat(sabir)}${"♡".repeat(3-sabir)}</span></p>
+  <div class="sec"><button class="secb" data-a="kabul" style="border-color:#16a34a"><b>Anlaştık!</b><span>Fiyat %${90+iste} · 3 yıl talep +%15</span></button>
+  ${iste<60?`<button class="secb" data-a="ar" data-v="10"><b>Biraz daha (+%10)</b><span>Büyük ihtimalle kabul eder</span></button><button class="secb" data-a="ar" data-v="25"><b>Cesur ol (+%25)</b><span>Riskli</span></button><button class="secb" data-a="ar" data-v="40"><b>Ya hep ya hiç (+%40)</b><span>Çok riskli</span></button>`:""}
+  <button data-a="red">Teşekkürler, almayalım</button></div>`,
+  {kabul:anlas,red:()=>sonuc("Pazarlık bitti","Teklifi geri çevirdin. Müşteri şaşkın."),
+   ar:el=>{const v=+el.dataset.v,p=cl(.95-v*.015-tur*.07,.1,.95);tur++;
+    if(R()<p){iste=Math.min(60,iste+v);ciz(pick(["Tamam tamam, kabul. Ama bu son!","Pazarlıkta iyisiniz... peki, olsun.","Of, peki. Ama kahveleri siz ısmarlıyorsunuz."]))}
+    else{sabir--;if(sabir<=0){const o=anlik();itb(-2);return sonuc(`${m} masadan kalktı`,"Fazla zorladın, müşteri rakibe gitti.",fark(o),"#7c3aed")}ciz(SOZ[sabir]||SOZ[0])}}},"#7c3aed");
+ ciz("Merhaba! Çiplerinizi büyük miktarda almak istiyoruz. Tabii uygun bir fiyata...");
+}
+const SK={rook:{...KIM.baskan,h:"BaskanRook",tik:1},emre:{id:"emre",ad:"Oyuncu Emre",h:"OyuncuEmre",yas:22,cins:"e"},viktor:{id:"novac",ad:"Viktor Hale",h:"ViktorNovacore",yas:52,yz:RK[0].yz,tik:1},
+ aibro:{id:"aibro",ad:"Yapay Zekâ Bro",h:"AGIgeldiKanka",yas:26,cins:"e",yz:{gozluk:1}},forum:{id:"forum",ad:"Hisse Forumu",h:"AyaCikiyoruz",yas:20,cins:"k"},kadir:{id:"kadir",ad:"Kripto Kadir",h:"KriptoKadir",yas:29,cins:"e",yz:{sakal:1}},
+ ece:{...KIM.muhabir,h:"EceTanEkonomi",tik:1},rgb:{id:"rgb",ad:"RGB Sever",h:"RGBolmazsaOlmaz",yas:19,cins:"k"},selma:{id:"aurc",ad:"Selma Brandt",h:"SelmaAurex",yas:47,cins:"k",yz:RK[1].yz,tik:1},
+ nur:{id:"nur",ad:"Tekno Nur",h:"TeknoNur",yas:24,cins:"k",tik:1},lise:{id:"lise",ad:"Lise Robotik Takımı",h:"LiseRobotik",yas:17,cins:"e"},kai:{id:"zenc",ad:"Kai Moreno",h:"KaiZenthra",yas:44,yz:RK[2].yz,tik:1}};
+const vir=(iyi,kotu)=>()=>{if(ytS()){S.flag.vir=1;ek("talep",1.15,1,"Viral oldun");itb(4);return iyi}itb(-4);return kotu};
+const SOS=[
+ {id:"rook1",k:"rook",t:"ÇİPLER ÇOK PAHALI!!! Yarın sabah herkese bedava çip dağıtacağım. Belki. Bakacağız. ÇOK GÜZEL OLACAK.",s:[
+  {y:"Başkan'a bedava çip gönder",i:"#10 · itibar +6",f:()=>{pa(-M(10));itb(6);return "Başkan çipi kameralara gösterdi ve yanlışlıkla ısırdı. Herkes seni konuşuyor."}},
+  {y:"Bir yıllığına indirim yap",i:"Fiyat −%10 · talep +%15",f:()=>{ek("fiyat",.9,1,"Başkan indirimi");ek("talep",1.15,1,"Başkan indirimi");return "\"Başkan indirimi\" kampanyası tuttu."}},
+  {y:"Sessiz kal",i:"Hiçbir şey olmaz",f:()=>"Başkan bir saat sonra konuyu unutup kuşlar hakkında paylaşım yaptı."}]},
+ {id:"emre1",k:"emre",t:()=>`Yeni ${S.urun.ad} ile oynarken kart o kadar ısındı ki üstünde menemen pişirdim. 10/10 tavsiye ederim.`,s:[
+  {y:"Esprili cevap ver",i:"Yazı tura · viral olabilir",f:vir("\"Menemen soğanlı mı soğansız mı?\" cevabın 3 milyon beğeni aldı!","Esprin anlaşılmadı, herkes kızdı.")},
+  {y:"Soğutma güncellemesi çıkar",i:"#15 · itibar +5",f:()=>{pa(-M(15));itb(5);return "Güncelleme geldi, Emre artık menemeni ocakta pişiriyor."}},
+  {y:"Görmezden gel",i:"İtibar −4",f:()=>{itb(-4);return "\"Menemen kartı\" lakabı yapıştı kaldı."}}]},
+ {id:"viktor1",k:"viktor",t:()=>`Duyduk ki ${S.sirket.ad} çipleri hesap makinesinde bile kasıyormuş. Geçmiş olsun.`,s:[
+  {y:"Laf sok",i:"Yazı tura · viral olabilir",f:vir("\"En azından bizim çipler yanmıyor\" cevabın trend oldu!","Laf sokmaya çalıştın ama Viktor daha komikti.")},
+  {y:"Karşılaştırma testi yayınla",i:"#20 · itibar +4",f:()=>{pa(-M(20));itb(4);return "Bağımsız test sonuçları yayınlandı. Viktor sessizleşti."}},
+  {y:"Yok say",i:"Hiçbir şey olmaz",f:()=>"Olgun davrandın. Kimse fark etmedi."}]},
+ {id:"aibro1",k:"aibro",t:"AGI geldi kanka. Artık çipe gerek yok, çipler kendini üretiyor. Kaynak: rüyam.",s:[
+  {y:"Açıklama yap",i:"İtibar +2",f:()=>{itb(2);return "\"Çipler hâlâ fabrikada üretiliyor\" açıklaman yatırımcıları rahatlattı."}},
+  {y:"Mizahla cevap ver",i:"Yazı tura · viral olabilir",f:vir("\"Rüyandaki fabrikanın adresini atar mısın?\" cevabın patladı!","Mizahın ters tepti, bazıları ciddiye aldı.")},
+  {y:"Panikle düşen hisseyi geri al",i:"#30 · hisse +%10",f:()=>{pa(-M(30));S.hisse*=1.1;return "Ucuza geri aldın, hisse toparlandı."}}]},
+ {id:"forum1",k:"forum",t:()=>`Forumdaki gençler olarak ${S.sirket.ad} hissesini aya çıkarmaya karar verdik. Kemerleri bağlayın!`,s:[
+  {y:"Hisse sat, nakit topla",i:"+#60 · hisse −%5",f:()=>{pa(M(60));S.hisse*=.95;return "Ralliden kasaya para girdi."}},
+  {y:"Keyfini çıkar",i:"Hisse +%20 · sonrası belirsiz",f:()=>{S.hisse*=1.2;if(R()<.5)ek("duygu",.85,2,"Ralli sonrası");return "Hisse uçtu! Forum kutlama yapıyor."}},
+  {y:"Foruma katıl",i:"İtibar +5",f:()=>{itb(5);return "CEO'nun foruma yazması gençler arasında efsane oldu."}}]},
+ {id:"kadir1",k:"kadir",t:"Tüm birikimimi ekran kartına bastım, madencilik yapacağım. Elektrik faturası gelince sizi suçlayacağım.",s:[
+  {y:"Enerji tasarruf modu çıkar",i:"#10 · itibar +4",f:()=>{pa(-M(10));itb(4);return "Kadir'in faturası yarıya indi, artık en büyük hayranın."}},
+  {y:"\"Faturayı suçla\" de",i:"Yazı tura · viral olabilir",f:vir("Cevabın faturaların fotoğraflarıyla viral oldu!","Kadir'in takipçileri üstüne geldi.")},
+  {y:"Sessiz kal",i:"Hiçbir şey olmaz",f:()=>"Kadir fatura gelince gerçekten seni suçladı. Herkes güldü geçti."}]},
+ {id:"ece1",k:"ece",t:"Son dakika: Şehrin elektriğinin yarısını bir yapay zekâ veri merkezi yiyor. Komşular akşam mum yaktı.",s:[
+  {y:"Yeşil enerji kampanyası",i:"#25 · itibar +7",f:()=>{pa(-M(25));itb(7);return "\"Mumları söndürün, güneş bizden\" kampanyan çok sevildi."}},
+  {y:"Verimli çip reklamı yap",i:"Talep +%8 · 1 yıl",f:()=>{ek("talep",1.08,1,"Verimlilik reklamı");return "Reklamın tuttu, enerji dostu çipler kapış kapış."}},
+  {y:"Yorum yapma",i:"Hiçbir şey olmaz",f:()=>"Haber bir gün konuşuldu, sonra unutuldu."}]},
+ {id:"rgb1",k:"rgb",t:()=>`${S.urun.ad} kartında RGB ışık yok mu? 2026'dayız kardeşim, ışıksız kart mı olur?`,s:[
+  {y:"RGB'li sürüm çıkar",i:"#15 · 2 yıl talep +%10",f:()=>{pa(-M(15));ek("talep",1.1,2,"RGB sürüm");return "RGB'li sürüm gökkuşağı gibi sattı."}},
+  {y:"\"Performans ışıktan önemli\" de",i:"İtibar −2 · gider yok",f:()=>{itb(-2);return "Ciddi oyuncular sana hak verdi, gençler küstü."}},
+  {y:"Esprili cevap ver",i:"Yazı tura · viral olabilir",f:vir("\"Işık istiyorsan kartı güneşe tut\" cevabın efsane oldu!","Esprin karanlıkta kaldı.")}]},
+ {id:"selma1",k:"selma",t:"Biz çip üretmiyoruz. Biz sanat eseri üretiyoruz. Diğerleri sadece silikon kesiyor.",s:[
+  {y:"Alaycı cevap ver",i:"Yazı tura · viral olabilir",f:vir("\"Sanat eseri ama müze fiyatına\" cevabın tuttu!","Selma'nın hayranları seni linç etti.")},
+  {y:"Sen de reklam yap",i:"#20 · talep +%10 · 1 yıl",f:()=>{pa(-M(20));ek("talep",1.1,1,"Reklam kampanyası");return "Reklam kampanyan Aurex'i gölgede bıraktı."}},
+  {y:"Yok say",i:"Hiçbir şey olmaz",f:()=>"Sanat tartışmasına girmedin."}]},
+ {id:"nur1",k:"nur",t:()=>`${S.sirket.ad} kutu açılışı yaptım. Kutudan sadece kullanım kılavuzu çıktı. Çip nerede?`,s:[
+  {y:"Özür dile, hediye gönder",i:"#10 · itibar +5",f:()=>{pa(-M(10));itb(5);return "Nur ikinci videoda iki kart açtı, izlenme rekoru kırdı."}},
+  {y:"Esprili cevap ver",i:"Yazı tura · viral olabilir",f:vir("\"Kılavuzu okuyan tek kişi sensin\" cevabın viral oldu!","Espri yerine özür bekleniyordu.")},
+  {y:"Lojistiği sorgula",i:"İtibar +1",f:()=>{itb(1);return "Paketleme hattında bir stajyer gülümsüyordu. Konu kapandı."}}]},
+ {id:"lise1",k:"lise",t:()=>`${S.sirket.ad} çipiyle robot yaptık. Robot öğretmenimizi sınıfa kilitledi. Öğretmenimiz iyi, robot da iyi.`,s:[
+  {y:"Takıma sponsor ol",i:"#15 · itibar +8",f:()=>{pa(-M(15));itb(8);return "Takım şampiyon oldu, öğretmen de serbest bırakıldı."}},
+  {y:"Esprili cevap ver",i:"Yazı tura · viral olabilir",f:vir("\"Robota ödev de yaptırmayın\" cevabın viral oldu!","Veliler esprini beğenmedi.")},
+  {y:"Sessiz kal",i:"Hiçbir şey olmaz",f:()=>"Robot hâlâ kapı başında nöbet tutuyor."}]},
+ {id:"rook2",k:"rook",t:"Rakip ülkelerin çipleri KÖTÜ. Bizim çipler HARİKA. Hangi şirket olduğunu bilmiyorum ama HARİKA.",s:[
+  {y:"Teşekkür paylaşımı yap",i:"İtibar +3 · talep +%5",f:()=>{itb(3);ek("talep",1.05,1,"Başkan övgüsü");return "Başkan paylaşımını beğendi. Biraz da yanlışlıkla yeniden paylaştı."}},
+  {y:"Mesafeli kal",i:"İtibar +1",f:()=>{itb(1);return "Siyasetten uzak durdun."}}]},
+ {id:"kai1",k:"kai",t:"Kapasitemiz o kadar büyük ki depoda yer kalmadı. Çipleri şirket havuzuna doldurduk.",s:[
+  {y:"\"Yüzme bilen çip mi?\" de",i:"Yazı tura · viral olabilir",f:vir("Cevabın havuz fotoğraflarıyla patladı!","Kai daha komik bir cevap yazdı.")},
+  {y:"Fiyat savaşına hazırlan",i:"#20 · 1 yıl fiyat koruması",f:()=>{pa(-M(20));ek("talep",1.05,1,"Hazırlık");return "Stok fazlası Zenthra'yı fiyat kırmaya zorlayamadı."}},
+  {y:"İzle",i:"Hiçbir şey olmaz",f:()=>"Zenthra'nın havuzu gündemde kaldı."}]}];
+function sosyalSec(){const a=SOS.filter(p=>S.yil-(S.kulS[p.id]||0)>=8);return a.length?pick(a):null}
+function sosyalAc(p){S.kulS[p.id]=S.yil;const k=SK[p.k];
+ goster(`<p class="et">Sosyal medya · gündem</p><div class="post"><div class="ph">${yuz(k,50,"konus")}<div><b>${esc(k.ad)}${k.tik?'<span class="tik">✓</span>':""}</b><span>@${esc(k.h)}</span></div></div><p>${esc(ff(p.t))}</p><div class="st"><span>${(2+R()*90).toFixed(1).replace(".",",")}B beğeni</span><span>${(1+R()*30).toFixed(1).replace(".",",")}B paylaşım</span><span>Gündem #${1+Math.floor(R()*9)}</span></div></div>
+ <h2 style="font-size:24px;margin-top:16px">Nasıl cevap vereceksin?</h2><div class="sec">${p.s.map((s,i)=>`<button class="secb" data-a="s" data-i="${i}"><b>${esc(s.y)}</b><span>${esc(tok(s.i))}</span></button>`).join("")}</div>`,
+ {s:el=>{const o=anlik(),sc=p.s[+el.dataset.i],r=sc.f();hb(`Sosyal medya: ${r}`);kontrol();sonuc(sc.y,r,fark(o),"#1d9bf0")}},"#1d9bf0")}
+
 const NAV=[["hat","Üretim",'<path d="M3 21V10l5 3v-3l5 3V6l4 2v13M3 21h18M17 4v4"/>'],["urun","Ürün",'<rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/>'],
  ["pazar","Pazar",'<path d="M3 20h18M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/>'],["aile","Aile",'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.8 14.2c2.9.3 5.2 2.5 5.2 5.8"/>'],
  ["agac","Ağaçlar",'<path d="M12 21v-7M12 15l-4-3M12 14l4-4"/><circle cx="12" cy="7" r="4"/><circle cx="6" cy="11" r="2.6"/><circle cx="18" cy="9.5" r="2.6"/>'],["hedef","Hedefler",'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>']];
@@ -399,8 +552,8 @@ function maske(id){const a=AJ[id],evli=!!(S.ceo.es&&S.ceo.es.ajanId===id),sans=a
 function arsHtml(){
  return `<div style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:8px"><h3 style="margin:0">Yetenek ağacı</h3><span class="apb">${S.ap} araştırma puanı</span></div>
  <p class="not">Ar-Ge bütçen her yıl puan kazandırır: Düşük 1, Orta 2, Yüksek 3. Açtığın teknolojiler kalıcıdır.</p>
- <div class="dallar">${Object.entries(DAL).map(([d,ad])=>`<div class="dal"><h4>${ad}</h4>${ARS.filter(n=>n.dal===d).map(n=>{const ac=ar(n.id),ok=n.on.every(ar);
-  return `<div class="dg${ac?" acik":ok?"":" kilit"}"><b>${n.ad}</b><p>${n.a}</p>${ac?'<p style="margin:0;color:var(--ok)">Açık</p>':ok?`<button class="${S.ap>=n.m?"ana":""}" data-a="ars" data-id="${n.id}" ${S.ap<n.m?"disabled":""}>Aç · ${n.m} puan</button>`:`<p style="margin:0">Önce: ${n.on.map(x=>ARS.find(y=>y.id===x).ad).join(", ")}</p>`}</div>`}).join("")}</div>`).join("")}</div>`}
+ <div class="dallar">${Object.entries(DAL).map(([d,ad])=>`<div class="dal"><h4>${ad}</h4>${ARS.filter(n=>n.dal===d).map(n=>{const ac=ar(n.id),ok=arsOk(n),kp=arsKapali(n);
+  return `<div class="dg${ac?" acik":kp?" dis2":ok?"":" kilit"}"><b>${n.ad}</b>${n.ex?'<span class="yb2">ya bu ya o</span>':""}<p>${n.a}</p>${ac?'<p style="margin:0;color:var(--ok)">Açık</p>':ok?`<button class="${S.ap>=n.m?"ana":""}" data-a="ars" data-id="${n.id}" ${S.ap<n.m?"disabled":""}>Aç · ${n.m} puan</button>`:`<p style="margin:0">${kp?"Diğer yolu seçtin":n.any?"Önce: "+n.any.map(x=>ARS.find(y=>y.id===x).ad).join(" ya da "):"Önce: "+n.on.map(x=>ARS.find(y=>y.id===x).ad).join(", ")}</p>`}</div>`}).join("")}</div>`).join("")}</div>`}
 function soyAgaci(){
  const N=S.agac.map(n=>({...n})),by={};N.forEach(n=>by[n.id]=n);
  const kids=n=>N.filter(x=>x.ebeveyn===n.id),roots=N.filter(n=>!n.ebeveyn||!by[n.ebeveyn]);
@@ -445,12 +598,12 @@ function sirketAgaci(){
  exs.forEach((e,i)=>g+=kart(cx[i],292,260,`${e.ad} ${e.soy}`,`${e.rol} · ${ad[i]}`,{face:yuz(e,40)}));
  L.forEach((l,i)=>l.forEach((it,j)=>g+=kart(cx[i],400+j*62,230,it.t,it.s,{red:it.red})));
  return `<div class="agackap" style="background:#eef1f6"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="IBM Plex Sans,system-ui,sans-serif" role="img" aria-label="Şirket ağacı"><defs><pattern id="sk-iz" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 20H14M26 20H40M20 0V14M20 26V40" stroke="#dde3ec" stroke-width="2"/><circle cx="20" cy="20" r="3" fill="#dde3ec"/></pattern></defs><rect width="${W}" height="${H}" fill="url(#sk-iz)"/>${g}</svg></div>`}
-function agacSec(){const ac=ARS.some(n=>!ar(n.id)&&n.on.every(ar)&&S.ap>=n.m);
+function agacSec(){const ac=ARS.some(n=>!ar(n.id)&&arsOk(n)&&S.ap>=n.m);
  goster(`<p class="et">Ağaçlar</p><h2>Hangi ağacı açalım?</h2><div class="sec">${[["soy","Soy ağacı","Ailen, eşler, çocuklar ve CEO'lar"],["sirket","Şirket ağacı","Yönetim kurulu, yöneticiler, ortaklar ve üretim hattı"],["yetenek","Yetenek ağacı",`Ar-Ge teknolojileri · ${S.ap} araştırma puanı${ac?" · açabileceğin teknoloji var":""}`]].map(([v,t,a])=>`<button class="secb" data-a="ac" data-v="${v}"><b>${t}</b><span>${a}</span></button>`).join("")}<button data-a="kapat">Kapat</button></div>`,{ac:el=>agacGoster(el.dataset.v),kapat:sonraki});
  $("#mbox").classList.add("kucuk")}
 function agacGoster(t){
  const sek=`<div class="seg s3" style="max-width:480px;flex:1 1 300px;margin:0">${[["soy","Soy"],["sirket","Şirket"],["yetenek","Yetenek"]].map(([v,a])=>`<button data-a="ac" data-v="${v}" aria-pressed="${t===v}">${a} ağacı</button>`).join("")}</div>`;
- goster(`<div class="agust">${sek}<span style="display:flex;gap:6px">${t!=="yetenek"?'<button data-a="zout" aria-label="Uzaklaştır" style="min-width:44px">−</button><button data-a="zin" aria-label="Yakınlaştır" style="min-width:44px">+</button>':""}<button data-a="kapat">Kapat</button></span></div>${t==="soy"?soyAgaci():t==="sirket"?sirketAgaci():arsHtml()}`,{ac:el=>agacGoster(el.dataset.v),kapat:sonraki,ars:el=>{arsAc(el.dataset.id);agacGoster("yetenek")}});
+ goster(`<div class="agust">${sek}<span style="display:flex;gap:6px">${t!=="yetenek"?'<button data-a="zout" aria-label="Uzaklaştır" style="min-width:44px">−</button><button data-a="zin" aria-label="Yakınlaştır" style="min-width:44px">+</button>':""}<button data-a="kapat">Kapat</button></span></div>${t==="soy"?soyAgaci():t==="sirket"?sirketAgaci():arsHtml()}`,{ac:el=>agacGoster(el.dataset.v),kapat:sonraki,ars:el=>{const q=arsAc(el.dataset.id);q?arsSonuc(q):agacGoster("yetenek")}});
  $("#mbox").classList.add("genis");
  const k=$("#mbox .agackap"),sv=k&&k.querySelector("svg");
  if(sv){const W0=+sv.getAttribute("width");let z=Math.max(.5,Math.min(1,(k.clientWidth-4)/W0));
@@ -458,19 +611,31 @@ function agacGoster(t){
   MA.zin=()=>{z=Math.min(1.6,z+.2);ap()};MA.zout=()=>{z=Math.max(.35,z-.2);ap()}}}
 
 const ARS=[
- {id:"oto1",dal:"uretim",ad:"Otomasyon",a:"Giderler %8 azalır",m:3,on:[]},
- {id:"yalin",dal:"uretim",ad:"Yalın üretim",a:"Tüm istasyonlar +%8 kapasite",m:4,on:["oto1"]},
- {id:"oto2",dal:"uretim",ad:"Karanlık fabrika",a:"Giderler %10 daha azalır",m:7,on:["yalin"]},
- {id:"cok",dal:"tedarik",ad:"Çoklu tedarikçi",a:"Tedarik krizleri %30 hafifler",m:3,on:[]},
+ {id:"oto1",dal:"uretim",ad:"Otomasyon",a:"Giderler %12 azalır",m:3,on:[]},
+ {id:"yalin",dal:"uretim",ad:"Yalın üretim",a:"Tüm istasyonlar +%15 kapasite",m:4,on:["oto1"]},
+ {id:"oto2",dal:"uretim",ad:"Karanlık fabrika",a:"Giderler %18 daha azalır ama işçiler çıkarılır: itibar −8",m:6,on:["yalin"],ex:"fab"},
+ {id:"mutlu",dal:"uretim",ad:"Mutlu fabrika",a:"Kapasite +%10, itibar +10, bir daha grev olmaz",m:6,on:["yalin"],ex:"fab"},
+ {id:"cok",dal:"tedarik",ad:"Çoklu tedarikçi",a:"Tedarik krizleri %40 hafifler",m:3,on:[]},
  {id:"stok",dal:"tedarik",ad:"Akıllı stok",a:"Stok tutma maliyeti yarıya iner",m:4,on:["cok"]},
- {id:"hizli",dal:"tedarik",ad:"Hızlı inşaat",a:"Genişletmeler %20 ucuz, fabrika 1 yılda biter",m:6,on:["stok"]},
- {id:"proto",dal:"urun",ad:"Hızlı prototip",a:"Çip tasarımı %40 ucuz",m:3,on:[]},
- {id:"mim",dal:"urun",ad:"Yeni mimari",a:"Yeni çiplere +0,8 kalite",m:4,on:["proto"]},
- {id:"eskime",dal:"urun",ad:"Uzun ömürlü tasarım",a:"Çipler yarı hızda eskir",m:6,on:["mim"]},
- {id:"kuantum",dal:"urun",ad:"Kuantum çekirdek",a:"Yeni çiplere +1,5 kalite",m:10,on:["eskime"]},
- {id:"marka",dal:"pazar",ad:"Marka kampanyası",a:"Pazar payı +3 puan",m:3,on:[]},
- {id:"lobi",dal:"pazar",ad:"Lobi ofisi",a:"Şansa bağlı kararlarda başarı %75",m:4,on:["marka"]},
- {id:"global",dal:"pazar",ad:"Küresel satış ağı",a:"Pazar %15 büyür",m:6,on:["lobi"]}];
+ {id:"hizli",dal:"tedarik",ad:"Hızlı inşaat",a:"Genişletmeler %30 ucuz, fabrika 1 yılda biter",m:6,on:["stok"]},
+ {id:"proto",dal:"urun",ad:"Hızlı prototip",a:"Çip tasarımı %50 ucuz",m:3,on:[]},
+ {id:"mim",dal:"urun",ad:"Yeni mimari",a:"Yeni çiplere +1,5 kalite",m:5,on:["proto"]},
+ {id:"eskime",dal:"urun",ad:"Uzun ömürlü tasarım",a:"Çipler yarı hızda eskir",m:7,on:["mim"],ex:"urn"},
+ {id:"deney",dal:"urun",ad:"Deneysel çekirdek",a:"Yeni çiplere +3 kalite ama lansmanlarda hatalı parti riski",m:7,on:["mim"],ex:"urn"},
+ {id:"marka",dal:"pazar",ad:"Marka kampanyası",a:"Pazar payı +6 puan",m:3,on:[]},
+ {id:"lobi",dal:"pazar",ad:"Lobi ofisi",a:"Şansa bağlı kararlarda başarı %80 ama tekel soruşturmaları sıklaşır",m:5,on:["marka"],ex:"pzr"},
+ {id:"hayran",dal:"pazar",ad:"Hayran kulübü",a:"Sosyal medyada viral olma şansı %80, her yıl itibar +1",m:5,on:["marka"],ex:"pzr"},
+ {id:"global",dal:"pazar",ad:"Küresel satış ağı",a:"Pazar %25 büyür",m:8,on:[],any:["lobi","hayran"]}];
+const arsOk=n=>n.on.every(ar)&&(!n.any||n.any.some(ar))&&!(n.ex&&ARS.some(x=>x.ex===n.ex&&x.id!==n.id&&ar(x.id)));
+const arsKapali=n=>n.ex&&ARS.some(x=>x.ex===n.ex&&x.id!==n.id&&ar(x.id));
+function arsAc(id){const n=ARS.find(x=>x.id===id);if(!n||ar(id)||S.ap<n.m||!arsOk(n))return null;
+ const h0=hesap(),o=anlik();S.ap-=n.m;S.ars.push(id);S.say.ars++;
+ if(id==="oto2")itb(-8);if(id==="mutlu")itb(10);
+ const h1=hesap();hb(`Yetenek ağacı: ${n.ad} açıldı.`);konfeti();kontrol();
+ return{n,k0:h0.kar,k1:h1.kar,p0:h0.pay,p1:h1.pay,u0:h0.uretim,u1:h1.uretim,o}}
+function arsSonuc(r){const fk=(a,b,f)=>`<span>${a}</span><b>${f(r[b+"0"])}</b><span>→</span><b class="${r[b+"1"]>=r[b+"0"]?"ok2":"no2"}">${f(r[b+"1"])}</b>`;
+ goster(`<p class="et">Yetenek ağacı</p><h2>${r.n.ad} açıldı!</h2><p>${r.n.a}.</p><div class="once">${fk("Yıllık kâr","k",fm)}${fk("Üretim","u",v=>v+" bin")}${fk("Pazar payı","p",v=>"%"+Math.round(v*100))}</div>${fark(r.o)}
+ <p class="not">Bazı teknolojiler (kriz dayanıklılığı, tasarım indirimi, şans) etkisini olaylar ve tasarımlar sırasında gösterir.</p><div class="sec"><button class="ana" data-a="ok">Ağaca dön</button></div>`,{ok:()=>agacGoster("yetenek")},"#16a34a")}
 const DAL={uretim:"Üretim",tedarik:"Tedarik",urun:"Ürün",pazar:"Pazar"};
 const ORT=[
  {id:"nimbus",ad:"Nimbus Bulut",tur:"Veri merkezi",renk:"#4f8fd8",m:80,g:16,s:6,r:.05,a:"Talep +%5, yapay zekâ pazarında +%10"},
@@ -481,19 +646,18 @@ const ORT=[
  {id:"kuzey",ad:"Kuzey Madencilik",tur:"Nadir metal",renk:"#6b7280",m:60,g:6,s:8,r:.04,a:"Hammadde +%15, metal krizleri hafifler"}];
 const ar=id=>S.ars.includes(id);
 const ort=id=>S.ortak.some(o=>o.id===id);
-const yt=()=>R()<(ar("lobi")?.75:.5);
-const yeniKal=()=>S.tech+(ar("mim")?.8:0)+(ar("kuantum")?1.5:0);
+const yt=()=>R()<(ar("lobi")?.8:.5);
+const yeniKal=()=>S.tech+(ar("mim")?1.5:0)+(ar("deney")?3:0);
 const ugum=id=>S.agac.find(n=>n.id===id);
 function ortakTeklif(){const a=ORT.filter(o=>!ort(o.id));S.teklif=[];while(S.teklif.length<3&&a.length){const o=a.splice(Math.floor(R()*a.length),1)[0];S.teklif.push({...o,m:M(o.m),g:M(o.g)})}S.tekY=S.yil}
 function ortakImza(i){const o=S.teklif[i];if(!o||S.para<o.m)return;pa(-o.m);S.ortak.push({...o,kalan:o.s,top:0,bas:S.yil});S.teklif.splice(i,1);S.say.ortak++;if(o.id==="helios")itb(5);if(o.id==="kuzey")S.kap.ham=Math.round(S.kap.ham*1.15);hb(`${o.ad} ile ortaklık kuruldu.`);toast(`Yeni ortak: <b>${esc(o.ad)}</b> · yılda ${o.g}M getiri`);konfeti()}
-function arsAc(id){const n=ARS.find(x=>x.id===id);if(!n||ar(id)||S.ap<n.m||!n.on.every(ar))return;S.ap-=n.m;S.ars.push(id);S.say.ars++;hb(`Ar-Ge: ${n.ad} geliştirildi.`);toast(`Yeni teknoloji: <b>${n.ad}</b> · ${n.a}`);konfeti()}
 const HT={
  sat:{f:()=>{const n=Math.max(10,Math.ceil((S.sonSatis||20)*1.3/5)*5);return{t:`Bir yılda ${n} bin çip sat`,h:n,b:0}},c:()=>S.sonSatis||0},
  kasa:{f:()=>{const n=Math.max(100,Math.ceil(Math.max(S.para,0)*1.6/50)*50);return{t:`Kasada ${n}M biriktir`,h:n,b:0}},c:()=>Math.round(S.para)},
  pay:{f:()=>{const n=Math.min(70,Math.round(hesap().pay*100)+6);return{t:`Pazar payını %${n}'e çıkar`,h:n,b:0}},c:()=>Math.round(hesap().pay*100)},
  urun:{k:()=>!S.gel,f:()=>({t:"Yeni nesil bir çip çıkar",h:1,b:S.urun.gen}),c:g=>S.urun.gen-g.b},
  genis:{f:()=>({t:"İki genişleme tamamla",h:2,b:S.say.genis}),c:g=>S.say.genis-g.b},
- ars:{k:()=>ARS.some(n=>!ar(n.id)),f:()=>({t:"Ar-Ge ağacında bir teknoloji aç",h:1,b:S.say.ars}),c:g=>S.say.ars-g.b},
+ ars:{k:()=>ARS.some(n=>!ar(n.id)),f:()=>({t:"Yetenek ağacında bir teknoloji aç",h:1,b:S.say.ars}),c:g=>S.say.ars-g.b},
  ortak:{k:()=>ORT.some(o=>!ort(o.id)),f:()=>({t:"Bir şirketle ortaklık kur",h:1,b:S.say.ortak}),c:g=>S.say.ortak-g.b},
  evlen:{k:()=>!S.ceo.es&&S.ceo.yas<=55,f:()=>({t:"Evlen",h:1,b:0}),c:()=>S.ceo.es?1:0},
  varis:{k:()=>S.aile.some(k=>k.yas>=18&&k.haz<50),f:()=>({t:"Bir varisin hazırlığını %50'ye çıkar",h:50,b:0}),c:()=>Math.round(Math.max(0,...S.aile.map(k=>k.haz)))},
@@ -504,7 +668,7 @@ function hedefDoldur(){const var_=new Set(S.hedef.map(g=>g.tur));const ad=Object
  while(S.hedef.length<3&&ad.length){const k=ad.splice(Math.floor(R()*ad.length),1)[0];S.hedef.push({tur:k,...HT[k].f(),od:odulVer()})}}
 function hedefKontrol(){let deg=false;for(const g of [...S.hedef]){if(!HT[g.tur])continue;if(HT[g.tur].c(g)>=g.h){S.hedef=S.hedef.filter(x=>x!==g);const o=g.od;if(o.p)pa(o.p);if(o.ap)S.ap+=o.ap;if(o.i)itb(o.i);S.say.hedef=(S.say.hedef||0)+1;hb(`Hedef tamamlandı: ${g.t}.`);toast(`Hedef tamam: <b>${esc(g.t)}</b> · ödül ${odulT(o)}`);konfeti();deg=true}}if(deg||S.hedef.length<3)hedefDoldur()}
 function skorHesap(neden){const c={kolay:.7,normal:1,zor:1.4}[S.zr];return Math.round((S.hisse*20+S.ba.length*120+S.nesil*150+S.ars.length*40+(neden==="zaman"?1500:0)+Math.max(0,S.para)*.5)*c)}
-function migrate(k){k.v=5;k.ajan=k.ajan||null;k.ajanKul=k.ajanKul||[];k.dosya=k.dosya||[];if(k.tab==="arge")k.tab="sirket";k.ars=k.ars||[];k.ap=k.ap??1;k.ortak=k.ortak||[];k.teklif=k.teklif||[];k.tekY=k.tekY||k.yil-3;k.hedef=k.hedef||[];k.say=k.say||{genis:0,urun:0,ars:0,ortak:0};k.hisAile=k.hisAile??60;
+function migrate(k){k.v=6;k.kulS=k.kulS||{};k.sonMini=k.sonMini||k.yil;k.ars=(k.ars||[]).map(x=>x==="kuantum"?"deney":x);k.ajan=k.ajan||null;k.ajanKul=k.ajanKul||[];k.dosya=k.dosya||[];if(k.tab==="arge")k.tab="sirket";k.ars=k.ars||[];k.ap=k.ap??1;k.ortak=k.ortak||[];k.teklif=k.teklif||[];k.tekY=k.tekY||k.yil-3;k.hedef=k.hedef||[];k.say=k.say||{genis:0,urun:0,ars:0,ortak:0};k.hisAile=k.hisAile??60;
  if(!k.agac){k.agac=[{id:k.ceo.id,ad:k.ceo.ad,soy:k.soy,cins:k.ceo.cins,dogum:k.yil-k.ceo.yas,ebeveyn:null,ceoBas:k.ceo.bas,es:k.ceo.es&&k.ceo.es.ad}];k.aile.forEach(a=>k.agac.push({id:a.id,ad:a.ad,soy:k.soy,cins:a.cins,dogum:k.yil-a.yas,ebeveyn:a.rol==="cocuk"?k.ceo.id:null}))}return k}
 function rekorKaydet(skor,neden){const L=LS.get("sh-rekor")||[];const r={ad:(S.ceolar[0]&&S.ceolar[0].ad)||tam(),sirket:S.sirket.ad,skor,yil:S.yil,zr:ZR[S.zr].ad,neden,t:Date.now()};L.push(r);L.sort((a,b)=>b.skor-a.skor);const s=L.slice(0,10);LS.set("sh-rekor",s);return s.findIndex(x=>x.t===r.t)}
 const rekorList=(L,ben)=>`<ol class="rek">${L.map((r,i)=>`<li class="${i===ben?"ben":""}"><b>${i+1}.</b><span>${esc(r.ad)} · ${esc(r.sirket)}<br><small style="color:var(--mut)">${r.yil} · ${esc(r.zr)}</small></span><b>${r.skor.toLocaleString("tr-TR")}</b></li>`).join("")}</ol>`;
@@ -514,11 +678,13 @@ function rehber(geri){
  ["Üretim hattı ve darboğaz","<p>Hat beş istasyondan oluşur: Hammadde, Fabrika, Bellek, Paketleme, Lojistik. Bir yılda üretebileceğin miktar <b>en dar istasyonun</b> kapasitesine eşittir. Bu istasyon kırmızı yanar ve önünde ürünler birikir.</p><ul><li>Genişlet düğmesinin altında yıllık kâra etkisi yazar. \"Kâra etkisi yok\" diyorsa orayı genişletmek boşa paradır.</li><li>Her istasyonun bir gideri var. Gereksiz kapasite kârı düşürür.</li><li>Aynı yıl başlattığın inşaatı ücretsiz iptal edebilirsin.</li></ul>"],
  ["Pazar ve rakipler","<p>Talep, pazarın büyüklüğü ile senin pazar payının çarpımıdır. Pazar payını çipinin kalitesi, itibarın, ürün konumun ve rakiplerin belirler.</p><p>Novacore, Aurex ve Zenthra her yıl ilerler. Rakipler sekmesinden onlarla kendini karşılaştırabilirsin. Talep üretiminden fazlaysa fiyat yükselir, azsa düşer ve stok birikir.</p>"],
  ["Ürün tasarımı","<p>Ar-Ge bütçesi her yıl <b>Ar-Ge birikimini</b> artırır. Ama bu birikim ancak yeni bir çip tasarladığında ürüne yansır. Çipler zamanla eskir ve kalitesi düşer.</p><ul><li>Pazar: oyun kartı istikrarlıdır, yapay zekâ hızlı büyür ama oynaktır, mobil büyük ama ucuzdur.</li><li>Konum: ekonomik çok satar, premium pahalıdır ve itibar getirir.</li><li>Geliştirme 1 yıl sürer, sonra lansman ekranı gelir.</li></ul>"],
- ["Ar-Ge ağacı","<p>Ar-Ge bütçen her yıl <b>araştırma puanı</b> kazandırır (Düşük 1, Orta 2, Yüksek 3). Bu puanlarla Ar-Ge sekmesindeki ağaçta kalıcı teknolojiler açarsın: daha ucuz üretim, krizlere dayanıklılık, daha iyi çipler, daha büyük pazar. Bir teknolojiyi açmak için önce üstündekini açmalısın.</p>"],
+ ["Ar-Ge ağacı","<p>Ar-Ge bütçen her yıl <b>araştırma puanı</b> kazandırır (Düşük 1, Orta 2, Yüksek 3). Bu puanlarla Ar-Ge sekmesindeki ağaçta kalıcı teknolojiler açarsın: daha ucuz üretim, krizlere dayanıklılık, daha iyi çipler, daha büyük pazar. Bir teknolojiyi açmak için önce üstündekini açmalısın. <b>Ya bu ya o</b> etiketli teknolojilerden sadece birini seçebilirsin, bazılarının bedeli de var. Açınca kârının ve üretiminin nasıl değiştiğini görürsün.</p>"],
  ["Ortaklıklar","<p>Ortaklar sekmesinde başka şirketlerin teklifleri var. Bir kerelik yatırım yaparsın, ortaklık süresince her yıl getiri alırsın. Bazı ortaklıklar ek etki de verir. Riskli ortaklıklar erken bitebilir. Teklifler 3 yılda bir yenilenir.</p>"],
  ["Aile, eş ve veraset","<p>Aile sekmesinden eş arayabilir, evlat edinebilir ve çocuklarını yetiştirebilirsin. Ağaç görünümünde tüm soyunu görürsün.</p><ul><li>Koltuğu devretmek için adayın kurul desteği yeterli olmalı. Yetenek, hazırlık ve itibar desteği artırır.</li><li>Ailede uygun aday yoksa bir yönetici koltuğa geçer ve şirket aile dışına çıkar.</li><li>62 yaşından sonra sağlık riski artar.</li></ul>"],
  ["Ağaçlar","<p>Alttaki <b>Ağaçlar</b> düğmesinden üç ağaç açılır: <b>Soy ağacı</b> (ailen, eşler, çocuklar, CEO'lar), <b>Şirket ağacı</b> (yönetim kurulu, yöneticiler, ortaklar, üretim hattı) ve <b>Yetenek ağacı</b> (Ar-Ge teknolojileri).</p>"],
  ["Ajanlar","<p>Rakipler sana çekici ajanlar gönderebilir. Bir gün biri seninle tanışmak ister, ilişki ilerlerse evlenme teklif eder. Ajanla evlenirsen her yıl gizlice bilgi sızar, rakip güçlenir ve evde huzur bozulur.</p><ul><li>Şüphelendiğin birinin geçmişini araştırtabilirsin.</li><li>Maske düşünce ajanı teslim edebilir ya da çift ajan yapabilirsin.</li><li>Yakaladığın ajanlar Rakipler sekmesindeki karşı istihbarat dosyasına girer.</li></ul>"],
+ ["Mini oyunlar","<p>Bazı olaylar mini oyun açar: <b>kalite kontrol</b> (süre bitmeden çatlak çipleri yakala), <b>lansman sunumu</b> (ibre yeşil alandayken bas) ve <b>pazarlık</b> (müşterinin sabrı bitmeden fiyatı yükselt). Hepsi gerçek ödül ya da ceza getirir. Yeni çip her çıktığında sunum yaparsın.</p>"],
+ ["Sosyal medya","<p>Başkan, rakip CEO'lar, yayıncılar ve kripto meraklıları senin hakkında paylaşım yapar. Esprili cevaplar viral olabilir ya da ters tepebilir. Hayran kulübü teknolojisi viral olma şansını artırır.</p>"],
  ["Olaylar","<p>Her yıl gündemden esinlenen bir olay gelebilir: vergiler, yasaklar, krizler, rakip hamleleri, skandallar. Her seçeneğin altında bedeli yazar. Karardan sonra neyin değiştiği rozetlerle gösterilir.</p>"],
  ["Hedefler ve puan","<p>Ekranın üstünde her zaman üç hedef olur. Tamamladıkça para, araştırma puanı ya da itibar kazanırsın. Başarımlar ve rekorlar Hedefler sekmesindedir.</p><p>Puan: piyasa değeri, başarımlar, CEO sayısı, açılan teknolojiler ve 2076'ya ulaşma bonusundan oluşur. Zorluk çarpanı: Kolay ×0,7, Normal ×1, Zor ×1,4.</p>"],
  ["İflas","<p>Yıl sonunda kasan eksideyse uyarı alırsın. Ertesi yılın sonunda hâlâ eksideysen şirket iflas eder ve oyun biter. Kasa eksiye yaklaşırsa Ar-Ge'yi kıs ve gereksiz yatırımdan kaçın.</p>"],
@@ -529,8 +695,8 @@ const ortA=id=>S.ortak.some(o=>o.id===id&&o.kalan>0);
 function pArge(){
  return `<div style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:14px"><h3 style="margin:0">Ar-Ge ağacı</h3><span class="apb">${S.ap} araştırma puanı</span></div>
  <p class="not">Ar-Ge bütçen her yıl puan kazandırır: Düşük 1, Orta 2, Yüksek 3. Açtığın teknolojiler kalıcıdır.</p>
- <div class="dallar">${Object.entries(DAL).map(([d,ad])=>`<div class="dal"><h4>${ad}</h4>${ARS.filter(n=>n.dal===d).map(n=>{const ac=ar(n.id),ok=n.on.every(ar);
-  return `<div class="dg${ac?" acik":ok?"":" kilit"}"><b>${n.ad}</b><p>${n.a}</p>${ac?'<p style="margin:0;color:var(--ok)">Açık</p>':ok?`<button class="${S.ap>=n.m?"ana":""}" data-ars="${n.id}" ${S.ap<n.m?"disabled":""}>Aç · ${n.m} puan</button>`:`<p style="margin:0">Önce: ${n.on.map(x=>ARS.find(y=>y.id===x).ad).join(", ")}</p>`}</div>`}).join("")}</div>`).join("")}</div>`}
+ <div class="dallar">${Object.entries(DAL).map(([d,ad])=>`<div class="dal"><h4>${ad}</h4>${ARS.filter(n=>n.dal===d).map(n=>{const ac=ar(n.id),ok=arsOk(n),kp=arsKapali(n);
+  return `<div class="dg${ac?" acik":kp?" dis2":ok?"":" kilit"}"><b>${n.ad}</b>${n.ex?'<span class="yb2">ya bu ya o</span>':""}<p>${n.a}</p>${ac?'<p style="margin:0;color:var(--ok)">Açık</p>':ok?`<button class="${S.ap>=n.m?"ana":""}" data-ars="${n.id}" ${S.ap<n.m?"disabled":""}>Aç · ${n.m} puan</button>`:`<p style="margin:0">${kp?"Diğer yolu seçtin":n.any?"Önce: "+n.any.map(x=>ARS.find(y=>y.id===x).ad).join(" ya da "):"Önce: "+n.on.map(x=>ARS.find(y=>y.id===x).ad).join(", ")}</p>`}</div>`}).join("")}</div>`).join("")}</div>`}
 function pOrtak(){
  const top=S.ortak.reduce((a,o)=>a+(o.kalan>0?o.g:0),0),devlet=S.flag.devlet?10:0,halk=100-S.hisAile-devlet;
  return `<div class="cols"><div><h3>Ortaklıkların</h3>${S.ortak.filter(o=>o.kalan>0).length?`<p class="not">Her yıl toplam <b style="color:var(--ok)">${top}M</b> getiri geliyor.</p>`:'<p class="not">Henüz ortaklığın yok. Sağdaki tekliflerden birini değerlendir.</p>'}
@@ -557,35 +723,35 @@ function agacCiz(){
 /* kurulum */
 function kur(w){
  const z=ZR[w.zr],rn=RENK[w.renk];
- S={v:5,zr:w.zr,yil:2026,son:2076,para:z.para,itibar:50,tech:3.5,stok:0,ar:1,guv:1,hisse:30,hist:[30],tepe:30,oto:false,tab:"hat",
+ S={v:6,zr:w.zr,yil:2026,son:2076,para:z.para,itibar:50,tech:3.5,stok:0,ar:1,guv:1,hisse:30,hist:[30],tepe:30,oto:false,tab:"hat",
   sirket:{ad:w.sir.trim()||"Voltrix",renk:rn},soy:w.soy.trim()||"Akarsu",
   urun:{ad:"X-1",kalite:3.5,seg:w.seg,kon:"ana",ozel:"hiz",renk:rn,yil:2026,gen:1},gel:null,urunler:[],
   kap:{ham:30,fab:24,bel:28,pak:32,loj:36},lvl:{ham:0,fab:0,bel:0,pak:0,loj:0},insa:[],mods:[],flag:{},kul:{},ba:[],haber:[],tmp:{},
   ceo:{id:"p"+w.yz+w.cins,ad:w.ad.trim()||(w.cins==="k"?"Defne":"Deniz"),yas:30,cins:w.cins,oz:w.oz,bas:2026,es:null,tercih:null,cocuk:0},
   aile:[],yon:[yonetici("CTO"),yonetici("CFO"),yonetici("COO")],rakip:RK.map(r=>({...r,kal:r.k0})),
-  ceolar:[],nesil:1,dis:0,kurt:z.kurt,don:{y:2026,h:30,p:z.para,i:50},hazir:1,gecici:null,ars:[],ap:1,ortak:[],teklif:[],tekY:2026,hedef:[],say:{genis:0,urun:0,ars:0,ortak:0,hedef:0},hisAile:60,sonSatis:0,agac:[],ajan:null,ajanKul:[],dosya:[]};
+  ceolar:[],nesil:1,dis:0,kurt:z.kurt,don:{y:2026,h:30,p:z.para,i:50},hazir:1,gecici:null,ars:[],ap:1,ortak:[],teklif:[],tekY:2026,hedef:[],say:{genis:0,urun:0,ars:0,ortak:0,hedef:0},hisAile:60,sonSatis:0,agac:[],ajan:null,ajanKul:[],dosya:[],kulS:{},sonMini:2026,mesai:null};
  S.agac.push({id:S.ceo.id,ad:S.ceo.ad,soy:S.soy,cins:S.ceo.cins,dogum:1996,ebeveyn:null,ceoBas:2026});ortakTeklif();hedefDoldur();
  hb(`${tam()}, garajda ${S.sirket.ad} adlı bir çip girişimi kurdu.`);
 }
 function hesap(){
  const kt=Object.values(S.kap).reduce((a,b)=>a+b,0),g=1-.03*S.guv;
- const eff=LNK.map(l=>({id:l.id,v:Math.round(S.kap[l.id]*modC("link",l.id)*g*(ar("yalin")?1.08:1))}));
+ const eff=LNK.map(l=>({id:l.id,v:Math.round(S.kap[l.id]*modC("link",l.id)*g*(ar("yalin")?1.15:1)*(ar("mutlu")?1.1:1)*(S.mesai&&S.mesai.y===S.yil&&S.mesai.id===l.id?1.2:1))}));
  const d=eff.reduce((a,b)=>b.v<a.v?b:a);
  const sgm=SEG[S.urun.seg],kn=KON[S.urun.kon];
- const pazar=sgm.b*Math.pow(1+sgm.g,S.yil-2026)*modC("talep")*(ar("global")?1.15:1)*(ortA("nimbus")?(S.urun.seg==="yz"?1.1:1.05):1);
- const ao=Math.exp(.32*kalite()+.015*(S.itibar-50))*kn.t*(1+(tr("pay",0)+(ar("marka")?.03:0))*4);
+ const pazar=sgm.b*Math.pow(1+sgm.g,S.yil-2026)*modC("talep")*(ar("global")?1.25:1)*(ortA("nimbus")?(S.urun.seg==="yz"?1.1:1.05):1);
+ const ao=Math.exp(.32*kalite()+.015*(S.itibar-50))*kn.t*(1+(tr("pay",0)+(ar("marka")?.06:0))*4);
  const rar=S.rakip.map(r=>Math.exp(.32*r.kal+r.mk)),top=ao+rar.reduce((a,b)=>a+b,0),pay=ao/top;
  const talep=Math.round(pazar*pay),arz=d.v+S.stok,satis=Math.min(arz,talep);
  const kit=(talep-d.v)/Math.max(talep,1);
  const fiyat=sgm.f*kn.f*modC("fiyat")*cl(1+.35*kit,.7,1.4);
- const gider=(kt*.2+kt*AR[S.ar].p+S.guv*kt*.03+S.stok*(ar("stok")?.2:.4))*tr("gider",1)*modC("gider")*(S.urun.ozel==="verim"?.92:1)*(ar("oto1")?.92:1)*(ar("oto2")?.9:1)*(ortA("helios")?.95:1);
+ const gider=(kt*.2+kt*AR[S.ar].p+S.guv*kt*.03+S.stok*(ar("stok")?.2:.4))*tr("gider",1)*modC("gider")*(S.urun.ozel==="verim"?.92:1)*(ar("oto1")?.88:1)*(ar("oto2")?.82:1)*(ortA("helios")?.95:1);
  const gelir=satis*fiyat;
  return{eff,dar:d.id,uretim:d.v,talep,pay,rpay:rar.map(a=>a/top),satis,fiyat,gelir,gider,kar:gelir-gider,stok:arz-satis,kt};
 }
 const kalite=()=>{const u=S.urun;return u.kalite-(ar("eskime")?.15:.3)*Math.max(0,S.yil-u.yil-1)+(u.ozel==="hiz"?1:0)};
-const mal=l=>Math.round(l.c*Math.pow(1.28,S.lvl[l.id])*tr("yatirim",1)*(ar("hizli")?.8:1));
+const mal=l=>Math.round(l.c*Math.pow(1.28,S.lvl[l.id])*tr("yatirim",1)*(ar("hizli")?.7:1));
 const art=id=>Math.max(6,Math.round(S.kap[id]*.25));
-const urunMal=()=>Math.round(M(45)*(ar("proto")?.6:1));
+const urunMal=()=>Math.round(M(45)*(ar("proto")?.5:1));
 function onizle(id){const k0=hesap().kar,a=art(id);S.kap[id]+=a;const k1=hesap().kar;S.kap[id]-=a;return Math.round(k1-k0)}
 const esik=()=>ZR[S.zr].kurul+(S.flag.devlet?5:0);
 const destek=k=>Math.round(cl(k.yet*11+k.haz*.45+(S.itibar-50)*.4+10,0,100));
@@ -607,7 +773,7 @@ function tavsiye(h){
   return{t:`${dl.ad} hattı darboğaz ama genişletmek için ${cc}M lazım. Biraz para biriktirelim.`,s:`Kasada ${fm(S.para)} var.`}}
  if(ins&&h.talep>h.uretim*1.04)return{t:`${dl.ad} genişlemesi sürüyor. ${ins.k} yıl sonra hat rahatlayacak.`,s:"Bu arada diğer istasyonlara dokunmaya gerek yok."};
  if(h.uretim>h.talep*1.12)return{t:"Talepten fazla üretiyoruz, stok birikiyor. Daha iyi bir çip ya da daha düşük fiyat lazım.",s:"Ar-Ge'yi artırıp yeni nesil tasarlayabilir ya da ekonomik konuma geçebilirsin.",b:S.ar<3?"Ar-Ge'yi artır":null,f:()=>{S.ar++}};
- const acilir=ARS.filter(n=>!ar(n.id)&&n.on.every(ar)&&S.ap>=n.m);if(acilir.length)return{t:`${S.ap} araştırma puanın var. Yetenek ağacında açabileceğin ${acilir.length} teknoloji bekliyor.`,s:`Örneğin ${acilir[0].ad}: ${acilir[0].a}.`,b:"Yetenek ağacını aç",f:()=>sira(()=>agacGoster("yetenek"))};
+ const acilir=ARS.filter(n=>!ar(n.id)&&arsOk(n)&&S.ap>=n.m);if(acilir.length)return{t:`${S.ap} araştırma puanın var. Yetenek ağacında açabileceğin ${acilir.length} teknoloji bekliyor.`,s:`Örneğin ${acilir[0].ad}: ${acilir[0].a}.`,b:"Yetenek ağacını aç",f:()=>sira(()=>agacGoster("yetenek"))};
  const ust=Math.max(...S.rakip.map(r=>r.kal));
  if(ust>kalite()+1.5)return{t:"Rakipler teknolojide öne geçti, pazar payımız eriyor.",s:`En iyi rakip ${ust.toFixed(1)}, biz ${kalite().toFixed(1)}.`,b:S.ar<3?"Ar-Ge'yi artır":null,f:()=>{S.ar++}};
  if(!S.ortak.some(o=>o.kalan>0)&&S.tab!=="pazar"&&S.teklif.some(o=>S.para>=o.m*1.6))return{t:"Kasada boşta duran para var. Bir ortaklık her yıl düzenli getiri sağlar.",s:"Pazar ekranındaki ortaklık tekliflerine bak.",b:"Ortaklıklara git",f:()=>{S.tab="pazar";scrollTo(0,0)}};
@@ -634,7 +800,8 @@ const BA=[
  ["uc","Üç kuşak","Üçüncü CEO'ya ulaş",()=>S.nesil>=3],
  ["son","Asırlık miras","Şirketi 2076'ya taşı",()=>!!S.flag.son],
  ["ortakb","İlk ortak","Bir ortaklık kur",()=>S.say.ortak>=1],["bilge","Bilge","Ar-Ge ağacında 6 teknoloji aç",()=>S.ars.length>=6],["hedef10","Hedef avcısı","10 hedef tamamla",()=>(S.say.hedef||0)>=10],
- ["ajan","Karşı istihbarat","Bir ajanın maskesini düşür",()=>!!S.flag.ajyak||!!S.flag.cift],["cift","Çift oyun","Bir ajanı çift ajan yap",()=>!!S.flag.cift]];
+ ["ajan","Karşı istihbarat","Bir ajanın maskesini düşür",()=>!!S.flag.ajyak||!!S.flag.cift],["cift","Çift oyun","Bir ajanı çift ajan yap",()=>!!S.flag.cift],
+ ["kk","Kalite şampiyonu","Kalite kontrolde neredeyse kusursuz ol",()=>!!S.flag.kk],["pz","Pazarlık ustası","Pazarlıkta +%40 kopar",()=>!!S.flag.pz],["vir","Viral","Sosyal medyada viral ol",()=>!!S.flag.vir]];
 function kontrol(){for(const[id,ad,a,k]of BA){if(S.ba.includes(id)||!k())continue;S.ba.push(id);if(!TUM.includes(id)){TUM.push(id);LS.set("sh-ba",TUM)}toast(`Başarım açıldı: <b>${ad}</b> · ${a}`);konfeti();hb(`Başarım: ${ad}.`)}}
 function toast(h){const t=$("#toast");while(t.children.length>=3)t.firstElementChild.remove();const d=document.createElement("div");d.className="ts";d.innerHTML=h;t.append(d);setTimeout(()=>d.remove(),3800)}
 function konfeti(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const C=["#e48a48","#b0581c","#4fcb8c","#7aa7d8","#ff5566","#f0c060"];
@@ -655,17 +822,17 @@ function render(){
  const mx=Math.max(...h.eff.map(e=>e.v),h.talep);
  let html="";
  LNK.forEach((l,i)=>{
-  const e=h.eff[i],dar=e.id===h.dar,ins=S.insa.find(x=>x.id===l.id),ms=S.mods.filter(m=>m.t==="link"&&m.id===l.id);
+  const e=h.eff[i],dar=e.id===h.dar&&h.talep>h.uretim,ins=S.insa.find(x=>x.id===l.id),ms=S.mods.filter(m=>m.t==="link"&&m.id===l.id);
   if(i){const p=LNK[i-1],pe=h.eff[i-1],yg=dar?Math.max(0,pe.v-e.v):0,d=cl(1.4*mx/Math.max(Math.min(pe.v,e.v),1),1.4,4.2).toFixed(2),cc=p.out==="cip"||p.out==="kart"?S.urun.renk:"";
    html+=`<div class="bant" style="--d:${d}s" aria-hidden="true">${(ico(p.out,cc)).replace(/^/,"<i>").replace(/$/,"</i>").repeat(3)}${yg?`<div class="yig">${ico(p.out,cc).repeat(cl(Math.ceil(yg/(mx/14)),1,7))}</div>`:""}</div>`}
   let alt;
   if(ins)alt=ins.y===S.yil?`<button data-iptal="${l.id}">İptal et · ${ins.m}M iade</button><p class="onz">Bu yıl başladı, ücretsiz geri alınır</p>`:`<button disabled>İnşaatta · ${ins.k} yıl</button>`;
-  else{const k=onizle(l.id);alt=`<button data-up="${l.id}" ${S.para<mal(l)?"disabled":""}>Genişlet +${art(l.id)} · ${mal(l)}M</button><p class="onz">${k>0?`Kâr <b>+${fm(k)}</b>/yıl`:"Şu an kâra etkisi yok"}</p>`}
+  else{const k=onizle(l.id),ms2=S.mesai&&S.mesai.y===S.yil;alt=`${dar&&!ms2?`<button class="ana" data-mesai="${l.id}" ${S.para<M(8)?"disabled":""}>Fazla mesai · ${M(8)}M · bu yıl +%20</button>`:""}${ms2&&S.mesai.id===l.id?'<p class="onz" style="color:#c98a1c"><b style="color:#c98a1c">Fazla mesai</b> · bu yıl +%20</p>':""}<button data-up="${l.id}" ${S.para<mal(l)?"disabled":""}>Genişlet +${art(l.id)} · ${mal(l)}M</button><p class="onz">${k>0?`Kâr <b>+${fm(k)}</b>/yıl`:"Şu an kâra etkisi yok"}</p>`}
   html+=`<div class="ist${dar?" dar":""}"><div class="ust1"><div class="ikn">${ico(l.id==="fab"?"fab":l.id)}</div><div class="ad">${l.ad}${dar?'<span class="dtag">Darboğaz</span>':""}</div></div>
   <div class="num">${e.v}<small> bin/yıl</small></div><div class="bar"><i style="width:${(e.v/mx*100).toFixed(1)}%"></i></div>
   ${ms.map(m=>`<p class="mod${m.c>1?" iyi":""}">${esc(m.ad)} · %${Math.round(m.c*100)} · ${m.k} yıl</p>`).join("")}<div class="alt2">${alt}</div></div>`});
  const tm=S.mods.filter(m=>m.t!=="link");
- html+=`<div class="bant" style="--d:${cl(1.4*mx/Math.max(Math.min(h.uretim,h.talep),1),1.4,4.2).toFixed(2)}s" aria-hidden="true"><i>${ico("loj")}</i><i>${ico("loj")}</i><i>${ico("loj")}</i></div><div class="ist pazar"><div class="ust1"><div class="ikn">${ico("paz")}</div><div class="ad">Pazar talebi</div></div>
+ html+=`<div class="bant" style="--d:${cl(1.4*mx/Math.max(Math.min(h.uretim,h.talep),1),1.4,4.2).toFixed(2)}s" aria-hidden="true"><i>${ico("loj")}</i><i>${ico("loj")}</i><i>${ico("loj")}</i></div><div class="ist pazar"><div class="ust1"><div class="ikn">${ico("paz")}</div><div class="ad">Pazar talebi${h.talep<h.uretim*.97?'<span class="dtag az">Talep az</span>':""}</div></div>
  <div class="num">${h.talep}<small> bin/yıl</small></div><div class="bar"><i style="width:${(h.talep/mx*100).toFixed(1)}%"></i></div>
  ${tm.map(m=>`<p class="mod${m.c>1?" iyi":""}">${esc(m.ad)} · ${{talep:"talep",fiyat:"fiyat",gider:"gider",duygu:"hisse havası"}[m.t]} %${Math.round(m.c*100)} · ${m.k} yıl</p>`).join("")}<p class="mod nt">${SEG[S.urun.seg].ad} · payın %${Math.round(h.pay*100)}</p></div>`;
  $("#hat").innerHTML=html;
@@ -673,7 +840,7 @@ function render(){
  $("#altbaslik").textContent=h.talep<h.uretim?"Talep üretimin altında: fazla kapasite boşa para yakıyor.":`Şu an ${dl.ad.toLowerCase()} hattı tıkıyor. Ürünler orada birikiyor.`;
  $("#ozet").innerHTML=`<span>Beklenen satış <b>${h.satis}</b></span><span>Fiyat <b>${h.fiyat.toFixed(2)}$</b></span><span>Gelir <b>${fm(h.gelir)}</b></span><span>Gider <b>${fm(h.gider)}</b></span><span>Kâr <b class="${h.kar<0?"neg":"poz"}">${fm(h.kar)}</b></span><span>Stok <b>${S.stok}</b></span>`;
  if(!["hat","urun","pazar","aile","hedef"].includes(S.tab))S.tab={sirket:"hat",rakip:"pazar",ortak:"pazar",haber:"hedef",basari:"hedef"}[S.tab]||"hat";
- const apV=ARS.some(n=>!ar(n.id)&&n.on.every(ar)&&S.ap>=n.m);
+ const apV=ARS.some(n=>!ar(n.id)&&arsOk(n)&&S.ap>=n.m);
  $("#nav").innerHTML=NAV.map(([id,ad,ic])=>`<button data-nav="${id}"${S.tab===id?' aria-current="page"':""} class="${(id==="urun"&&S.gel)||(id==="agac"&&apV)?"nokta":""}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg>${ad}</button>`).join("");
  $("#s-hat").hidden=S.tab!=="hat";$("#ekb").hidden=S.tab==="hat";$("#ekb").parentElement.style.paddingTop=S.tab==="hat"?"0":"";
  if(EKB[S.tab]){$("#ekbt").textContent=EKB[S.tab][0];$("#ekbs").textContent=EKB[S.tab][1]}
@@ -729,7 +896,7 @@ const ro=new ResizeObserver(()=>spark());ro.observe($("#panel"));
 /* modal kuyruğu */
 function sira(f){Q.push(f);if(!acik)sonraki()}
 function sonraki(){const f=Q.shift();if(!f){$("#modal").hidden=true;acik=false;MA={};render();return}acik=true;f()}
-function goster(html,acts,renk){$("#mbox").className="";$("#mbox").style.setProperty("--kc",renk||"var(--cu)");$("#mbox").innerHTML=html;MA=acts;$("#modal").hidden=false;$("#mbox").scrollTop=0;const b=$("#mbox button:not(:disabled)");if(b&&!$("#mbox input"))b.focus()}
+function goster(html,acts,renk){oyunDur();$("#mbox").className="";$("#mbox").style.setProperty("--kc",renk||"var(--cu)");$("#mbox").innerHTML=html;MA=acts;$("#modal").hidden=false;$("#mbox").scrollTop=0;const b=$("#mbox button:not(:disabled)");if(b&&!$("#mbox input"))b.focus()}
 function sonuc(baslik,metin,ekh,renk){goster(`<p class="et">${S.yil}</p><h2>${esc(baslik)}</h2><p>${esc(metin)}</p>${ekh||""}<div class="sec"><button class="ana" data-a="ok">Devam</button></div>`,{ok:sonraki},renk)}
 const anlik=()=>({p:S.para,i:S.itibar,h:S.hisse,pay:hesap().pay,m:S.mods.length,a:S.aile.length});
 function fark(o){
@@ -808,17 +975,24 @@ function tasarim(){
  {inp:el=>{D.ad=el.value;$("#onc").innerHTML=cip(D.ad||"?",D.renk,150,"parla")},o:el=>{D[el.dataset.k]=el.dataset.v;tasarim()},rn:el=>{D.renk=el.dataset.v;tasarim()},iptal:sonraki,
   ok:()=>{pa(-c);S.gel={ad:D.ad.trim()||"X",kon:D.kon,ozel:D.ozel,seg:D.seg,renk:D.renk,kalite:yeniKal(),k:1};hb(`${S.gel.ad} geliştirmesi başladı.`);D=null;S.tab="urun";sonraki()}});
 }
-function lansman(){
- const u=S.urun,ort=S.rakip.reduce((a,r)=>a+r.kal,0)/3,puan=cl(6+(kalite()-ort)*1.3,2,10);
+function lansman(isa=0){
+ const u=S.urun,ort=S.rakip.reduce((a,r)=>a+r.kal,0)/3,puan=cl(6+(kalite()-ort)*1.3+isa*.6,2,10);
  if(u.kon==="pre")itb(4);
  goster(`<p class="et">Lansman · ${S.yil}</p><h2>${esc(u.ad)} sahnede!</h2><div class="cift">${cip(u.ad,u.renk,170,"parla")}</div>
   <p style="text-align:center">${esc(tam())} sahneye çıktı ve ${esc(u.ad)}'i tanıttı. Teknoloji basını inceleme puanını verdi: <b>${puan.toFixed(1)}/10</b>.</p>
-  <div class="dl" style="justify-content:center"><span>Kalite ${kalite().toFixed(1)}</span><span>${KON[u.kon].ad}</span><span>${SEG[u.seg].ad}</span><span>Lansman heyecanı · 1 yıl talep +%25</span></div>
+  <div class="dl" style="justify-content:center"><span>Kalite ${kalite().toFixed(1)}</span><span>${KON[u.kon].ad}</span><span>${SEG[u.seg].ad}</span><span>Coşku ${"★".repeat(isa)}${"☆".repeat(3-isa)}</span><span>Lansman heyecanı · 1 yıl talep +%${Math.round((.1+isa*.12)*120)}</span></div>
   <div class="sec"><button class="ana" data-a="ok">Harika</button></div>`,{ok:sonraki},u.renk);
  if(puan>=7.5)konfeti();
+ if(ar("deney")&&R()<.3)sira(kaliteKontrol);
 }
 /* olaylar */
 const OL=[
+{id:"hatali",c:"ic",w:4,kim:"nermin",soz:"Hattan çıkan son partide sorun var. Bazı çipler çatlak!",b:"Hatalı parti alarmı",m:"Kalite kontrolde çatlak çipler fark edildi. Piyasaya çıkmadan yakalamak lazım.",s:[
+ {y:"Kalite kontrole bizzat gir",i:"Mini oyun · başarırsan itibar ve talep artar",f:()=>{sira(kaliteKontrol);return "Önlüğünü giydin, hattın başına geçtin."}},
+ {y:"Bütün partiyi imha et",i:"#25 · güvenli ama pahalı",f:()=>{pa(-M(25));return "Tüm parti imha edildi. Pahalı ama temiz."}}]},
+{id:"pazar",c:"tal",w:4,kim:"nermin",soz:"Büyük bir müşteri pazarlık masasına oturmak istiyor. Fiyatı sen belirle!",b:"Pazarlık masası",m:"Dev bir şirket 3 yıllık toplu alım için seninle pazarlık etmek istiyor.",s:[
+ {y:"Masaya otur",i:"Mini oyun · fiyatı sen belirle",f:()=>{sira(pazarlik);return "Ceketini düzelttin, toplantı odasına girdin."}},
+ {y:"Satış ekibine bırak",i:"Standart anlaşma",f:()=>{ek("talep",1.1,2,"Toplu satış");ek("fiyat",.92,2,"Toplu indirim");return "Ekip standart bir anlaşma yaptı."}}]},
 {id:"tanis",c:"ic",w:5,gz:"Gizemli bir tanışma",k:()=>ajanUygun(),h:()=>{S.tmp.aj=ajanSec()},ajan:()=>AJ[S.tmp.aj],kim:"nermin",soz:()=>AJ[S.tmp.aj].soz,b:()=>`${AJ[S.tmp.aj].ad} ile tanıştın`,
  m:()=>{const a=AJ[S.tmp.aj];return `${a.yer} ${a.unv} ${a.ad} ${a.soy} yanına geldi. ${a.tag.join(", ")}. Sana şirketin hakkında fazla soru soruyor.`},s:[
  {y:()=>AJ[S.tmp.aj].davet,i:"İlişki başlar · eş adayı olur",f:()=>{const a=AJ[S.tmp.aj];S.ajanKul.push(a.id);S.ajan={id:a.id,durum:"tanisti",y:S.yil};if(!S.ceo.tercih)S.ceo.tercih=a.cins;return `${a.ad} ile görüşmeye başladın. Aile sekmesinden eş ararken onu da göreceksin.`}},
@@ -968,9 +1142,12 @@ function konusan(e){
 }
 const ff=v=>typeof v==="function"?v():v;
 function olay(){
- if(S.yil<2027||R()>ZR[S.zr].olay)return null;
+ if(S.yil<2027)return null;
+ if(!S.ajanKul.length&&S.yil>=2028&&ajanUygun())return OL.find(e=>e.id==="tanis");
+ if(S.yil-(S.sonMini||2026)>=2&&R()<.85)return OL.find(e=>e.id===(R()<.5?"hatali":"pazar"));
+ if(R()>ZR[S.zr].olay)return null;
  const h=hesap();
- const ol=OL.filter(e=>!(e.tek?S.kul[e.id]:S.yil-(S.kul[e.id]||0)<5)&&(!e.k||e.k(h))).map(e=>({e,w:e.id==="siz"?(4-S.guv)*1.3:e.w*(e.yz&&S.urun.seg==="yz"?2:1)}));
+ const ol=OL.filter(e=>!(e.tek?S.kul[e.id]:S.yil-(S.kul[e.id]||0)<5)&&(!e.k||e.k(h))).map(e=>({e,w:e.id==="siz"?(4-S.guv)*1.3:e.id==="grv"&&ar("mutlu")?0:e.w*(e.yz&&S.urun.seg==="yz"?2:1)*(e.id==="ant"&&ar("lobi")?2:1)}));
  let t=ol.reduce((a,b)=>a+b.w,0),r=R()*t;
  for(const o of ol){r-=o.w;if(r<=0)return o.e}
  return null;
@@ -1067,7 +1244,7 @@ function yilBitir(){
  S.insa.forEach(x=>{x.k--;if(!x.k){S.kap[x.id]+=x.a;S.lvl[x.id]++;S.say.genis++;hb(`${LNK.find(l=>l.id===x.id).ad} genişlemesi tamamlandı (+${x.a}).`)}});S.insa=S.insa.filter(x=>x.k>0);
  S.yil++;if(S.yil-S.tekY>=3)ortakTeklif();c.yas++;if(c.es)c.es.yas++;S.aile.forEach(k=>k.yas++);S.aile.filter(k=>k.yas>=90).forEach(k=>{const n=ugum(k.id);if(n)n.olum=S.yil});S.aile=S.aile.filter(k=>k.yas<90);
  S.yon.forEach(e=>{e.yas++;e.sad-=1});S.yon=S.yon.map(e=>{if(e.yas>=66){hb(`${e.rol} ${e.ad} ${e.soy} emekli oldu.`);return yonetici(e.rol)}return e});
- if(S.gel){S.gel.k--;if(!S.gel.k){S.urunler.push({ad:S.urun.ad,yil:S.urun.yil});S.urun={...S.gel,yil:S.yil,gen:S.urun.gen+1};delete S.urun.k;S.gel=null;ek("talep",1.25,1,"Lansman heyecanı");hb(`${S.urun.ad} piyasaya çıktı.`);sira(lansman)}}
+ if(S.gel){S.gel.k--;if(!S.gel.k){S.urunler.push({ad:S.urun.ad,yil:S.urun.yil});S.urun={...S.gel,yil:S.yil,gen:S.urun.gen+1};delete S.urun.k;S.gel=null;hb(`${S.urun.ad} piyasaya çıktı.`);sira(sunum)}}
  kontrol();
  if(S.yil>S.son){S.yil=S.son;return bitir("zaman")}
  if(S.para<0){if(S.flag.uyari)return bitir("iflas");S.flag.uyari=1;
@@ -1077,8 +1254,10 @@ function yilBitir(){
  const p=c.yas>=62?(c.yas-60)*.033*(S.flag.din?.5:1)*(S.flag.yor?1.6:1)*(c.es&&c.es.oz==="doktor"?.6:1):0;
  if(R()<p){const n=ugum(c.id);if(n)n.olum=S.yil;sira(()=>veraset(true,`${tam()} ${c.yas} yaşında hayatını kaybetti.`))}
  const e=olay();if(e)sira(()=>olayAc(e));
+ if(R()<.55){const sp=sosyalSec();if(sp)sira(()=>sosyalAc(sp))}
+ if(ar("hayran"))itb(1);
  if(S.oto)otoGenislet();
- render();
+ render();setTimeout(()=>ucan(h.kar),60);
 }
 document.addEventListener("click",ev=>{
  const b=ev.target.closest("button");if(!b||b.disabled)return;
@@ -1091,9 +1270,10 @@ document.addEventListener("click",ev=>{
  if(d.soy){sira(()=>agacGoster("soy"));return}
  if(d.nav){}
  else if(d.tv){const t=S.tmp.tv;if(t&&t.f)t.f()}
+ else if(d.mesai){if(S.para>=M(8)&&!(S.mesai&&S.mesai.y===S.yil)){pa(-M(8));S.mesai={id:d.mesai,y:S.yil};toast("<b>Fazla mesai!</b> Ekip bu yıl gece gündüz çalışacak.")}}
  else if(d.up)genislet(LNK.find(x=>x.id===d.up));
  else if(d.iptal){const i=S.insa.findIndex(x=>x.id===d.iptal&&x.y===S.yil);if(i>=0){pa(S.insa[i].m);hb(`${LNK.find(l=>l.id===d.iptal).ad} genişletmesi iptal edildi.`);S.insa.splice(i,1)}}
- else if(d.ars)arsAc(d.ars);
+ else if(d.ars){const q=arsAc(d.ars);if(q){sira(()=>arsSonuc(q));return}}
  else if(d.ort!=null)ortakImza(+d.ort);
  else if(d.agac)S.tmp.ag=d.agac;
  else if(d.ar)S.ar=+d.ar;
