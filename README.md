@@ -6,6 +6,13 @@ Bir garajda sıfırdan bir çip şirketi kurup onu nesiller boyunca ayakta tutma
 
 Adını, aile adını, yüzünü ve şirketinin adını seçersin. Üretim hattın beş istasyondan oluşur: Hammadde, Fabrika, Bellek, Paketleme, Lojistik. Ürünler bu istasyonlar arasında akar ve en dar istasyon tüm hattın hızını belirler. Gündemden esinlenen olaylar (gümrük vergileri, ihracat yasakları, bellek kıtlığı, CEO skandalları, yapay zekâ balonu) darboğazı sürekli yer değiştirir. Zamanla evlenir ya da evlat edinirsin, varislerini yetiştirirsin. Ailede uygun varis çıkmazsa koltuk bir yöneticiye geçer.
 
+## Telefona uygulama gibi ekle
+
+- **iPhone (Safari):** oyun linkini aç, alttaki paylaş düğmesine bas, **Ana Ekrana Ekle**'yi seç.
+- **Android (Chrome):** oyun linkini aç, sağ üstteki üç noktaya bas, **Ana ekrana ekle** ya da **Uygulamayı yükle**'yi seç.
+
+Ana ekrandan açınca oyun tam ekran açılır. Bir kez açıldıktan sonra internetsiz de oynanabilir.
+
 ## Nasıl oynanır
 
 Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıcıda açabilirsin.
