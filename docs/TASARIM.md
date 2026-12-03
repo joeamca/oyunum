@@ -82,6 +82,18 @@ Kriz dolu bir piyasada nesilden nesile ayakta kalmaya çalışan bir aile teknol
 - **Daha dramatik olaylar:** olay sıklığı arttı, olumsuz etkiler %25, olumlu talep ve fiyat etkileri %20 güçlendi.
 - **Arayüz:** Fredoka yazı tipi, oyun tarzı basmalı düğmeler, yeşil "Yılı bitir ▶", renkli arka plan, yıl sonunda kasadan uçan kâr ya da zarar, zarar edince sallanan üst çubuk, zıplayan menü simgeleri.
 
+## v0.7 bağlılık güncellemesi
+
+- **Hızlı başlangıç:** kuruluş tek ekrana indi (ad, aile adı, cinsiyet, yüz, Hemen oyna). Özelleştirme isteğe bağlı.
+- **Eğitim:** ilk oyunda 4 ödüllü görev (darboğazı genişlet, yılı bitir, Ar-Ge'yi Orta yap, yetenek ağacından teknoloji aç). Hedef düğme parlayarak gösterilir. Atlanabilir, bir kez bitince tekrar çıkmaz.
+- **Ses ve titreşim:** Web Audio ile üretilen sesler (dosya yok): tık, para, zarar, alkış, başarı, hata, doğru, bildirim, damga. Android'de titreşim. Üst çubuktan açılıp kapatılır.
+- **Oyunlar arası ilerleme:** oyun sonunda puan/600 jeton. Dükkân: 3 başlangıç tipi (Üniversite spin-off, Aile serveti, Düşmüş dev), 3 çip rengi, 2 kalıcı avantaj (Tecrübeli danışman, İflas sigortası).
+- **Günün meydan okuması:** tarihe göre tohumlanan pazar, karakter özellikleri ve 5 kuraldan biri. Olay seçimi aynı tohumla yapılır.
+- **Ortak rekor tablosu:** ayrı bir Supabase projesi (silikon-hanedani) ve `skorlar` tablosu. Herkes okuyup ekleyebilir; güncelleme ve silme kapalı. Değerler veritabanı kısıtlarıyla sınırlı. Bitiş ekranında ve Hedefler ekranında tüm zamanlar ile bugünün listesi var. Sonuç paylaşma kartı eklendi.
+- **Daha az yazı:** olay metni 3 satıra kısaltıldı. Seçeneklerin etkileri renkli çiplerle gösteriliyor: yeşil iyi, kırmızı kötü, sarı para.
+
+Not: Rekorlara herkes yazabildiği için hile yapılabilir. İleride sunucu tarafında doğrulama eklenebilir.
+
 ## Yol haritası
 
 1. Denge ayarı: kazanma oranı, olay sıklığı ve genişletme maliyetleri. Şu anki sayılar ilk tahmin.

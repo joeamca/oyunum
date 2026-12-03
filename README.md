@@ -31,11 +31,15 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - **Puan ve rekorlar:** oyun sonunda puan alırsın, en iyi 10 skor saklanır.
 - **Mini oyunlar:** kalite kontrolde çatlak çipleri yakala, lansmanda ibreyi yeşilde durdur, pazarlıkta müşterinin sabrı bitmeden fiyatı yükselt.
 - **Sosyal medya:** Başkan, rakip CEO'lar ve yayıncılar hakkında paylaşım yapar. Esprili cevaplar viral olabilir ya da ters tepebilir.
+- **Hemen oyna:** tek ekranda adını ve yüzünü seç, oyna. İlk oyunda kısa bir eğitim seni adım adım yönlendirir.
+- **Günün meydan okuması:** herkes aynı gün aynı başlangıç ve kuralla oynar, puanlar ortak dünya sıralamasına girer.
+- **Hanedan dükkânı:** her oyunun sonunda jeton kazanırsın; yeni başlangıç tipleri, çip renkleri ve kalıcı avantajlar açarsın.
+- **Ses ve titreşim:** para, alkış, hata ve damga sesleri; telefonda titreşim. Sağ üstten kapatılabilir.
 - Kararsız kalırsan Danışman Nermin'in önerisine tek tıkla uyabilirsin. Her şeyin açıklaması sağ üstteki **Rehber**'de.
 - Üç zorluk seviyesi var. Oyun tarayıcıya otomatik kaydedilir.
 
 ## Durum
 
-Prototip v0.6. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
+Prototip v0.7. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
 
 Bütün şirketler, kişiler ve ülkeler kurgusaldır. Olaylar gerçek gündemden esinlenir ama gerçek bir şirketi ya da kişiyi temsil etmez.
