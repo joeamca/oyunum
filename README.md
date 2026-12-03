@@ -24,7 +24,8 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - **Ar-Ge ağacı:** Ar-Ge bütçen her yıl araştırma puanı kazandırır. Bu puanlarla üretim, tedarik, ürün ve pazar dallarında kalıcı teknolojiler açarsın.
 - **Ortaklıklar:** başka şirketlere bir kerelik yatırım yapar, süre boyunca her yıl getiri alırsın.
 - **Hedefler:** ekranın üstünde her zaman üç ödüllü hedef olur.
-- **Soy ağacı:** Aile sekmesinde bütün soyunu, eşleri ve CEO dönemlerini görürsün.
+- **Ağaçlar:** alttaki Ağaçlar düğmesinden budaklı soy ağacını, şirket ağacını (yönetim kurulu, yöneticiler, ortaklar, hat) ve yetenek ağacını açarsın.
+- **Ajanlar:** rakipler sana çekici ajanlar gönderir. Tanışma, evlenme teklifi, evden sızan bilgiler, maskenin düşmesi ve çift ajan seçeneği var.
 - **İflas:** kasa yıl sonunda eksideyse uyarı gelir. Ertesi yıl da eksideysen oyun biter.
 - **Puan ve rekorlar:** oyun sonunda puan alırsın, en iyi 10 skor saklanır.
 - Kararsız kalırsan Danışman Nermin'in önerisine tek tıkla uyabilirsin. Her şeyin açıklaması sağ üstteki **Rehber**'de.
@@ -32,6 +33,6 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 
 ## Durum
 
-Prototip v0.4. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
+Prototip v0.5. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
 
 Bütün şirketler, kişiler ve ülkeler kurgusaldır. Olaylar gerçek gündemden esinlenir ama gerçek bir şirketi ya da kişiyi temsil etmez.

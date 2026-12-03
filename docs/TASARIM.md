@@ -56,6 +56,21 @@ Kriz dolu bir piyasada nesilden nesile ayakta kalmaya çalışan bir aile teknol
 - **Akıcılık:** kasa, itibar ve hisse değişince yeşil ya da kırmızı yanıp söner. Danışman Ar-Ge puanı ve boşta duran para için de öneri yapar. Sekmelerde yapılacak bir şey varsa işaret çıkar.
 - **Kayıt uyumluluğu:** v0.3 kayıtları otomatik olarak yeni sürüme taşınır.
 
+## v0.5 değişiklikleri
+
+- **Ajanlar:** iki imza ajan var. Lara Veyra (kod adı Kuzgun, Novacore) ve Aras Demirel (kod adı Tilki, Zenthra). Detaylı üst vücut portreleri var. Hangisinin geleceğini oyuncunun eş tercihi belirler.
+  - Tanışma: davet et, geçmişini araştırt (%70 maske düşer) ya da uzaklaş.
+  - İlişki ilerlerse evlenme teklifi gelir. Araştırma bu aşamada %75 başarılıdır.
+  - Ajanla evlilik: her yıl ilgili rakibin kalitesi artar ve çocukların sadakati düşebilir. "Sızıntı evden geliyor olabilir" ve "Evde huzur kalmadı" olayları gelir. Sızıntı avında eş de şüpheliler arasındadır.
+  - Maske düştü ekranında iki seçenek var: teslim et ya da boşan (kasanın %15'i mal paylaşımına gider), veya çift ajan yap (%60 başarı, Lobi ofisiyle %75).
+  - Yakalananlar Rakipler sekmesindeki karşı istihbarat dosyasına girer. İki yeni başarım eklendi.
+- **Ağaçlar:** alt çubuktaki Ağaçlar düğmesi ve Ağaçlar sekmesi küçük bir seçici açar.
+  - **Soy ağacı:** gövdesi, budakları, dalları, yaprakları ve toprağı olan bir SVG. Kurucu gövdenin dibindedir, nesiller yukarı doğru dallanır. CEO'ların tacı, şu anki CEO'nun bakır çerçevesi, aile dışı CEO'ların kesik çizgisi vardır.
+  - **Şirket ağacı:** yönetim kurulu ve hisse yapısı, CEO, CTO/CFO/COO ve onların altında Ar-Ge, kasa ve ortaklar ile 5 istasyon. Darboğaz kırmızıyla gösterilir. Bağlantılar devre kartı izi gibi çizilir.
+  - **Yetenek ağacı:** Ar-Ge teknolojileri (eski Ar-Ge sekmesi).
+  - Ağaçlar ekrana sığacak şekilde açılır. Yakınlaştırma ve uzaklaştırma düğmeleri vardır.
+- Danışman, kâra katkısı olmayan bir darboğaz genişletmesini artık önermiyor.
+
 ## Yol haritası
 
 1. Denge ayarı: kazanma oranı, olay sıklığı ve genişletme maliyetleri. Şu anki sayılar ilk tahmin.

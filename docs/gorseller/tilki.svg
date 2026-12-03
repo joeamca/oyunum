@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1a2c"/><stop offset="1" stop-color="#14262a"/></linearGradient>
+    <radialGradient id="spot" cx="50%" cy="38%" r="55%"><stop offset="0" stop-color="#1f4a52" stop-opacity=".9"/><stop offset="1" stop-color="#0f1a2c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e2ad86"/><stop offset=".6" stop-color="#d49c76"/><stop offset="1" stop-color="#b47c5a"/></linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2f1e"/><stop offset="1" stop-color="#22140c"/></linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c3b55"/><stop offset=".5" stop-color="#1a2438"/><stop offset="1" stop-color="#253350"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f8"/><stop offset="1" stop-color="#c9ced8"/></linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#bg)"/>
+  <rect width="400" height="480" fill="url(#spot)"/>
+  <g opacity=".55">
+    <circle cx="52" cy="80" r="18" fill="#5ad1c8" opacity=".3"/><circle cx="350" cy="90" r="24" fill="#ffd27a" opacity=".22"/>
+    <circle cx="326" cy="36" r="10" fill="#7aa7ff" opacity=".4"/><circle cx="66" cy="160" r="12" fill="#ffd27a" opacity=".28"/>
+    <circle cx="372" cy="210" r="14" fill="#5ad1c8" opacity=".28"/><circle cx="30" cy="250" r="20" fill="#7aa7ff" opacity=".2"/>
+    <circle cx="112" cy="36" r="8" fill="#fff" opacity=".25"/><circle cx="292" cy="160" r="7" fill="#fff" opacity=".2"/>
+  </g>
+  <!-- boyun ve omuz -->
+  <path d="M178 228V300H222V228Z" fill="url(#skin)"/>
+  <path d="M178 244C190 260 210 260 222 244V268C210 278 190 278 178 268Z" fill="#9c6448" opacity=".45"/>
+  <!-- gömlek -->
+  <path d="M150 300C166 290 178 284 182 280L200 330L218 280C222 284 234 290 250 300L232 480H168Z" fill="url(#shirt)"/>
+  <path d="M182 280L200 330L218 280L210 276L200 300L190 276Z" fill="url(#skin)"/>
+  <path d="M182 280L170 312L194 318L200 330M218 280L230 312L206 318L200 330" fill="#e8ebf0" stroke="#aeb4c0" stroke-width="1.2"/>
+  <!-- ceket -->
+  <path d="M182 282C158 292 126 300 104 314C84 328 74 354 70 394V480H180L172 380L150 300C164 292 176 286 182 282Z" fill="url(#suit)"/>
+  <path d="M218 282C242 292 274 300 296 314C316 328 326 354 330 394V480H220L228 380L250 300C236 292 224 286 218 282Z" fill="url(#suit)"/>
+  <path d="M150 300L172 380L160 392L136 318ZM250 300L228 380L240 392L264 318Z" fill="#141c2c"/>
+  <path d="M150 300L172 380M250 300L228 380" stroke="#4a5d82" stroke-width="2" fill="none"/>
+  <path d="M262 340L292 336" stroke="#e8ebf0" stroke-width="5" stroke-linecap="round"/><path d="M266 338L272 330L278 338" fill="#5ad1c8"/>
+  <path d="M104 314C84 328 74 354 70 394" stroke="#5ad1c8" stroke-width="2.5" fill="none" opacity=".45" stroke-linecap="round"/>
+  <!-- yüz -->
+  <path d="M146 158C146 112 172 94 200 94C230 94 254 112 254 158C254 196 244 226 222 244C210 254 190 254 178 244C156 226 146 196 146 158Z" fill="url(#skin)"/>
+  <path d="M234 118C250 140 254 172 248 198C242 222 232 238 222 244C232 222 238 194 234 118Z" fill="#9c6448" opacity=".25"/>
+  <path d="M160 200C166 226 182 244 200 246C218 244 234 226 240 200C232 222 218 234 200 236C182 234 168 222 160 200Z" fill="#3a2a24" opacity=".18"/>
+  <path d="M184 212Q200 206 216 212Q200 216 184 212Z" fill="#3a2a24" opacity=".25"/>
+  <!-- saç -->
+  <path d="M144 150C138 104 168 76 204 76C244 76 266 104 258 150C252 128 238 112 214 110C192 108 182 118 168 118C158 124 150 136 144 150Z" fill="url(#hair)"/>
+  <path d="M168 118C186 96 226 92 250 112" stroke="#7a5236" stroke-width="3" fill="none" opacity=".8" stroke-linecap="round"/>
+  <path d="M146 150V172M256 150V172" stroke="#22140c" stroke-width="6" stroke-linecap="round"/>
+  <!-- kaşlar -->
+  <path d="M160 146Q176 138 192 144" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M208 142Q224 134 242 142" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- gözler -->
+  <path d="M164 164Q178 156 192 162Q178 170 164 164Z" fill="#fff"/>
+  <circle cx="178" cy="163" r="5.4" fill="#5b7fa8"/><circle cx="178" cy="163" r="2.6" fill="#0c0a0a"/><circle cx="180" cy="161" r="1.3" fill="#fff"/>
+  <path d="M163 163Q178 153 193 161" stroke="#1a120c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M208 162Q222 156 236 164Q222 170 208 162Z" fill="#fff"/>
+  <circle cx="222" cy="163" r="5.4" fill="#5b7fa8"/><circle cx="222" cy="163" r="2.6" fill="#0c0a0a"/><circle cx="224" cy="161" r="1.3" fill="#fff"/>
+  <path d="M207 161Q222 152 237 163" stroke="#1a120c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- burun -->
+  <path d="M202 168Q199 186 194 194Q200 199 207 196" stroke="#9c6448" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- ağız: yan gülüş -->
+  <path d="M184 218Q198 224 214 216Q220 213 222 209" stroke="#7a3b2a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M188 224Q200 230 212 224" stroke="#9c6448" stroke-width="1.4" fill="none" opacity=".5"/>
+  <!-- kenar ışığı -->
+  <path d="M146 158C146 196 156 226 178 244" stroke="#5ad1c8" stroke-width="2" fill="none" opacity=".5" stroke-linecap="round"/>
+</svg>
