@@ -44,6 +44,18 @@ Kriz dolu bir piyasada nesilden nesile ayakta kalmaya çalışan bir aile teknol
 - **Karakterler:** olaylar konuşan bir karakterle gelir: kurgusal Başkan Harlan Rook, Sanayi Bakanı Aydan Er, muhabir Ece Tan, Danışman Nermin, rakip CEO'lar, aile üyeleri ve yöneticiler. Portre animasyonlu ve konuşma balonu var.
 - **Arayüz:** ürünler hat boyunca ikon olarak akar (cevher, çip, ekran kartı, kutu, tır). Akış hızı istasyon kapasitesine göre değişir, darboğazın önünde ürünler birikir. Alt kısım sekmelere ayrıldı: Şirket, Ürün, Aile, Rakipler, Başarımlar, Haberler. Olay maliyetleri şirketin büyüklüğüne göre ölçeklenir.
 
+## v0.4 değişiklikleri
+
+- **Ar-Ge ağacı:** 4 dal (Üretim, Tedarik, Ürün, Pazar) ve 13 teknoloji. Araştırma puanı Ar-Ge bütçesine göre yılda 0, 1, 2 ya da 3 gelir. Teknolojiler kalıcıdır: gider indirimi, kapasite artışı, kriz dayanıklılığı, ucuz ve hızlı inşaat, çip kalitesi, yavaş eskime, pazar payı, pazar büyüklüğü ve şansa bağlı kararlarda %75 başarı.
+- **Ortaklıklar:** 6 kurgusal şirket (bulut, konsol, telefon, otonom araç, güneş enerjisi, madencilik). Bir kerelik yatırım, süre boyunca yıllık getiri, yıllık erken bitme riski ve bazı ek etkiler var. Teklifler 3 yılda bir yenilenir. Hisse yapısı aile, devlet ve halka açık olarak gösterilir.
+- **Hedefler:** her an 3 aktif hedef olur (satış, kasa, pazar payı, yeni çip, genişleme, teknoloji, ortaklık, evlilik, varis hazırlığı, itibar). Ödül para, araştırma puanı ya da itibardır. Hedefler ana ekranda ilerleme çubuğuyla görünür.
+- **Soy ağacı:** kurucudan başlayıp doğum, evlat edinme, evlilik, CEO dönemleri, ölüm, aileden ayrılma ve aile dışı CEO'ları gösteren girintili ağaç.
+- **İflas:** yıl sonunda kasa eksideyse uyarı gelir. Ertesi yıl da eksideyse oyun biter. Kurtarma paketi kaldırıldı.
+- **Puan ve rekorlar:** puan = piyasa değeri + başarım × 120 + CEO × 150 + teknoloji × 40 + 2076 bonusu (1500) + kasanın yarısı. Zorluk çarpanı uygulanır (Kolay ×0,7, Normal ×1, Zor ×1,4). En iyi 10 skor tarayıcıda saklanır.
+- **Rehber:** sağ üstte, 11 bölümlük açılır kapanır anlatım. Kuruluş ekranından da açılabilir.
+- **Akıcılık:** kasa, itibar ve hisse değişince yeşil ya da kırmızı yanıp söner. Danışman Ar-Ge puanı ve boşta duran para için de öneri yapar. Sekmelerde yapılacak bir şey varsa işaret çıkar.
+- **Kayıt uyumluluğu:** v0.3 kayıtları otomatik olarak yeni sürüme taşınır.
+
 ## Yol haritası
 
 1. Denge ayarı: kazanma oranı, olay sıklığı ve genişletme maliyetleri. Şu anki sayılar ilk tahmin.

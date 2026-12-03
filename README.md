@@ -21,11 +21,17 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - Ar-Ge birikimi yeni çiplerin kalitesini belirler. Ürün sekmesinden yeni nesil tasarlarsın: adını, pazarını, konumunu, öne çıkan özelliğini ve rengini sen seçersin.
 - Rakipler (Novacore, Aurex, Zenthra) her yıl ilerler. Hamle yaptıklarında CEO'ları seninle konuşur.
 - Aile sekmesinde eş arayabilir, evlat edinebilir, varislerini yönetime alabilirsin. Eş adayları için kimlerle tanışmak istediğini sen seçersin.
-- Kararsız kalırsan Danışman Nermin'in önerisine tek tıkla uyabilirsin.
+- **Ar-Ge ağacı:** Ar-Ge bütçen her yıl araştırma puanı kazandırır. Bu puanlarla üretim, tedarik, ürün ve pazar dallarında kalıcı teknolojiler açarsın.
+- **Ortaklıklar:** başka şirketlere bir kerelik yatırım yapar, süre boyunca her yıl getiri alırsın.
+- **Hedefler:** ekranın üstünde her zaman üç ödüllü hedef olur.
+- **Soy ağacı:** Aile sekmesinde bütün soyunu, eşleri ve CEO dönemlerini görürsün.
+- **İflas:** kasa yıl sonunda eksideyse uyarı gelir. Ertesi yıl da eksideysen oyun biter.
+- **Puan ve rekorlar:** oyun sonunda puan alırsın, en iyi 10 skor saklanır.
+- Kararsız kalırsan Danışman Nermin'in önerisine tek tıkla uyabilirsin. Her şeyin açıklaması sağ üstteki **Rehber**'de.
 - Üç zorluk seviyesi var. Oyun tarayıcıya otomatik kaydedilir.
 
 ## Durum
 
-Prototip v0.3. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
+Prototip v0.4. Tek dosyadır, saf HTML, CSS ve JavaScript ile yazılmıştır. Tasarım notları [docs/TASARIM.md](docs/TASARIM.md) dosyasında.
 
 Bütün şirketler, kişiler ve ülkeler kurgusaldır. Olaylar gerçek gündemden esinlenir ama gerçek bir şirketi ya da kişiyi temsil etmez.
