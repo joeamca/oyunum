@@ -121,3 +121,11 @@ Not: Rekorlara herkes yazabildiği için hile yapılabilir. İleride sunucu tara
 - Olaylar görsel roman tarzı açılır: bulanık sahne arka planı, büyük karakter portresi, isim etiketli diyalog kutusu, daktilo efekti, dokununca ilerleme, "Atla" düğmesi, sonra seçenekler.
 - İstasyon şefleri ikonun köşesinde küçük rozet (telefonda taşma düzeltildi).
 - Rastgelelik: her olayın bekleme süresi 3-6 yıl arası rastgele, ağırlıklar her yıl oynar, 2029 sonrası %30 ihtimalle aynı yıl ikinci (farklı kategoride) bir olay, mini oyunlar sabit aralıkla değil rastgele gelir.
+
+## v0.12 — Sadeleştirme ve net sonuçlar
+- Portre görselleri kaldırıldı, çizim yüzlere ve eski olay penceresine dönüldü. Olay rastgeleliği korundu.
+- Üst çubuk 4 göstergeye indi: Yıl, Kasa, Yıllık kâr, İtibar (+ ince seviye çubuğu). Hisse ve pazar payı Pazar ekranında.
+- Üretim ekranında sadece darboğaz istasyonunda (ya da kâr getiren yerde) düğme var; diğerleri sade satır.
+- Hisse tablosu kaldırıldı, Yönetim kısa.
+- Seçim sonucu: büyük renkli hüküm ("İyi hamle!", "Ağır darbe"…), yeşil/kırmızı oklu kutular (kasa, yıllık kâr, itibar, hisse, pazar payı), etkiler insan diliyle ("Talep %25 düşer · 3 yıl sürer"), sesli ve titreşimli geri bildirim.
+- Aynı anda en fazla 2 bildirim.
