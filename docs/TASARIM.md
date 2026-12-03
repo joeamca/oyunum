@@ -69,6 +69,7 @@ Kriz dolu bir piyasada nesilden nesile ayakta kalmaya çalışan bir aile teknol
   - **Şirket ağacı:** yönetim kurulu ve hisse yapısı, CEO, CTO/CFO/COO ve onların altında Ar-Ge, kasa ve ortaklar ile 5 istasyon. Darboğaz kırmızıyla gösterilir. Bağlantılar devre kartı izi gibi çizilir.
   - **Yetenek ağacı:** Ar-Ge teknolojileri (eski Ar-Ge sekmesi).
   - Ağaçlar ekrana sığacak şekilde açılır. Yakınlaştırma ve uzaklaştırma düğmeleri vardır.
+- **Alt menü (v0.5.1):** sekmeler ayrı ekranlara dönüştü. Ekranın altında telefon uygulaması gibi sabit bir menü var: Üretim (hat, danışman, hedefler, yönetim ayarları, hisse), Ürün, Pazar (rakipler, karşı istihbarat dosyası, ortaklıklar, hisse yapısı), Aile, Ağaçlar (seçici açar), Hedefler (hedefler, başarımlar, rekorlar, haberler). Yılı bitir düğmesi menünün hemen üstünde, her ekrandan erişilebilir.
 - Danışman, kâra katkısı olmayan bir darboğaz genişletmesini artık önermiyor.
 
 ## Yol haritası

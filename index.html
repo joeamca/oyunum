@@ -29,7 +29,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden;overscroll-behavior:none}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--b);overflow-x:hidden;overscroll-behavior:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--b);overflow-x:hidden;overscroll-behavior:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 main{overflow-x:hidden}
 h1,h2,h3,.num{font-family:var(--h)}
 button,input{font:inherit;color:inherit}
@@ -171,7 +171,7 @@ input{font-size:16px;min-height:46px;border:1px solid var(--line);border-radius:
 .aday{border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px}
 .ul{margin:8px 0;padding-left:20px}
 .tasarim{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start}
-#toast{position:fixed;right:max(4vw,16px);bottom:calc(84px + env(safe-area-inset-bottom));display:grid;gap:8px;z-index:8;pointer-events:none;width:min(calc(100vw - 32px),420px)}
+#toast{position:fixed;right:max(4vw,16px);bottom:calc(140px + env(safe-area-inset-bottom));display:grid;gap:8px;z-index:8;pointer-events:none;width:min(calc(100vw - 32px),420px)}
 .ts{background:var(--top);color:#eef0f4;border-radius:10px;padding:10px 14px;box-shadow:0 10px 30px -10px #000;animation:tin .3s ease-out,tout .4s ease-in 3.2s forwards;font-size:15px}
 .ts b{color:#f0a066}.ts .p{color:#4fcb8c}.ts .n{color:#ff6f7d}
 @keyframes tin{from{transform:translateY(14px);opacity:0}}@keyframes tout{to{opacity:0;transform:translateY(-8px)}}
@@ -220,6 +220,15 @@ details p,details li{font-size:15px;margin:6px 0}details ul{padding-left:20px;ma
 .damga{position:absolute;top:46%;left:50%;transform:translate(-50%,-50%) rotate(-14deg);border:4px solid #e0203f;color:#e0203f;font-family:var(--h);font-size:32px;font-weight:700;padding:0 16px;border-radius:8px;background:rgb(255 255 255/.88);animation:damga .55s cubic-bezier(.2,1.4,.4,1) both .2s}
 @keyframes damga{from{transform:translate(-50%,-50%) rotate(-14deg) scale(2.4);opacity:0}}
 .ipucu{font-size:14px;color:var(--cu);margin:4px 0 0}
+.alt{flex-direction:column;align-items:stretch;gap:0;padding:0!important}
+.alt1{display:flex;gap:14px;align-items:center;padding:10px max(4vw,16px)}
+.nav2{display:grid;grid-template-columns:repeat(6,minmax(0,112px));justify-content:center;gap:2px;border-top:1px solid #2b303b;background:#0d0f14;padding:4px max(2vw,6px) calc(4px + env(safe-area-inset-bottom))}
+.nav2 button{background:transparent;border:0;color:#9aa2b2;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;min-height:54px;padding:5px 2px;border-radius:12px;position:relative;font-weight:500}
+.nav2 button svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav2 button[aria-current=page]{color:#f0a066;background:#1c2029}
+.nav2 button.nokta::after{content:"";position:absolute;top:6px;left:calc(50% + 9px);width:9px;height:9px;border-radius:50%;background:#ff5566;box-shadow:0 0 0 2px #0d0f14}
+.ekb{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}.ekb h2{margin:0;font-size:clamp(24px,3vw,34px);line-height:1.05}.ekb p{margin:0;color:var(--mut)}
+.ayir{border:0;border-top:1px solid var(--line);margin:24px 0}
 @media(max-width:900px){
  .hat{flex-direction:column}
  .ist{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 12px;padding:12px}
@@ -234,7 +243,7 @@ details p,details li{font-size:15px;margin:6px 0}details ul{padding-left:20px;ma
  .yig{left:calc(50% + 16px);right:auto;bottom:4px;width:60px;justify-content:flex-start}
 }
 @media(max-width:600px){
- .band{padding:14px 12px}.top{gap:8px}.top h1{font-size:20px}
+ .band{padding:14px 12px}.top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 10px}.top h1{font-size:20px}.rbtn{min-height:36px;padding:2px 12px;font-size:13px}.stats{grid-column:1/-1}
  .stats{margin-left:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;width:100%}.stat b{font-size:16px;overflow:hidden;text-overflow:ellipsis}.stat small{font-size:12px}.gec{grid-column:1/-1;justify-self:start}
  .lead h2{font-size:22px}.lead p{font-size:14px}
  .dan{padding:10px 12px;margin-bottom:16px;gap:8px 12px}.dan .av{width:40px;height:40px}.dan p{font-size:14px;flex-basis:200px}.dan button{width:100%}
@@ -244,7 +253,7 @@ details p,details li{font-size:15px;margin:6px 0}details ul{padding-left:20px;ma
  .ozet{gap:4px 14px;margin-top:14px;font-size:14px}.ozet b{font-size:16px}
  .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;gap:6px}.tabs button{padding:8px 2px;font-size:13px;min-height:40px}
  .panel{padding:14px 12px}#mbox{padding:18px 16px}
- .alt{padding-top:10px}.alt p{display:none}.alt #bitir{flex:1}.ajs{grid-template-columns:1fr}.ajp{width:160px;height:192px;margin:0 auto}.ajad{text-align:center}.ajs .balon{margin-bottom:4px}.ajs .balon::after{display:none}.zr,.form{grid-template-columns:1fr}.yuzler{grid-template-columns:repeat(3,minmax(0,1fr))}.tasarim{grid-template-columns:1fr}.tasarim .cip{margin:0 auto}}
+ .alt1{padding:8px 12px}.alt p{display:none}.nav2{grid-template-columns:repeat(6,minmax(0,1fr))}.nav2 button{font-size:11px}.alt #bitir{flex:1}.ajs{grid-template-columns:1fr}.ajp{width:160px;height:192px;margin:0 auto}.ajad{text-align:center}.ajs .balon{margin-bottom:4px}.ajs .balon::after{display:none}.zr,.form{grid-template-columns:1fr}.yuzler{grid-template-columns:repeat(3,minmax(0,1fr))}.tasarim{grid-template-columns:1fr}.tasarim .cip{margin:0 auto}}
 @media(prefers-reduced-motion:reduce){.ajp,.ajp svg,.damga,.bant i,.ts,#mbox,.kf,.konus,.konus .agiz,.parla,.dar .ikn,.balon{animation:none}.kf{display:none}}
 </style>
 </head>
@@ -265,7 +274,7 @@ details p,details li{font-size:15px;margin:6px 0}details ul{padding-left:20px;ma
  <div class="stats" id="stats"></div>
 </header>
 <main>
- <section class="band">
+ <section class="band" id="s-hat">
   <div class="lead"><h2 id="baslik">Üretim hattı</h2><p id="altbaslik"></p></div>
   <div class="dan" id="dan"></div>
   <div class="hedefler" id="hedefler"></div>
@@ -273,12 +282,12 @@ details p,details li{font-size:15px;margin:6px 0}details ul{padding-left:20px;ma
   <div class="ozet" id="ozet"></div>
  </section>
  <section class="band" style="padding-top:0">
-  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="ekb" id="ekb"><h2 id="ekbt"></h2><p id="ekbs"></p></div>
   <div class="panel" id="panel"></div>
  </section>
 </main>
 <div id="toast" aria-live="polite"></div>
-<div class="alt"><p id="sonhaber"></p><button class="agb" id="agacb">Ağaçlar</button><button id="bitir">Yılı bitir</button></div>
+<div class="alt"><div class="alt1"><p id="sonhaber"></p><button id="bitir">Yılı bitir</button></div><nav class="nav2" id="nav" aria-label="Ekranlar"></nav></div>
 <div id="modal" hidden><div id="mbox" role="dialog" aria-modal="true"></div></div>
 <script>
 {
@@ -358,6 +367,11 @@ const tok=s=>String(s).replace(/#(\d+)/g,(_,n)=>M(+n)+"M");
 const tam=()=>`${S.ceo.ad} ${S.soy}`;
 const LS={get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let TUM=LS.get("sh-ba")||[];
+const NAV=[["hat","Üretim",'<path d="M3 21V10l5 3v-3l5 3V6l4 2v13M3 21h18M17 4v4"/>'],["urun","Ürün",'<rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/>'],
+ ["pazar","Pazar",'<path d="M3 20h18M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/>'],["aile","Aile",'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.8 14.2c2.9.3 5.2 2.5 5.2 5.8"/>'],
+ ["agac","Ağaçlar",'<path d="M12 21v-7M12 15l-4-3M12 14l4-4"/><circle cx="12" cy="7" r="4"/><circle cx="6" cy="11" r="2.6"/><circle cx="18" cy="9.5" r="2.6"/>'],["hedef","Hedefler",'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>']];
+const EKB={urun:["Ürün","Çiplerini tasarla ve yeni nesiller çıkar."],pazar:["Pazar","Rakipler, pazar payları ve ortaklıkların."],aile:["Aile","Ailen, eşin, varislerin ve yöneticilerin."],hedef:["Hedefler","Hedefler, başarımlar, rekorlar ve haberler."]};
+
 const AJS={kuzgun:`<svg viewBox="0 0 400 480"><defs><linearGradient id="kz-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1430"/><stop offset="1" stop-color="#3b1426"/></linearGradient><radialGradient id="kz-spot" cx="50%" cy="38%" r="55%"><stop offset="0" stop-color="#5a2140" stop-opacity=".9"/><stop offset="1" stop-color="#1a1430" stop-opacity="0"/></radialGradient><linearGradient id="kz-skin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f1c6a6"/><stop offset=".6" stop-color="#e8b593"/><stop offset="1" stop-color="#cf9473"/></linearGradient><linearGradient id="kz-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1a20"/><stop offset="1" stop-color="#120a0e"/></linearGradient><linearGradient id="kz-dress" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1e2a"/><stop offset=".45" stop-color="#0f0b12"/><stop offset="1" stop-color="#1c1320"/></linearGradient><linearGradient id="kz-sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="kz-lip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9e1027"/><stop offset="1" stop-color="#cf2240"/></linearGradient><linearGradient id="kz-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#c8922c"/></linearGradient></defs><rect width="400" height="480" fill="url(#kz-bg)"/><rect width="400" height="480" fill="url(#kz-spot)"/><g opacity=".55"><circle cx="48" cy="70" r="18" fill="#ff8a5c" opacity=".35"/><circle cx="352" cy="96" r="24" fill="#ffd27a" opacity=".25"/><circle cx="330" cy="40" r="10" fill="#ff5a7a" opacity=".4"/><circle cx="70" cy="150" r="12" fill="#ffd27a" opacity=".3"/><circle cx="370" cy="200" r="14" fill="#ff8a5c" opacity=".3"/><circle cx="28" cy="240" r="20" fill="#ff5a7a" opacity=".22"/><circle cx="110" cy="40" r="8" fill="#fff" opacity=".25"/><circle cx="290" cy="150" r="7" fill="#fff" opacity=".2"/></g><path d="M124 172C114 110 152 70 205 70C262 72 296 116 288 180C286 232 296 272 308 318C292 334 266 330 256 308L248 252H156L150 308C140 330 114 334 98 318C110 272 126 228 124 172Z" fill="url(#kz-hair)"/><path d="M130 200C128 246 118 284 104 314M280 200C282 246 290 286 300 314" stroke="#3d2a31" stroke-width="3" fill="none" opacity=".7"/><path d="M182 276C162 288 134 296 112 312C92 326 82 352 78 392V480H322V392C318 352 308 326 288 312C266 296 238 288 218 276Z" fill="url(#kz-skin)"/><path d="M182 226V292H218V226Z" fill="url(#kz-skin)"/><path d="M182 240C192 254 208 254 218 240V262C208 270 192 270 182 262Z" fill="#c48466" opacity=".45"/><path d="M164 322Q182 316 196 324M204 324Q218 316 236 322" stroke="#b9805f" stroke-width="2" fill="none" opacity=".45" stroke-linecap="round"/><path d="M84 368C130 358 168 362 200 372C232 362 270 358 316 368L326 480H74Z" fill="url(#kz-dress)"/><path d="M78 392C82 352 92 326 112 312L136 304C124 340 118 380 124 420L132 480H74Z" fill="#7c1430"/><path d="M322 392C318 352 308 326 288 312L264 304C276 340 282 380 276 420L268 480H326Z" fill="#7c1430"/><path d="M136 304C124 340 118 380 124 420L132 480M264 304C276 340 282 380 276 420L268 480" stroke="#b52348" stroke-width="2" fill="none" opacity=".8"/><path d="M140 392C170 386 190 404 200 440L196 480H150C146 450 142 420 140 392Z" fill="url(#kz-sheen)"/><path d="M84 368C130 358 168 362 200 372C232 362 270 358 316 368" stroke="#ff4d6a" stroke-width="1.5" fill="none" opacity=".45"/><path d="M150 364L156 304M250 364L244 304" stroke="#0f0b12" stroke-width="3.5" stroke-linecap="round"/><path d="M182 258Q200 266 218 258V266Q200 274 182 266Z" fill="#0f0b12"/><circle cx="200" cy="273" r="5" fill="#d61f45"/><circle cx="198.5" cy="271.5" r="1.6" fill="#fff" opacity=".7"/><path d="M150 160C150 115 175 98 200 98C228 98 252 116 252 160C252 200 236 232 214 246C206 251 194 251 186 246C166 232 150 200 150 160Z" fill="url(#kz-skin)"/><path d="M232 120C248 140 252 170 246 196C240 220 228 238 214 246C226 226 236 196 232 120Z" fill="#b97a5c" opacity=".25"/><ellipse cx="170" cy="196" rx="13" ry="7" fill="#ea8a82" opacity=".22"/><ellipse cx="231" cy="196" rx="12" ry="7" fill="#ea8a82" opacity=".2"/><path d="M160 151Q176 140 192 147" stroke="#1d1218" stroke-width="2.8" fill="none" stroke-linecap="round"/><path d="M208 146Q226 135 241 148" stroke="#1d1218" stroke-width="2.8" fill="none" stroke-linecap="round"/><ellipse cx="178" cy="160" rx="17" ry="6" fill="#7a3a6a" opacity=".35"/><path d="M162 169Q178 155 194 166Q179 177 162 169Z" fill="#fff"/><circle cx="179" cy="167" r="6.6" fill="#3f6b4f"/><circle cx="179" cy="167" r="3.1" fill="#0c0a0a"/><circle cx="181" cy="165" r="1.5" fill="#fff"/><path d="M162 168Q178 155 194 165L199 161" stroke="#120c0c" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M164 168L155 162" stroke="#120c0c" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="222" cy="160" rx="17" ry="6" fill="#7a3a6a" opacity=".35"/><path d="M206 166Q222 155 238 169Q222 177 206 166Z" fill="#fff"/><circle cx="222" cy="167" r="6.6" fill="#3f6b4f"/><circle cx="222" cy="167" r="3.1" fill="#0c0a0a"/><circle cx="224" cy="165" r="1.5" fill="#fff"/><path d="M206 165Q222 155 238 168" stroke="#120c0c" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M236 168L246 162" stroke="#120c0c" stroke-width="2.4" stroke-linecap="round"/><path d="M168 160L166 156M174 158L173 154M216 158L217 154M223 158L225 154" stroke="#120c0c" stroke-width="1.4" stroke-linecap="round"/><path d="M168 174Q179 178 190 172M211 172Q222 178 233 174" stroke="#8a5a48" stroke-width="1" fill="none" opacity=".5"/><path d="M201 172Q198 189 194 197Q199 202 206 199" stroke="#b97a5c" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M184 216Q192 209 200 212Q208 208 218 212Q209 219 200 219Q192 219 184 216Z" fill="url(#kz-lip)"/><path d="M185 216Q200 230 216 213Q201 223 185 216Z" fill="#c71d39"/><ellipse cx="204" cy="221" rx="4.5" ry="1.4" fill="#fff" opacity=".4"/><path d="M150 150C146 116 174 94 206 94C242 94 264 120 258 164C246 130 222 116 196 118C176 122 160 134 150 150Z" fill="url(#kz-hair)"/><path d="M206 94C184 104 166 126 156 158C152 138 151 122 156 112C168 100 186 94 206 94Z" fill="#2b1b21"/><path d="M250 148C270 190 262 232 278 272C290 306 282 342 262 364C270 332 262 302 248 276C236 250 244 204 238 160Z" fill="url(#kz-hair)"/><path d="M258 180C266 214 262 246 272 274" stroke="#4a333b" stroke-width="2.4" fill="none" opacity=".8" stroke-linecap="round"/><path d="M178 110C196 104 222 106 240 118" stroke="#4a333b" stroke-width="2.4" fill="none" opacity=".7" stroke-linecap="round"/><path d="M170 82C188 74 214 74 236 82" stroke="#6a4a55" stroke-width="5" fill="none" opacity=".55" stroke-linecap="round"/><path d="M151 186V200" stroke="url(#kz-gold)" stroke-width="2"/><path d="M151 200C146 208 146 214 151 218C156 214 156 208 151 200Z" fill="url(#kz-gold)"/><path d="M150 160C150 200 166 232 186 246" stroke="#ff4d6a" stroke-width="2" fill="none" opacity=".55" stroke-linecap="round"/></svg>`,tilki:`<svg viewBox="0 0 400 480"><defs><linearGradient id="tl-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1a2c"/><stop offset="1" stop-color="#14262a"/></linearGradient><radialGradient id="tl-spot" cx="50%" cy="38%" r="55%"><stop offset="0" stop-color="#1f4a52" stop-opacity=".9"/><stop offset="1" stop-color="#0f1a2c" stop-opacity="0"/></radialGradient><linearGradient id="tl-skin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e2ad86"/><stop offset=".6" stop-color="#d49c76"/><stop offset="1" stop-color="#b47c5a"/></linearGradient><linearGradient id="tl-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2f1e"/><stop offset="1" stop-color="#22140c"/></linearGradient><linearGradient id="tl-suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c3b55"/><stop offset=".5" stop-color="#1a2438"/><stop offset="1" stop-color="#253350"/></linearGradient><linearGradient id="tl-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f5f8"/><stop offset="1" stop-color="#c9ced8"/></linearGradient></defs><rect width="400" height="480" fill="url(#tl-bg)"/><rect width="400" height="480" fill="url(#tl-spot)"/><g opacity=".55"><circle cx="52" cy="80" r="18" fill="#5ad1c8" opacity=".3"/><circle cx="350" cy="90" r="24" fill="#ffd27a" opacity=".22"/><circle cx="326" cy="36" r="10" fill="#7aa7ff" opacity=".4"/><circle cx="66" cy="160" r="12" fill="#ffd27a" opacity=".28"/><circle cx="372" cy="210" r="14" fill="#5ad1c8" opacity=".28"/><circle cx="30" cy="250" r="20" fill="#7aa7ff" opacity=".2"/><circle cx="112" cy="36" r="8" fill="#fff" opacity=".25"/><circle cx="292" cy="160" r="7" fill="#fff" opacity=".2"/></g><path d="M178 228V300H222V228Z" fill="url(#tl-skin)"/><path d="M178 244C190 260 210 260 222 244V268C210 278 190 278 178 268Z" fill="#9c6448" opacity=".45"/><path d="M150 300C166 290 178 284 182 280L200 330L218 280C222 284 234 290 250 300L232 480H168Z" fill="url(#tl-shirt)"/><path d="M182 280L200 330L218 280L210 276L200 300L190 276Z" fill="url(#tl-skin)"/><path d="M182 280L170 312L194 318L200 330M218 280L230 312L206 318L200 330" fill="#e8ebf0" stroke="#aeb4c0" stroke-width="1.2"/><path d="M182 282C158 292 126 300 104 314C84 328 74 354 70 394V480H180L172 380L150 300C164 292 176 286 182 282Z" fill="url(#tl-suit)"/><path d="M218 282C242 292 274 300 296 314C316 328 326 354 330 394V480H220L228 380L250 300C236 292 224 286 218 282Z" fill="url(#tl-suit)"/><path d="M150 300L172 380L160 392L136 318ZM250 300L228 380L240 392L264 318Z" fill="#141c2c"/><path d="M150 300L172 380M250 300L228 380" stroke="#4a5d82" stroke-width="2" fill="none"/><path d="M262 340L292 336" stroke="#e8ebf0" stroke-width="5" stroke-linecap="round"/><path d="M266 338L272 330L278 338" fill="#5ad1c8"/><path d="M104 314C84 328 74 354 70 394" stroke="#5ad1c8" stroke-width="2.5" fill="none" opacity=".45" stroke-linecap="round"/><path d="M146 158C146 112 172 94 200 94C230 94 254 112 254 158C254 196 244 226 222 244C210 254 190 254 178 244C156 226 146 196 146 158Z" fill="url(#tl-skin)"/><path d="M234 118C250 140 254 172 248 198C242 222 232 238 222 244C232 222 238 194 234 118Z" fill="#9c6448" opacity=".25"/><path d="M160 200C166 226 182 244 200 246C218 244 234 226 240 200C232 222 218 234 200 236C182 234 168 222 160 200Z" fill="#3a2a24" opacity=".18"/><path d="M184 212Q200 206 216 212Q200 216 184 212Z" fill="#3a2a24" opacity=".25"/><path d="M144 150C138 104 168 76 204 76C244 76 266 104 258 150C252 128 238 112 214 110C192 108 182 118 168 118C158 124 150 136 144 150Z" fill="url(#tl-hair)"/><path d="M168 118C186 96 226 92 250 112" stroke="#7a5236" stroke-width="3" fill="none" opacity=".8" stroke-linecap="round"/><path d="M146 150V172M256 150V172" stroke="#22140c" stroke-width="6" stroke-linecap="round"/><path d="M160 146Q176 138 192 144" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M208 142Q224 134 242 142" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M164 164Q178 156 192 162Q178 170 164 164Z" fill="#fff"/><circle cx="178" cy="163" r="5.4" fill="#5b7fa8"/><circle cx="178" cy="163" r="2.6" fill="#0c0a0a"/><circle cx="180" cy="161" r="1.3" fill="#fff"/><path d="M163 163Q178 153 193 161" stroke="#1a120c" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M208 162Q222 156 236 164Q222 170 208 162Z" fill="#fff"/><circle cx="222" cy="163" r="5.4" fill="#5b7fa8"/><circle cx="222" cy="163" r="2.6" fill="#0c0a0a"/><circle cx="224" cy="161" r="1.3" fill="#fff"/><path d="M207 161Q222 152 237 163" stroke="#1a120c" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M202 168Q199 186 194 194Q200 199 207 196" stroke="#9c6448" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M184 218Q198 224 214 216Q220 213 222 209" stroke="#7a3b2a" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M188 224Q200 230 212 224" stroke="#9c6448" stroke-width="1.4" fill="none" opacity=".5"/><path d="M146 158C146 196 156 226 178 244" stroke="#5ad1c8" stroke-width="2" fill="none" opacity=".5" stroke-linecap="round"/></svg>`};
 const AJ={kuzgun:{id:"kuzgun",ad:"Lara",soy:"Veyra",kod:"Kuzgun",rk:"nova",cins:"k",unv:"sanat koleksiyoncusu",yer:"Bir gala gecesinde",tag:["Varlıklı aileden","Çok sosyal","Geçmişi belirsiz"],
   soz:"Herkes sizden bahsediyor. Bir çip şirketini sıfırdan kuran biriyle tanışmayı çok istiyordum. Bana biraz şirketinizi anlatır mısınız?",davet:"Akşam yemeğine davet et",
@@ -543,7 +557,7 @@ function agacCiz(){
 /* kurulum */
 function kur(w){
  const z=ZR[w.zr],rn=RENK[w.renk];
- S={v:5,zr:w.zr,yil:2026,son:2076,para:z.para,itibar:50,tech:3.5,stok:0,ar:1,guv:1,hisse:30,hist:[30],tepe:30,oto:false,tab:"sirket",
+ S={v:5,zr:w.zr,yil:2026,son:2076,para:z.para,itibar:50,tech:3.5,stok:0,ar:1,guv:1,hisse:30,hist:[30],tepe:30,oto:false,tab:"hat",
   sirket:{ad:w.sir.trim()||"Voltrix",renk:rn},soy:w.soy.trim()||"Akarsu",
   urun:{ad:"X-1",kalite:3.5,seg:w.seg,kon:"ana",ozel:"hiz",renk:rn,yil:2026,gen:1},gel:null,urunler:[],
   kap:{ham:30,fab:24,bel:28,pak:32,loj:36},lvl:{ham:0,fab:0,bel:0,pak:0,loj:0},insa:[],mods:[],flag:{},kul:{},ba:[],haber:[],tmp:{},
@@ -596,7 +610,7 @@ function tavsiye(h){
  const acilir=ARS.filter(n=>!ar(n.id)&&n.on.every(ar)&&S.ap>=n.m);if(acilir.length)return{t:`${S.ap} araştırma puanın var. Yetenek ağacında açabileceğin ${acilir.length} teknoloji bekliyor.`,s:`Örneğin ${acilir[0].ad}: ${acilir[0].a}.`,b:"Yetenek ağacını aç",f:()=>sira(()=>agacGoster("yetenek"))};
  const ust=Math.max(...S.rakip.map(r=>r.kal));
  if(ust>kalite()+1.5)return{t:"Rakipler teknolojide öne geçti, pazar payımız eriyor.",s:`En iyi rakip ${ust.toFixed(1)}, biz ${kalite().toFixed(1)}.`,b:S.ar<3?"Ar-Ge'yi artır":null,f:()=>{S.ar++}};
- if(!S.ortak.some(o=>o.kalan>0)&&S.tab!=="ortak"&&S.teklif.some(o=>S.para>=o.m*1.6))return{t:"Kasada boşta duran para var. Bir ortaklık her yıl düzenli getiri sağlar.",s:"Ortaklar sekmesindeki tekliflere bak.",b:"Ortaklara git",f:()=>{S.tab="ortak"}};
+ if(!S.ortak.some(o=>o.kalan>0)&&S.tab!=="pazar"&&S.teklif.some(o=>S.para>=o.m*1.6))return{t:"Kasada boşta duran para var. Bir ortaklık her yıl düzenli getiri sağlar.",s:"Pazar ekranındaki ortaklık tekliflerine bak.",b:"Ortaklıklara git",f:()=>{S.tab="pazar";scrollTo(0,0)}};
  if(!c.es&&c.yas>=32&&c.yas<=52&&!S.aile.length)return{t:"Hanedanın geleceği için bir aile kurmayı düşünebilirsin. İstersen yöneticilerinden birini de varis olarak yetiştirebilirsin.",s:"Aile sekmesinden eş arayabilir ya da evlat edinebilirsin.",b:"Eş ara",f:()=>sira(esAra)};
  if(c.es&&c.es.cins===c.cins&&!S.aile.length&&c.yas>=36&&c.yas<=58)return{t:"Varis için evlat edinmeyi düşünebilirsiniz.",s:"Ya da yöneticilerinden birini yetiştirebilirsin.",b:`Evlat edin · ${M(25)}M`,f:evlatEdin};
  if(S.guv===0)return{t:"Güvenlik gevşek. Sızıntı olayları daha sık gelir.",s:"Normal seviye çoğu zaman yeterli.",b:"Güvenliği normale al",f:()=>{S.guv=1}};
@@ -658,12 +672,14 @@ function render(){
  const dl=LNK.find(l=>l.id===h.dar);
  $("#altbaslik").textContent=h.talep<h.uretim?"Talep üretimin altında: fazla kapasite boşa para yakıyor.":`Şu an ${dl.ad.toLowerCase()} hattı tıkıyor. Ürünler orada birikiyor.`;
  $("#ozet").innerHTML=`<span>Beklenen satış <b>${h.satis}</b></span><span>Fiyat <b>${h.fiyat.toFixed(2)}$</b></span><span>Gelir <b>${fm(h.gelir)}</b></span><span>Gider <b>${fm(h.gider)}</b></span><span>Kâr <b class="${h.kar<0?"neg":"poz"}">${fm(h.kar)}</b></span><span>Stok <b>${S.stok}</b></span>`;
- const TB=[["sirket","Şirket"],["urun","Ürün"],["agac","Ağaçlar"],["ortak","Ortaklar"],["aile","Aile"],["rakip","Rakipler"],["hedef","Hedefler"],["haber","Haberler"]];
- $("#tabs").innerHTML=TB.map(([id,ad])=>`<button role="tab" data-tab="${id}" aria-selected="${S.tab===id}">${ad}${(id==="urun"&&S.gel)||(id==="agac"&&ARS.some(n=>!ar(n.id)&&n.on.every(ar)&&S.ap>=n.m))?'<span class="rozet">!</span>':""}</button>`).join("");
- $("#panel").innerHTML=({sirket:pSirket,urun:pUrun,arge:pArge,ortak:pOrtak,aile:pAile,rakip:pRakip,hedef:pHedef,haber:pHaber}[S.tab]||pSirket)(h);
- $("#agacb").classList.toggle("nokta",ARS.some(n=>!ar(n.id)&&n.on.every(ar)&&S.ap>=n.m));
+ if(!["hat","urun","pazar","aile","hedef"].includes(S.tab))S.tab={sirket:"hat",rakip:"pazar",ortak:"pazar",haber:"hedef",basari:"hedef"}[S.tab]||"hat";
+ const apV=ARS.some(n=>!ar(n.id)&&n.on.every(ar)&&S.ap>=n.m);
+ $("#nav").innerHTML=NAV.map(([id,ad,ic])=>`<button data-nav="${id}"${S.tab===id?' aria-current="page"':""} class="${(id==="urun"&&S.gel)||(id==="agac"&&apV)?"nokta":""}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg>${ad}</button>`).join("");
+ $("#s-hat").hidden=S.tab!=="hat";$("#ekb").hidden=S.tab==="hat";$("#ekb").parentElement.style.paddingTop=S.tab==="hat"?"0":"";
+ if(EKB[S.tab]){$("#ekbt").textContent=EKB[S.tab][0];$("#ekbs").textContent=EKB[S.tab][1]}
+ $("#panel").innerHTML=S.tab==="hat"?pSirket(h):S.tab==="urun"?pUrun():S.tab==="pazar"?pRakip(h)+'<hr class="ayir">'+pOrtak():S.tab==="aile"?pAile():pHedef()+'<hr class="ayir">'+pHaber();
  $("#sonhaber").textContent=S.haber[0]?S.haber[0].t:"";
- if(S.tab==="sirket")spark();
+ if(S.tab==="hat")spark();
  if(!acik&&!S.bitti&&S.hazir)LS.set("sh-kayit",S);
 }
 function pSirket(h){return `<div class="cols"><div><h3>Hisse ve değer</h3><div class="fig"><svg id="spark" role="img" aria-label="Hisse fiyatı geçmişi"></svg></div>
@@ -1071,9 +1087,9 @@ document.addEventListener("click",ev=>{
  const d=b.dataset;
  if(b.id==="bitir")return yilBitir();
  if(b.id==="rehber"){sira(()=>rehber());return}
- if(b.id==="agacb"){sira(agacSec);return}
+ if(d.nav){if(d.nav==="agac"){sira(agacSec);return}S.tab=d.nav;scrollTo(0,0)}
  if(d.soy){sira(()=>agacGoster("soy"));return}
- if(d.tab){if(d.tab==="agac"){sira(agacSec);return}S.tab=d.tab}
+ if(d.nav){}
  else if(d.tv){const t=S.tmp.tv;if(t&&t.f)t.f()}
  else if(d.up)genislet(LNK.find(x=>x.id===d.up));
  else if(d.iptal){const i=S.insa.findIndex(x=>x.id===d.iptal&&x.y===S.yil);if(i>=0){pa(S.insa[i].m);hb(`${LNK.find(l=>l.id===d.iptal).ad} genişletmesi iptal edildi.`);S.insa.splice(i,1)}}

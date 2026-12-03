@@ -24,7 +24,8 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - **Ar-Ge ağacı:** Ar-Ge bütçen her yıl araştırma puanı kazandırır. Bu puanlarla üretim, tedarik, ürün ve pazar dallarında kalıcı teknolojiler açarsın.
 - **Ortaklıklar:** başka şirketlere bir kerelik yatırım yapar, süre boyunca her yıl getiri alırsın.
 - **Hedefler:** ekranın üstünde her zaman üç ödüllü hedef olur.
-- **Ağaçlar:** alttaki Ağaçlar düğmesinden budaklı soy ağacını, şirket ağacını (yönetim kurulu, yöneticiler, ortaklar, hat) ve yetenek ağacını açarsın.
+- **Ekranlar:** alttaki menüden Üretim, Ürün, Pazar, Aile ve Hedefler ekranları arasında geçersin.
+- **Ağaçlar:** alttaki menüde Ağaçlar'a basınca budaklı soy ağacını, şirket ağacını (yönetim kurulu, yöneticiler, ortaklar, hat) ve yetenek ağacını açarsın.
 - **Ajanlar:** rakipler sana çekici ajanlar gönderir. Tanışma, evlenme teklifi, evden sızan bilgiler, maskenin düşmesi ve çift ajan seçeneği var.
 - **İflas:** kasa yıl sonunda eksideyse uyarı gelir. Ertesi yıl da eksideysen oyun biter.
 - **Puan ve rekorlar:** oyun sonunda puan alırsın, en iyi 10 skor saklanır.
