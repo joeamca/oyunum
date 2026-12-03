@@ -103,3 +103,11 @@ Not: Rekorlara herkes yazabildiği için hile yapılabilir. İleride sunucu tara
 5. Rakip şirketin bir yapay zekâ olarak kendi kararlarını vermesi.
 6. Zorluk seviyeleri ve sonsuz mod.
 7. Ses ve animasyon cilası.
+
+## v0.8 — Kolay başla, derinleş
+- **Seviye ve XP:** satış, kâr, hedef, mini oyun ve lansman XP verir. Başta sadece üretim açık; Ürün (Sv 2), Aile (Sv 3), Pazar (Sv 4), Ağaçlar (Sv 5) sırayla açılır.
+- **Güç kartları:** her seviye atlayışında 3 karttan biri seçilir (yaygın/nadir/efsane). Kartlar birikir, her oyun farklı bir yapı kurar.
+- **Kâr serisi:** üst üste 3+ kârlı yıl bonus getirir, zarar seriyi bozar.
+- **Günlük ödül:** her gün girişte jeton, üst üste günlerde artar.
+- **Müzik:** hafif arka plan müziği (aç/kapa), ses ve müzik düğmeleri ikonlu.
+- **Hareket:** kasa sayarak değişir, üst çubukta XP ilerleme çubuğu.
