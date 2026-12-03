@@ -111,3 +111,8 @@ Not: Rekorlara herkes yazabildiği için hile yapılabilir. İleride sunucu tara
 - **Günlük ödül:** her gün girişte jeton, üst üste günlerde artar.
 - **Müzik:** hafif arka plan müziği (aç/kapa), ses ve müzik düğmeleri ikonlu.
 - **Hareket:** kasa sayarak değişir, üst çubukta XP ilerleme çubuğu.
+
+## v0.9 — Gerçek yüzler
+- **Kadro:** 20 çalışan portreli (img/p). Yöneticiler (CTO/CFO/COO) kadrodan atanır, istasyonların şefleri kartın köşesinde görünür, sızıntı mini oyunundaki şüpheliler gerçek çalışanlardır, şirket içi olaylarda konuya göre ilgili çalışan konuşur. Bazı çalışanların birden çok görünümü var; her oyunda rastgele biri seçilir.
+- **Ajanlar:** Lara Veyra, Elara Solace, Bianca Rossi, Mei Lin, Zeynep Kılıç ve Yiğit Keskin portreli. Hangi ajanın geleceği ve hangi rakip için çalıştığı her oyunda rastgele.
+- **İşe alım ve köstebek:** "Başvuru" olayı: aday bazen gerçek bir yetenek, bazen kılık değiştirmiş ajan. Referans araştırması ajanı yakalar; doğrudan işe alınan ajan köstebek olur, rakibi güçlendirir ve birkaç yıl sonra yakalanır.
