@@ -1,0 +1,55 @@
+# Tasarım notları
+
+## Kimlik
+
+Kriz dolu bir piyasada nesilden nesile ayakta kalmaya çalışan bir aile teknoloji şirketi. Herkesin oynayabileceği bir oyun hedefleniyor: öğrenmesi kolay, ustalaşması zor.
+
+## Temel sistemler (prototipte var)
+
+**Üretim hattı ve dinamik darboğaz.** Hat beş istasyondan oluşur: Hammadde → Fabrika → Bellek → Paketleme → Lojistik. Üretim en dar istasyonun kapasitesine eşittir. Olaylar istasyonlara geçici çarpanlar ekler, bu yüzden darboğaz sürekli yer değiştirir. Genişletme kademeli olarak pahalılaşır ve inşaat 1–2 yıl sürer. Toplam kapasite gideri artırdığı için her yeri genişletmek kârlı değildir. Bu yapı Kısıtlar Teorisi'nin (Goldratt) oyunlaştırılmış halidir.
+
+**Pazar.** Pazar yılda %4,5 büyür. Pazar payını teknoloji farkı, itibar ve CEO özellikleri belirler. Üretim talebin altında kalırsa fiyat yükselir, üstüne çıkarsa düşer. Satılamayan ürün stoğa girer ve tutma maliyeti vardır.
+
+**Hisse.** Hisse fiyatı kâr, kasa, itibar, teknoloji farkı ve üretime göre yumuşatılarak hesaplanır. Bazı olaylar piyasa havasını (duygu çarpanı) değiştirir. Oyunun skoru budur.
+
+**Olaylar.** 22 olay kartı vardır. Her kartta 2–3 seçenek bulunur ve kartın etkisi yıllarca sürebilir. Bazı kartlar zincirleme çalışır: balon şişer, sonra patlar; susturulan iddiacı geri döner. Aynı kart 5 yıl içinde tekrar gelmez. Sızıntı olasılığı güvenlik seviyesine bağlıdır.
+
+**Hanedan.** CEO her yıl yaşlanır ve 62 yaşından sonra ölüm riski artar. Sağlık olayında dinlenmek bu riski azaltır. Varislerin 2 özelliği, bir yetenek puanı (1–5), bir hazırlık yüzdesi ve bir sadakat değeri vardır. Kurul desteği = yetenek × 11 + hazırlık × 0,45 + itibar etkisi. %55'in altında kalan aday ancak zorla atanabilir. Seçilmeyen varislerin sadakati düşer ve küsenler restleşme olayını tetikler.
+
+**Mini oyun: sızıntı avı.** Şüphelilere sahte bilgi verirsin. Bilgi rakipte ortaya çıkarsa sızdıran o gruptadır. En fazla 3 tuzak hakkın vardır. Bu aslında ikili aramadır: 5–6 şüpheli 3 turda bulunabilir. "Ekibe bırak" seçeneği sonucu şansa bırakır.
+
+**Sonlar.** 2060'a ulaşmak, iflas (ilk seferde bir kurtarma paketi teklif edilir), kurulun dışarıdan CEO ataması ya da uygun varis olmaması.
+
+## Eğlence ve kolaylık katmanı (v0.2)
+
+- **Danışman Nermin:** durumu okuyup tek bir öneri yapar (darboğazı genişlet, varisi yönetime al, Ar-Ge'yi ayarla). Önerinin yanında tek tıkla uygulama düğmesi bulunur.
+- **Zorluk:** Kolay, Normal ve Zor seviyeleri; başlangıç parası, kriz sertliği, kurul eşiği, olay sıklığı ve kurtarma hakkı değişir.
+- **Kâr önizlemesi:** her genişletme düğmesinin altında yıllık kâra etkisi yazar.
+- **Geri alma:** aynı yıl başlatılan inşaat ücretsiz iptal edilebilir.
+- **Otomatik genişletme:** açıldığında, kasa elverirse darboğaz yıl sonunda kendiliğinden genişletilir.
+- **Gazete kartları:** olaylar kategori rozetli manşetler olarak gelir. Karar sonrası kasa, itibar, hisse ve teknoloji değişimi rozetlerle gösterilir.
+- **Geri bildirim:** yıl sonu bildirimleri, beş yılda bir harf notlu dönem karnesi, konfeti.
+- **Başarımlar:** 11 başarım; oyunlar arası tarayıcıda saklanır.
+- **Portreler:** her karakterin kimliğinden üretilen çizim yüz; yaşlandıkça saçı ağarır, mühendislerin gözlüğü olur.
+- **Kayıt:** oyun tarayıcıya otomatik kaydedilir.
+
+## v0.3 değişiklikleri
+
+- **Sıfırdan başlangıç:** 3 adımlı kuruluş sihirbazı. Ad, aile adı, cinsiyet, yüz (6 seçenek), karakter özellikleri (yeniden çekilebilir), şirket adı, rengi, pazar (oyun kartı, yapay zekâ çipi, mobil çip) ve zorluk seçilir. CEO 30 yaşında ve bekâr başlar. Oyun 2076'da biter.
+- **Pazar modeli:** pazar payı artık oyuncunun çip kalitesi, itibarı ve konumu ile üç rakibin kalitesi ve marka gücüne göre hesaplanır. Rakipler her yıl ilerler, oyuncu öne geçince aradaki farkın bir kısmını kapatır.
+- **Ürün tasarımı:** Ar-Ge bir birikim üretir. Yeni nesil çip tasarlanınca kalite bu birikime eşitlenir. Çip eskidikçe kalite düşer. Tasarımda ad, pazar, konum (ekonomik, ana akım, premium), özellik (hız, verimlilik, güvenilirlik) ve renk seçilir. 1 yıl sonra lansman ekranı ve inceleme puanı gelir.
+- **Aile:** eş arama ekranında tercih (kadınlar, erkekler, fark etmez) sorulur ve 3 aday gelir. Her eş adayının bir özelliği vardır. Farklı cinsiyetten eşlerin her yıl çocuk sahibi olma ihtimali vardır. Her CEO evlat edinebilir. Doğan ya da evlat edinilen çocuğa oyuncu isim koyar.
+- **Yöneticiler:** CTO, CFO ve COO. Yetenekleri, sadakatleri ve özellikleri vardır, emekli olunca yerlerine yenileri gelir. Veraset ekranında aile dışı aday olarak çıkarlar. Yönetici seçilirse şirket aile dışına geçer ve soyadı değişir.
+- **Güncel olaylar:** CEO skandalı (istifa, geçici CEO, kurulun hükümet görüşüyle geri çağırması), ihracattan devlete %15 pay, gece yarısı gelen gümrük vergisi, devlet ortaklığı, kredili çip fonu ve kredi balonu, veri merkezlerinin yol açtığı bellek kıtlığı, ekipman gecikmesi, yapay zekâya fren çağrısı, rakip hamleleri.
+- **Karakterler:** olaylar konuşan bir karakterle gelir: kurgusal Başkan Harlan Rook, Sanayi Bakanı Aydan Er, muhabir Ece Tan, Danışman Nermin, rakip CEO'lar, aile üyeleri ve yöneticiler. Portre animasyonlu ve konuşma balonu var.
+- **Arayüz:** ürünler hat boyunca ikon olarak akar (cevher, çip, ekran kartı, kutu, tır). Akış hızı istasyon kapasitesine göre değişir, darboğazın önünde ürünler birikir. Alt kısım sekmelere ayrıldı: Şirket, Ürün, Aile, Rakipler, Başarımlar, Haberler. Olay maliyetleri şirketin büyüklüğüne göre ölçeklenir.
+
+## Yol haritası
+
+1. Denge ayarı: kazanma oranı, olay sıklığı ve genişletme maliyetleri. Şu anki sayılar ilk tahmin.
+2. Kalıcı ilerleme: oyunlar arası deneyim, açılan başlangıç şirketleri ve senaryolar (çip kıtlığı, YZ balonu).
+3. Günlük senaryo: herkes aynı tohumla oynar, sonuç paylaşılabilir bir kart olarak çıkar.
+4. Daha fazla mini oyun: pazarlık diyaloğu, zamana karşı kriz yönetimi.
+5. Rakip şirketin bir yapay zekâ olarak kendi kararlarını vermesi.
+6. Zorluk seviyeleri ve sonsuz mod.
+7. Ses ve animasyon cilası.
