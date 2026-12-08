@@ -140,3 +140,15 @@ Not: Rekorlara herkes yazabildiği için hile yapılabilir. İleride sunucu tara
 - **Rastgelelik:** her oyun bir dönemle başlar (çip kıtlığı, ticaret savaşları, ucuz para, yapay zekâ çılgınlığı, kırılgan tedarik, sert rekabet). Dönem olay türlerinin sıklığını ve başlangıç etkilerini belirler. Beş rastgele karakterle tanışık başlanır; rakiplerin başlangıç kalitesi oyundan oyuna değişir.
 - **Sadeleştirme:** ortaklıklar, hisse yapısı ve haber arşivi açılır kapanır bölümlere alındı.
 - **Hareket:** ekran değişince içerik yumuşakça gelir, yıl değişince yıl sayısı kayar, diyalogda portre, not ve seçenekler sırayla belirir. Hareket azaltma tercihi açıksa hepsi kapanır.
+
+## v0.14: retro arcade mini oyunlar
+
+Ortak bir canvas motoru üzerinde beş özgün arcade oyunu. Düşmanlar olayla ilgili kişilerin portreleri. Telefonda dokunmatik tuşlar ve kaydırma, bilgisayarda ok tuşları ve boşluk. Her oyunda "Ekibe bırak" ile atlama seçeneği var.
+
+- **Rakip hücumu (nişancı):** rakip CEO ve ekibi sıra sıra iner, çip gemisiyle vurulur, fiyat etiketlerinden kaçılır. Kazanırsan rakip geriler ve talep artar.
+- **Labirent:** belgeler toplanırken müfettişler ya da muhabirler peşinden gelir. Denetim ve basın olaylarında çıkar.
+- **Devre yılanı:** yeni çip tasarlanınca transistörler birbirine bağlanır; her bağlantı kaliteyi artırır (en fazla +1,5). Rakip CEO'lar engeldir.
+- **Spot piyasa (yakalama):** düşen gofretler ve bellekler yakalanır, spekülatörlerin yüzlerinden kaçılır. Tedarik krizlerinde çıkar.
+- **Bürokrasi duvarı (tuğla kırma):** form tuğlaları top ile yıkılır; bakan ve başkanın yüzlü tuğlaları iki vuruşta düşer. Ruhsat ve ihracat olaylarında çıkar.
+
+Mini oyunlar artık daha sık gelir (en geç üç yılda bir) ve dört yeni olaydan (rakip saldırısı, spot piyasa fırsatı, sürpriz denetim, ruhsat bürokrasisi) ya da mevcut krizlerdeki yeni seçeneklerden açılır.
