@@ -1299,12 +1299,13 @@ const MODAD={talep:"Talep",fiyat:"Satış fiyatı",gider:"Giderler",link:"Üreti
 function modYaz(m){const y=Math.round(Math.abs(m.c-1)*100),art=m.c>1,iyi=m.t==="gider"?!art:art;return{iyi,t:`${MODAD[m.t]||m.ad} %${y} ${art?"artar":"düşer"}`,ad:m.ad,k:m.k}}
 function fark(o){
  const h=hesap(),T=[],M2=[];let iy=0,ko=0;
- const tile=(ad,d,txt)=>{if(!d)return;d>0?iy++:ko++;T.push(`<div class="ft ${d>0?"iyi":"kotu"}"><small>${ad}</small><b>${d>0?"▲":"▼"} ${txt}</b></div>`)};
+ const tile=(ad,d,txt,w)=>{if(!d)return;d>0?iy+=w:ko+=w;T.push(`<div class="ft ${d>0?"iyi":"kotu"}"><small>${ad}</small><b>${d>0?"▲":"▼"} ${txt}</b></div>`)};
  const dp=Math.round(S.para-o.p),dk=o.k==null?0:Math.round(h.kar-o.k),di=Math.round(S.itibar-o.i),dh=Math.round((S.hisse/o.h-1)*100),dy=Math.round((h.pay-o.pay)*100);
- tile("Kasa",dp,`${sg(dp)}M$`);tile("Yıllık kâr",dk,`${sg(dk)}M$`);tile("İtibar",di,sg(di));tile("Hisse",dh,`%${sg(dh)}`);tile("Pazar payı",dy,`${sg(dy)} puan`);
+  const olck=Math.max(M(30),Math.abs(o.k||0),Math.abs(h.kar)),ag=(d,bol)=>Math.min(3,Math.abs(d)/bol);
+ tile("Kasa",dp,`${sg(dp)}M$`,ag(dp,olck));tile("Yıllık kâr",dk,`${sg(dk)}M$`,ag(dk,olck/1.5));tile("İtibar",di,sg(di),ag(di,6));tile("Hisse",dh,`%${sg(dh)}`,ag(dh,12));tile("Pazar payı",dy,`${sg(dy)} puan`,ag(dy,3));
  if(S.aile.length>o.a){iy++;M2.push(`<li class="iyi">Aileye yeni bir üye katıldı</li>`)}if(S.aile.length<o.a){ko++;M2.push(`<li class="kotu">Aileden biri ayrıldı</li>`)}
- for(const m of S.mods.slice(o.m)){const y=modYaz(m);y.iyi?iy++:ko++;M2.push(`<li class="${y.iyi?"iyi":"kotu"}"><b>${y.t}</b> <span>${esc(y.ad)} · ${y.k} yıl sürer</span></li>`)}
- const v=!iy&&!ko?["Bir şey değişmedi","nt"]:iy&&!ko?["İyi hamle","iyi"]:ko&&!iy?["Ağır darbe","kotu"]:iy>=ko?["Bedeli var ama değdi","ort"]:["Pahalıya patladı","ort"];
+ for(const m of S.mods.slice(o.m)){const y=modYaz(m),w=Math.min(1.5,.4+Math.abs(m.c-1)*3*Math.min(m.k||1,3)/2);y.iyi?iy+=w:ko+=w;M2.push(`<li class="${y.iyi?"iyi":"kotu"}"><b>${y.t}</b> <span>${esc(y.ad)} · ${y.k} yıl sürer</span></li>`)}
+ const v=iy<.15&&ko<.15?["Bir şey değişmedi","nt"]:ko<.15?["İyi hamle","iyi"]:iy<.15?(ko>=2.5?["Ağır darbe","kotu"]:ko>=1.2?["Zarar ettin","kotu"]:["Küçük bir bedel","ort"]):iy>=ko?["Bedeli var ama değdi","ort"]:iy>=ko*.5?["Başa baş","ort"]:ko>=2.5?["Pahalıya patladı","kotu"]:["Pahalıya patladı","ort"];
  return `<div class="sncv ${v[1]}">${v[1]==="iyi"?"✓ ":v[1]==="kotu"?"▼ ":""}${v[0]}</div>${T.length?`<div class="fts">${T.join("")}</div>`:""}${M2.length?`<ul class="fms">${M2.join("")}</ul>`:""}`;
 }
 const diyalog=o=>{const k=o.k;
