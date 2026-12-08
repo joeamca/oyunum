@@ -152,3 +152,12 @@ Ortak bir canvas motoru üzerinde beş özgün arcade oyunu. Düşmanlar olayla 
 - **Bürokrasi duvarı (tuğla kırma):** form tuğlaları top ile yıkılır; bakan ve başkanın yüzlü tuğlaları iki vuruşta düşer. Ruhsat ve ihracat olaylarında çıkar.
 
 Mini oyunlar artık daha sık gelir (en geç üç yılda bir) ve dört yeni olaydan (rakip saldırısı, spot piyasa fırsatı, sürpriz denetim, ruhsat bürokrasisi) ya da mevcut krizlerdeki yeni seçeneklerden açılır.
+
+## v0.19: dört yeni arcade oyunu
+
+- **Katman kulesi:** kayan silikon katmanı alttakinin üstüne bırakılır; taşan kısım kesilir, tam isabet katmanı büyütür. Ürün tasarlarken devre yılanı ile rastgele değişir, ürün kalitesine +1,5'e kadar ekler.
+- **Basın kordonu:** muhabir ve paparazzi şeritlerinden geçip üç kez yönetim kuruluna ulaşılır. Kazanmak itibar ve yatırımcı güveni verir, kaybetmek manşet olmaktır.
+- **Hisse uçuşu:** tek tuşla yükselen hisse grafiği, açığa satanların duvarlarındaki boşluklardan geçirilir. Sonuç yatırımcı güvenini etkiler.
+- **Köstebek avı:** 3x3 Ar-Ge masasında beliren casuslara dokunulur (ya da 1–9 tuşları), kendi ekibine dokunmak can götürür. Kazanmak rakibi zayıflatır.
+
+Her biri yeni bir olaydan (kapıda gazeteciler, açığa satış saldırısı, Ar-Ge'de köstebek) açılır. Mini oyunlar artık en geç iki yılda bir gelir.

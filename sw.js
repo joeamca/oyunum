@@ -1,6 +1,6 @@
 // Silikon Hanedanı: çevrimdışı oynamak için basit önbellek.
 // Önce önbellekten açar, arkada yeni sürümü indirip bir sonraki açılışa hazırlar.
-const ONBELLEK = "silikon-v0.18";
+const ONBELLEK = "silikon-v0.19";
 const DOSYALAR = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-180.png"];
 
 self.addEventListener("install", e => {
