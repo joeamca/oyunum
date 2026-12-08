@@ -29,12 +29,14 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - **Ajanlar:** rakipler sana çekici ajanlar gönderir. Tanışma, evlenme teklifi, evden sızan bilgiler, maskenin düşmesi ve çift ajan seçeneği var.
 - **İflas:** kasa yıl sonunda eksideyse uyarı gelir. Ertesi yıl da eksideysen oyun biter.
 - **Puan ve rekorlar:** oyun sonunda puan alırsın, en iyi 10 skor saklanır.
-- **Mini oyunlar:** kalite kontrolde çatlak çipleri yakala, lansmanda ibreyi yeşilde durdur, pazarlıkta müşterinin sabrı bitmeden fiyatı yükselt.
+- **Mini oyunlar:** retro arcade oyunları: rakip CEO'ları ve ekiplerini vurduğun nişancı, müfettişlerden kaçtığın labirent, çip tasarlarken devre yılanı, spot piyasada yakalama ve bürokrasi duvarını kırdığın tuğla oyunu. Düşmanlar olaydaki kişilerin yüzleri. Bir de klasik kalite kontrol, lansman ve pazarlık oyunları var.
 - **Sosyal medya:** Başkan, rakip CEO'lar ve yayıncılar hakkında paylaşım yapar. Esprili cevaplar viral olabilir ya da ters tepebilir.
 - **Hemen oyna:** tek ekranda adını ve yüzünü seç, oyna. İlk oyunda kısa bir eğitim seni adım adım yönlendirir.
 - **Günün meydan okuması:** herkes aynı gün aynı başlangıç ve kuralla oynar, puanlar ortak dünya sıralamasına girer.
 - **Hanedan dükkânı:** her oyunun sonunda jeton kazanırsın; yeni başlangıç tipleri, çip renkleri ve kalıcı avantajlar açarsın.
 - **Ses ve titreşim:** para, alkış, hata ve damga sesleri; telefonda titreşim. Sağ üstten kapatılabilir.
+- **Karakterler ve ilişkiler:** olaylar, çerçeveli portresiyle konuşan bir karakterle bir CEO masasında açılır. 20 karakterin her biriyle bir ilişkin var; kararların bu ilişkiyi değiştirir, ilişkiler de yıllar sonra teşvik, grev, övgü dolu haber ya da intikam gibi yeni olaylar doğurur. Hedefler ekranındaki **Çevren** bölümünden takip edersin.
+- **Her oyun farklı:** oyun rastgele bir dönemle (ticaret savaşları, çip kıtlığı, ucuz para...) ve rastgele tanıdıklarla başlar.
 - Kararsız kalırsan Danışman Nermin'in önerisine tek tıkla uyabilirsin. Her şeyin açıklaması sağ üstteki **Rehber**'de.
 - Üç zorluk seviyesi var. Oyun tarayıcıya otomatik kaydedilir.
 

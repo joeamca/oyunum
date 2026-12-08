@@ -129,3 +129,26 @@ Not: Rekorlara herkes yazabildiği için hile yapılabilir. İleride sunucu tara
 - Hisse tablosu kaldırıldı, Yönetim kısa.
 - Seçim sonucu: büyük renkli hüküm ("İyi hamle!", "Ağır darbe"…), yeşil/kırmızı oklu kutular (kasa, yıllık kâr, itibar, hisse, pazar payı), etkiler insan diliyle ("Talep %25 düşer · 3 yıl sürer"), sesli ve titreşimli geri bildirim.
 - Aynı anda en fazla 2 bildirim.
+
+## v0.13: karakterler, ilişkiler ve dönemler
+
+- **Diyalog ekranı:** olaylar bir CEO masasında açılır. Solda çerçeveli büyük portre ve isim plakası, sağda kâğıt bir not (başlık, konuşanın sözü, durum), altta masanın üstünde numaralı seçenekler. Seçenekler 1, 2, 3 tuşlarıyla da seçilir. Sonuç ekranında konuşan kişi kararına tepki verir; altta ilişki değişimleri yazar.
+- **Portre motoru:** tüm yüzler tek bir SVG büst motorundan çizilir: 6 ten rengi, 3 yüz şekli, 11 saç modeli, sakal ve bıyık, 4 gözlük, 6 şapka ve eşarp, küpe, kolye, 7 kıyafet. Yaşlandıkça saç ağarır, kırışıklık çıkar.
+- **Kadro:** 20 isimli karakter: Nermin Ilgaz, Harlan Rook, Aydan Er, Ece Tan, Viktor Hale, Selma Brandt, Kai Moreno, Rıza Usta, Derya Koç, Bora Yalın, Leyla Aras, Tarık Sezer, Mina Kaya, Hakan Demir, Zeynep Ulu, Kenji Mori, Lucas Brenner, Selin Ay, Emre Can, Fatma Özer. Aile üyeleri, yöneticiler ve figüranlar aynı motorla rastgele üretilir.
+- **İlişkiler:** her karakterle −100 ile +100 arası bir ilişki puanı var. Olay seçimleri bu puanları değiştirir. Hedefler ekranındaki Çevren bölümü tanıdığın herkesi gösterir.
+- **Kalıcı sonuçlar:** ilişki ±25–30'u geçince yeni olaylar gelir: bakanlıktan teşvik ya da denetim baskını, başkandan muafiyet ya da hedef gösterme, övgü dolu dosya ya da araştırma haberi, sendika sözü ya da genel grev, ustaların gayreti ya da küsmesi, bankadan dost eli, fon yatırımı ya da açığa satış, üniversiteden yetenek, yayıncı tanıtımı ya da yıkıcı inceleme, tedarik önceliği, rakipten intikam ya da ittifak, güvenlik yaması. Bu olaylar hangi yılın hangi kararından doğduğunu söyler. Lobici Lucas'la iyi ilişki yazı turaları, kurul başkanı Zeynep'le iyi ilişki kurul desteğini artırır.
+- **Rastgelelik:** her oyun bir dönemle başlar (çip kıtlığı, ticaret savaşları, ucuz para, yapay zekâ çılgınlığı, kırılgan tedarik, sert rekabet). Dönem olay türlerinin sıklığını ve başlangıç etkilerini belirler. Beş rastgele karakterle tanışık başlanır; rakiplerin başlangıç kalitesi oyundan oyuna değişir.
+- **Sadeleştirme:** ortaklıklar, hisse yapısı ve haber arşivi açılır kapanır bölümlere alındı.
+- **Hareket:** ekran değişince içerik yumuşakça gelir, yıl değişince yıl sayısı kayar, diyalogda portre, not ve seçenekler sırayla belirir. Hareket azaltma tercihi açıksa hepsi kapanır.
+
+## v0.14: retro arcade mini oyunlar
+
+Ortak bir canvas motoru üzerinde beş özgün arcade oyunu. Düşmanlar olayla ilgili kişilerin portreleri. Telefonda dokunmatik tuşlar ve kaydırma, bilgisayarda ok tuşları ve boşluk. Her oyunda "Ekibe bırak" ile atlama seçeneği var.
+
+- **Rakip hücumu (nişancı):** rakip CEO ve ekibi sıra sıra iner, çip gemisiyle vurulur, fiyat etiketlerinden kaçılır. Kazanırsan rakip geriler ve talep artar.
+- **Labirent:** belgeler toplanırken müfettişler ya da muhabirler peşinden gelir. Denetim ve basın olaylarında çıkar.
+- **Devre yılanı:** yeni çip tasarlanınca transistörler birbirine bağlanır; her bağlantı kaliteyi artırır (en fazla +1,5). Rakip CEO'lar engeldir.
+- **Spot piyasa (yakalama):** düşen gofretler ve bellekler yakalanır, spekülatörlerin yüzlerinden kaçılır. Tedarik krizlerinde çıkar.
+- **Bürokrasi duvarı (tuğla kırma):** form tuğlaları top ile yıkılır; bakan ve başkanın yüzlü tuğlaları iki vuruşta düşer. Ruhsat ve ihracat olaylarında çıkar.
+
+Mini oyunlar artık daha sık gelir (en geç üç yılda bir) ve dört yeni olaydan (rakip saldırısı, spot piyasa fırsatı, sürpriz denetim, ruhsat bürokrasisi) ya da mevcut krizlerdeki yeni seçeneklerden açılır.
