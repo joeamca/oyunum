@@ -35,6 +35,8 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - **Günün meydan okuması:** herkes aynı gün aynı başlangıç ve kuralla oynar, puanlar ortak dünya sıralamasına girer.
 - **Hanedan dükkânı:** her oyunun sonunda jeton kazanırsın; yeni başlangıç tipleri, çip renkleri ve kalıcı avantajlar açarsın.
 - **Ses ve titreşim:** para, alkış, hata ve damga sesleri; telefonda titreşim. Sağ üstten kapatılabilir.
+- **Karakterler ve ilişkiler:** olaylar, çerçeveli portresiyle konuşan bir karakterle bir CEO masasında açılır. 20 karakterin her biriyle bir ilişkin var; kararların bu ilişkiyi değiştirir, ilişkiler de yıllar sonra teşvik, grev, övgü dolu haber ya da intikam gibi yeni olaylar doğurur. Hedefler ekranındaki **Çevren** bölümünden takip edersin.
+- **Her oyun farklı:** oyun rastgele bir dönemle (ticaret savaşları, çip kıtlığı, ucuz para...) ve rastgele tanıdıklarla başlar.
 - Kararsız kalırsan Danışman Nermin'in önerisine tek tıkla uyabilirsin. Her şeyin açıklaması sağ üstteki **Rehber**'de.
 - Üç zorluk seviyesi var. Oyun tarayıcıya otomatik kaydedilir.
 
