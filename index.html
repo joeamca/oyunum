@@ -256,7 +256,18 @@ details.ileri{margin-top:16px}details.ileri summary{font-family:var(--h);font-we
 .crt::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(180deg,rgb(0 0 0/.18) 0 1px,transparent 1px 3px);border-radius:12px}
 .arc-tus{display:flex;gap:8px;justify-content:center;max-width:400px;width:100%;justify-self:center}
 .arc-tus button{flex:1;min-height:52px;background:#1c2029;border-color:#2b303b;color:#e8eaee;font:600 18px var(--h);touch-action:none;user-select:none;-webkit-user-select:none}
-.arc-tus .ates{background:#b0581c;border-color:#b0581c;flex:1.4}
+.arc-tus .ates{background:#d7263d;border:3px solid #ffd23f;color:#ffd23f;flex:1.6;display:flex;align-items:center;justify-content:center;gap:8px}
+.arc-tus .ates:active{background:#a8102a}
+#modal.arcfs{padding:0;background:#0b0f14}
+#mbox.arcfs{max-width:none;width:100vw;height:100vh;height:100dvh;max-height:none;border-radius:0;border-top:0;padding:calc(8px + env(safe-area-inset-top)) 0 calc(8px + env(safe-area-inset-bottom));overflow:hidden;animation:none}
+.arcfs .arc{height:100%;grid-template-rows:auto minmax(0,1fr) auto;gap:8px}
+.arcfs .arc-ust{padding:0 16px}
+.arcfs .crt{max-width:none;height:100%;border-radius:0;box-shadow:none;display:grid;place-items:center;background:#0b0f14}
+.arcfs .crt canvas{width:auto;box-shadow:0 0 0 1px #2b303b;border-radius:8px}
+.arcfs .crt::after{border-radius:0}
+.arcfs .arc-tus{max-width:none;padding:0 10px;gap:10px}
+.arcfs .arc-tus button{min-height:84px;font-size:26px;border-radius:14px}
+.arcfs .arc-tus:empty{display:none}
 @media(hover:hover) and (pointer:fine){.arc-tus{display:none}}
 /* CEO masası diyalog */
 #mbox.dlgk{max-width:900px;padding:0;border-top:0;background:#4e301c;overflow:auto}
@@ -1280,7 +1291,7 @@ const ro=new ResizeObserver(()=>spark());ro.observe($("#panel"));
 /* modal kuyruğu */
 function sira(f){Q.push(f);if(!acik)sonraki()}
 function sonraki(){const f=Q.shift();if(!f){$("#modal").hidden=true;acik=false;MA={};render();return}acik=true;f()}
-function goster(html,acts,renk){oyunDur();$("#mbox").className="";$("#mbox").style.setProperty("--kc",renk||"var(--cu)");$("#mbox").innerHTML=html;MA=acts;$("#modal").hidden=false;$("#mbox").scrollTop=0;const b=$("#mbox button:not(:disabled)");if(b&&!$("#mbox input"))b.focus()}
+function goster(html,acts,renk){oyunDur();$("#mbox").className="";$("#modal").classList.remove("arcfs");$("#mbox").style.setProperty("--kc",renk||"var(--cu)");$("#mbox").innerHTML=html;MA=acts;$("#modal").hidden=false;$("#mbox").scrollTop=0;const b=$("#mbox button:not(:disabled)");if(b&&!$("#mbox input"))b.focus()}
 function sonuc(baslik,metin,ekh,renk,k,et){const etk=et||"seçimin";const kv=/class="sncv kotu"/.test(ekh||""),iv=/class="sncv iyi"/.test(ekh||"");if(kv){ses("hata");titre([60,40,60])}else if(iv)ses("para");
  const il=ilisLog();
  if(k){goster(diyalog({k,konus:!!k._tepki,soz:k._tepki,ust:`${S.yil} · ${etk}: ${esc(baslik)}`,metin,govde:ekh||"",alt:`<div class="dlg-sec"><button class="ana dsec-ok" data-a="ok">Devam</button></div>`,kayit:il}),{ok:sonraki},renk);$("#mbox").classList.add("dlgk");return}
@@ -1405,16 +1416,16 @@ const ARCK={ArrowLeft:"l",a:"l",A:"l",ArrowRight:"r",d:"r",D:"r",ArrowUp:"u",w:"
 document.addEventListener("keydown",ev=>{if(!ARC.g)return;const k=ARCK[ev.key];if(k){ev.preventDefault();ARC.k[k]=1;if(!ev.repeat&&ARC.g.bas)ARC.g.bas(k);if("lrud".includes(k))ARC.g.yon&&ARC.g.yon(k)}});
 document.addEventListener("keyup",ev=>{if(!ARC.g)return;const k=ARCK[ev.key];if(k)ARC.k[k]=0});
 const ARCT={
- nisan:{ad:"Rakip hücumu",kontrol:"Sağ sol ok tuşları ile hareket, boşluk ile ateş. Telefonda ekrana dokun, parmağını kaydır",tuslar:["l","f","r"]},
- labirent:{ad:"Labirent",kontrol:"Ok tuşları ya da ekranda kaydırma",tuslar:["l","u","d","r"]},
- yilan:{ad:"Devre yılanı",kontrol:"Ok tuşları ya da ekranda kaydırma",tuslar:["l","u","d","r"]},
- yakala:{ad:"Spot piyasa",kontrol:"Sağ sol ok tuşları ya da parmağını kaydır",tuslar:["l","r"]},
- tugla:{ad:"Bürokrasi duvarı",kontrol:"Sağ sol ok tuşları ya da parmağını kaydır",tuslar:["l","r"]},
- kule:{ad:"Katman kulesi",kontrol:"Boşluk tuşu ya da ekrana dokun, katmanı bırak",tuslar:["f"],fad:"Bırak"},
- yol:{ad:"Basın kordonu",kontrol:"Ok tuşları ya da ekranda kaydırma",tuslar:["l","u","d","r"]},
- grafik:{ad:"Hisse uçuşu",kontrol:"Boşluk tuşu ya da ekrana dokun, hisse yükselir",tuslar:["f"],fad:"Yüksel"},
+ nisan:{ad:"Rakip hücumu",kontrol:"Sağ sol ok tuşları ile hareket, boşluk ile ateş. Telefonda parmağını sağa sola kaydır ya da alttaki büyük tuşları kullan",tuslar:["l","f","r"]},
+ labirent:{ad:"Labirent",kontrol:"Ok tuşları ya da ekranda parmağını gitmek istediğin yöne kaydır",tuslar:[]},
+ yilan:{ad:"Devre yılanı",kontrol:"Ok tuşları ya da ekranda parmağını gitmek istediğin yöne kaydır",tuslar:[]},
+ yakala:{ad:"Spot piyasa",kontrol:"Sağ sol ok tuşları ya da parmağını sağa sola kaydır",tuslar:[]},
+ tugla:{ad:"Bürokrasi duvarı",kontrol:"Sağ sol ok tuşları ya da parmağını sağa sola kaydır",tuslar:[]},
+ kule:{ad:"Katman kulesi",kontrol:"Boşluk tuşu ya da ekrana dokun, katmanı bırak",tuslar:[]},
+ yol:{ad:"Basın kordonu",kontrol:"Ok tuşları ya da ekranda parmağını gitmek istediğin yöne kaydır",tuslar:[]},
+ grafik:{ad:"Hisse uçuşu",kontrol:"Boşluk tuşu ya da ekrana dokun, hisse yükselir",tuslar:[]},
  kostebek:{ad:"Köstebek avı",kontrol:"Casuslara dokun ya da 1–9 tuşlarına bas. Kendi ekibine dokunma",tuslar:[]}};
-const TUSAD={l:"◀",r:"▶",u:"▲",d:"▼",f:"Ateş"};
+const TUSAD={l:"◀",r:"▶",u:"▲",d:"▼",f:"Ateş"},ATESIK=`<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2l2.6 6.2L21 9l-4.8 4.3L17.6 20 12 16.6 6.4 20l1.4-6.7L3 9l6.4-.8z" fill="#ffd23f" stroke="#7a1010" stroke-width="1.2" stroke-linejoin="round"/></svg>`;
 function arcade(o){
  S.sonMini=S.yil;const T=ARCT[o.tur],renk=o.renk||"#e48a48";
  const bitir=r=>{ARC.g=null;ARC.k={};oyunDur();const o0=anlik(),[b,t]=o.bitti(r);xpEkle(r.kazandi?40:r.oran>=.5?20:8);if(r.kazandi){ses("basari");konfeti()}sonuc(b,t,fark(o0),renk,null,"mini oyun")};
@@ -1427,17 +1438,18 @@ function arcade(o){
 }
 function arcBasla(o,bitir){
  const T=ARCT[o.tur];
- goster(`<div class="arc"><div class="arc-ust"><span>${T.ad}</span><span id="arc-s">0</span></div><div class="crt"><canvas id="arc-c" width="480" height="600"></canvas></div>
-  <div class="arc-tus">${T.tuslar.map(t=>`<button data-tus="${t}" class="${t==="f"?"ates":""}" aria-label="${t==="f"&&T.fad||TUSAD[t]}">${t==="f"&&T.fad||TUSAD[t]}</button>`).join("")}</div></div>`,{},o.renk);
- $("#mbox").classList.add("arck");
- const cv=$("#arc-c"),c=cv.getContext("2d");c.scale(2,2);c.imageSmoothingEnabled=true;
+ goster(`<div class="arc"><div class="arc-ust"><span>${T.ad}</span><span id="arc-s">0</span></div><div class="crt"><canvas id="arc-c" width="720" height="900"></canvas></div>
+  <div class="arc-tus">${T.tuslar.map(t=>`<button data-tus="${t}" class="${t==="f"?"ates":""}" aria-label="${TUSAD[t]}">${t==="f"?ATESIK+"<span>Ateş</span>":TUSAD[t]}</button>`).join("")}</div></div>`,{},o.renk);
+ $("#mbox").classList.add("arck","arcfs");$("#modal").classList.add("arcfs");
+ const cv=$("#arc-c"),c=cv.getContext("2d"),crt=cv.parentNode;c.scale(3,3);
+ const sigdir=()=>{if(!cv.isConnected)return removeEventListener("resize",sigdir);const w=Math.min(crt.clientWidth,crt.clientHeight*.8);cv.style.width=w+"px";cv.style.height=w*1.25+"px"};sigdir();addEventListener("resize",sigdir);c.imageSmoothingEnabled=true;
  const W=240,H=300,imgs=(o.dusman||[{id:"x"}]).map(yuzImg);o.dimg=(o.dost||[]).map(yuzImg);
  const g=ARC_OYUN[o.tur](o,imgs,W,H);ARC.g=g;ARC.k={};
  document.querySelectorAll("[data-tus]").forEach(b=>{const t=b.dataset.tus,on=e=>{e.preventDefault();ARC.k[t]=1;if(g.bas)g.bas(t);if(t!=="f"&&g.yon)g.yon(t)},off=()=>{ARC.k[t]=0};b.addEventListener("pointerdown",on);b.addEventListener("pointerup",off);b.addEventListener("pointerleave",off);b.addEventListener("pointercancel",off)});
- let sx=null,sy=null;const xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H]};
- cv.addEventListener("pointerdown",e=>{e.preventDefault();cv.setPointerCapture(e.pointerId);[sx,sy]=xy(e);ARC.dok=1;if(g.dokun)g.dokun(sx,sy);if(g.surukle)g.surukle(sx)});
- cv.addEventListener("pointermove",e=>{if(sx==null)return;const[x,y]=xy(e);if(g.surukle)g.surukle(x);else if(g.yon&&Math.hypot(x-sx,y-sy)>14){g.yon(Math.abs(x-sx)>Math.abs(y-sy)?(x>sx?"r":"l"):(y>sy?"d":"u"));sx=x;sy=y}});
- const birak=()=>{sx=sy=null;ARC.dok=0};cv.addEventListener("pointerup",birak);cv.addEventListener("pointercancel",birak);
+ let sx=null,sy=null,lx=null;const xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H]};
+ crt.addEventListener("pointerdown",e=>{e.preventDefault();crt.setPointerCapture(e.pointerId);[sx,sy]=xy(e);lx=sx;ARC.dok=1;if(g.dokun)g.dokun(sx,sy)});
+ crt.addEventListener("pointermove",e=>{if(sx==null)return;const[x,y]=xy(e);if(g.surukle){g.surukle(g.px+(x-lx)*1.4);lx=x}else if(g.yon&&Math.hypot(x-sx,y-sy)>12){g.yon(Math.abs(x-sx)>Math.abs(y-sy)?(x>sx?"r":"l"):(y>sy?"d":"u"));sx=x;sy=y}});
+ const birak=()=>{sx=sy=lx=null;ARC.dok=0};crt.addEventListener("pointerup",birak);crt.addEventListener("pointercancel",birak);
  let t0=performance.now(),son=t0,bitti=false,sure=o.sure;
  const kare=t=>{if(ARC.g!==g)return;const dt=Math.min(.05,(t-son)/1000);son=t;const kalan=sure-(t-t0)/1000;
   g.adim(dt,kalan);

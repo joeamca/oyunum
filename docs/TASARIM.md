@@ -161,3 +161,7 @@ Mini oyunlar artık daha sık gelir (en geç üç yılda bir) ve dört yeni olay
 - **Köstebek avı:** 3x3 Ar-Ge masasında beliren casuslara dokunulur (ya da 1–9 tuşları), kendi ekibine dokunmak can götürür. Kazanmak rakibi zayıflatır.
 
 Her biri yeni bir olaydan (kapıda gazeteciler, açığa satış saldırısı, Ar-Ge'de köstebek) açılır. Mini oyunlar artık en geç iki yılda bir gelir.
+
+## v0.20: tam ekran mini oyunlar
+
+Mini oyunlar artık küçük bir pencerede değil tam ekranda açılır. Ekrandaki tuşlar kaldırıldı: yön oyunlarında parmak gitmek istenen yöne kaydırılır, raket ve gemi oyunlarında parmak sağa kayınca nesne sağa gider (göreli sürükleme, ekranın her yerinde çalışır), kule, hisse ve köstebek oyunlarında ekrana dokunulur. Tek istisna rakip hücumu: altta üç büyük tuş var, ortadaki kırmızı-sarı Ateş tuşunda yıldız simgesi.
