@@ -260,6 +260,7 @@ button:hover:not(:disabled){border-color:color-mix(in srgb,var(--ink) 28%,var(--
 @keyframes ucus{to{transform:translateY(-56px);opacity:0}}
 .sars{animation:sars .45s}@keyframes sars{20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
 .mesai{border-color:var(--cu)!important}
+@media(min-width:1101px){.hat{align-items:flex-start}.hat .bant{align-self:flex-start;margin-top:72px}.ist{min-height:136px}}
 .kk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0}
 .kk button{aspect-ratio:1;padding:6px;min-height:0;display:grid;place-items:center;border-radius:12px}
 .kk svg{width:100%;height:100%;max-width:58px}
@@ -306,7 +307,7 @@ button:hover:not(:disabled){border-color:color-mix(in srgb,var(--ink) 28%,var(--
 .seri{color:#ffb347}
 @media(max-width:600px){.kartlar{grid-template-columns:1fr}.gkart{min-height:0}}
 @media(prefers-reduced-motion:reduce){.svrozet,.gkart{animation:none}}
-@media(max-width:900px){
+@media(max-width:1100px){
  .hat{flex-direction:column}
  .ist{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 12px;padding:12px}
  .ist .ikn{grid-row:span 2}.ist .bar,.ist .mod,.ist .alt2{grid-column:1/-1}.ist .alt2{margin:0}
@@ -971,7 +972,7 @@ function render(){
    html+=`<div class="bant" style="--d:${d}s" aria-hidden="true">${(ico(p.out,cc)).replace(/^/,"<i>").replace(/$/,"</i>").repeat(3)}${yg?`<div class="yig">${ico(p.out,cc).repeat(cl(Math.ceil(yg/(mx/14)),1,7))}</div>`:""}</div>`}
   let alt;
   if(ins)alt=ins.y===S.yil?`<button data-iptal="${l.id}">İptal et · ${ins.m}M iade</button><p class="onz">Bu yıl başladı, ücretsiz geri alınır</p>`:`<button disabled>İnşaatta · ${ins.k} yıl</button>`;
-  else{const k=onizle(l.id),ms2=S.mesai&&S.mesai.y===S.yil;alt=`${dar&&!ms2?`<button class="ana" data-mesai="${l.id}" ${S.para<M(pk("gece")?4:8)?"disabled":""}>Fazla mesai · ${M(pk("gece")?4:8)}M · bu yıl +%20</button>`:""}${ms2&&S.mesai.id===l.id?'<p class="onz" style="color:#c98a1c"><b style="color:#c98a1c">Fazla mesai</b> · bu yıl +%20</p>':""}${dar||k>0?`<button data-up="${l.id}" ${S.para<mal(l)?"disabled":""}>Genişlet +${art(l.id)} · ${mal(l)}M</button><p class="onz">Kâr <b>+${fm(k)}</b>/yıl</p>`:""}`}
+  else{const k=onizle(l.id),ms2=S.mesai&&S.mesai.y===S.yil;alt=`${dar&&!ms2?`<button class="ana" data-mesai="${l.id}" ${S.para<M(pk("gece")?4:8)?"disabled":""}>Fazla mesai · ${M(pk("gece")?4:8)}M · bu yıl +%20</button>`:""}${ms2&&S.mesai.id===l.id?'<p class="onz" style="color:var(--cu)"><b style="color:var(--cu)">Fazla mesai</b> · bu yıl +%20</p>':""}${dar||k>0?`<button data-up="${l.id}" ${S.para<mal(l)?"disabled":""}>Genişlet +${art(l.id)} · ${mal(l)}M</button><p class="onz">Kâr <b>+${fm(k)}</b>/yıl</p>`:""}`}
   html+=`<div class="ist${dar?" dar":""}"><div class="ust1"><div class="ikn">${ico(l.id==="fab"?"fab":l.id)}</div><div class="ad">${l.ad}${dar?'<span class="dtag">Darboğaz</span>':""}</div></div>
   <div class="num">${e.v}<small> bin/yıl</small></div><div class="bar"><i style="width:${(e.v/mx*100).toFixed(1)}%"></i></div>
   ${ms.map(m=>{const y=modYaz(m);return `<p class="mod${y.iyi?" iyi":""}">${esc(m.ad)}: ${y.t} · ${m.k} yıl</p>`}).join("")}${alt?`<div class="alt2">${alt}</div>`:""}</div>`});
