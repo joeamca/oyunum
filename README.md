@@ -29,7 +29,7 @@ Yukarıdaki linkten oynayabilir ya da `index.html` dosyasını indirip tarayıc�
 - **Ajanlar:** rakipler sana çekici ajanlar gönderir. Tanışma, evlenme teklifi, evden sızan bilgiler, maskenin düşmesi ve çift ajan seçeneği var.
 - **İflas:** kasa yıl sonunda eksideyse uyarı gelir. Ertesi yıl da eksideysen oyun biter.
 - **Puan ve rekorlar:** oyun sonunda puan alırsın, en iyi 10 skor saklanır.
-- **Mini oyunlar:** retro arcade oyunları: rakip CEO'ları ve ekiplerini vurduğun nişancı, müfettişlerden kaçtığın labirent, çip tasarlarken devre yılanı, spot piyasada yakalama ve bürokrasi duvarını kırdığın tuğla oyunu. Düşmanlar olaydaki kişilerin yüzleri. Bir de klasik kalite kontrol, lansman ve pazarlık oyunları var.
+- **Mini oyunlar:** retro arcade oyunları: rakip CEO'ları ve ekiplerini vurduğun nişancı, müfettişlerden kaçtığın labirent, çip tasarlarken devre yılanı, spot piyasada yakalama, bürokrasi duvarını kırdığın tuğla oyunu, çip tasarlarken litografi katmanlarını dizdiğin kule, muhabirlerin arasından kurula yetiştiğin basın kordonu, açığa satanların duvarları arasından hisseni uçurduğun grafik oyunu ve Ar-Ge masalarındaki casusları yakaladığın köstebek avı. Düşmanlar olaydaki kişilerin yüzleri. Bir de klasik kalite kontrol, lansman ve pazarlık oyunları var.
 - **Sosyal medya:** Başkan, rakip CEO'lar ve yayıncılar hakkında paylaşım yapar. Esprili cevaplar viral olabilir ya da ters tepebilir.
 - **Hemen oyna:** tek ekranda adını ve yüzünü seç, oyna. İlk oyunda kısa bir eğitim seni adım adım yönlendirir.
 - **Günün meydan okuması:** herkes aynı gün aynı başlangıç ve kuralla oynar, puanlar ortak dünya sıralamasına girer.
