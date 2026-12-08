@@ -671,14 +671,14 @@ let TUM=LS.get("sh-ba")||[];
 /* seviye, kartlar, seri, günlük ödül, müzik */
 const ihtiyac=l=>90+55*(l-1);
 const ACIL={urun:2,aile:3,pazar:4,agac:5};
-const ACAD={2:["Ürün tasarımı","Artık kendi çiplerini tasarlayıp sahnede tanıtabilirsin."],3:["Aile","Evlenebilir, çocuk sahibi olabilir, varis yetiştirebilirsin. Ajanlar da artık peşinde."],4:["Pazar ve ortaklıklar","Rakipleri izle, başka şirketlerle ortak ol, yıllık getiri topla."],5:["Ağaçlar","Yetenek ağacı, soy ağacı ve şirket ağacı açıldı. Biriken araştırma puanlarını harca!"]};
+const ACAD={2:["Ürün tasarımı","Artık kendi çiplerini tasarlayıp sahnede tanıtabilirsin."],3:["Aile","Evlenebilir, çocuk sahibi olabilir, varis yetiştirebilirsin. Ajanlar da artık peşinde."],4:["Pazar ve ortaklıklar","Rakipleri izle, başka şirketlerle ortak ol, yıllık getiri topla."],5:["Ağaçlar","Yetenek ağacı, soy ağacı ve şirket ağacı açıldı. Biriken araştırma puanlarını harca."]};
 const svAcik=k=>!ACIL[k]||(S.lv||1)>=ACIL[k];
 const pk=id=>(S.pk&&S.pk[id])||0;
 const KART=[
  {id:"satis",ad:"Satış dehası",a:"Çip fiyatların kalıcı olarak %6 artar",n:0,c:"#f2711c"},
  {id:"hat",ad:"Hat ustası",a:"Tüm istasyonların kapasitesi %8 artar",n:0,c:"#2f5f8f"},
  {id:"tasarruf",ad:"Tasarrufçu",a:"Giderler %7 azalır",n:0,c:"#16a34a"},
- {id:"muh",ad:"Dahi mühendisler",a:"Ar-Ge birikimi %25 daha hızlı artar",n:0,c:"#7c3aed"},
+ {id:"muh",ad:"Dahi mühendisler",a:"Ar-Ge birikimi %25 daha hızlı artar",n:0,c:"#2f5f8f"},
  {id:"kriz",ad:"Kriz yöneticisi",a:"Kötü olayların etkisi %20 hafifler",n:1,c:"#c8102e"},
  {id:"yatirim",ad:"Yatırımcı dostu",a:"Hisse fiyatın %10 daha değerli olur",n:0,c:"#2d7f6e"},
  {id:"unlu",ad:"Ünlü CEO",a:"Hemen itibar +6, itibar kazancı %50 artar",n:0,c:"#c98a1c"},
@@ -687,16 +687,16 @@ const KART=[
  {id:"ag",ad:"İş ağı",a:"Ortaklık getirileri %25 artar",n:0,c:"#4f8fd8"},
  {id:"kalite",ad:"Kalite takıntısı",a:"Kalite kontrol mini oyununda +4 saniye",n:0,c:"#16a34a"},
  {id:"sahne",ad:"Sahne yıldızı",a:"Lansman sunumunda yeşil alan daha geniş",n:0,c:"#ff4fa3"},
- {id:"arastir",ad:"Araştırmacı ruh",a:"Her yıl +1 araştırma puanı",n:1,c:"#7c3aed"},
+ {id:"arastir",ad:"Araştırmacı ruh",a:"Her yıl +1 araştırma puanı",n:1,c:"#2f5f8f"},
  {id:"kumbara",ad:"Kumbara",a:"Kasaya hemen para girer",n:0,c:"#c98a1c"},
  {id:"altin",ad:"Altın dokunuş",a:"Fiyat +%10, giderler −%5, hisse +%10",n:2,c:"#e0a83a"}];
 const NAD=["Yaygın","Nadir","Efsane"],NADR=["#5a6070","#2f5f8f","#c98a1c"];
 function xpEkle(n){if(!S||!n||S.bitti)return;S.xp=(S.xp||0)+Math.round(n);while(S.xp>=ihtiyac(S.lv||1)){S.xp-=ihtiyac(S.lv||1);S.lv=(S.lv||1)+1;const l=S.lv;sira(()=>seviyeAtla(l))}}
 function kartCek(){const a=[],havuz=KART.filter(k=>pk(k.id)<3);while(a.length<3&&havuz.length){const ag=havuz.map(k=>k.n===2?1:k.n===1?3:6),t=ag.reduce((x,y)=>x+y,0);let r=R()*t,i=0;for(;i<havuz.length;i++){r-=ag[i];if(r<=0)break}a.push(havuz.splice(Math.min(i,havuz.length-1),1)[0])}return a}
 function seviyeAtla(l){const kk=kartCek(),ac=ACAD[l];ses("basari");konfeti();titre([40,30,40,30,80]);
- goster(`<div style="text-align:center"><p class="et">Seviye atladın!</p><div class="svrozet">${l}</div><h2 style="margin-top:8px">Seviye ${l}</h2>${ac?`<p class="yeni"><b>Yeni açıldı: ${ac[0]}</b><br>${ac[1]}</p>`:""}<p style="margin-bottom:6px">Bir güç kartı seç. Etkisi bu oyun boyunca kalır.</p></div>
+ goster(`<div style="text-align:center"><p class="et">Seviye atladın</p><div class="svrozet">${l}</div><h2 style="margin-top:8px">Seviye ${l}</h2>${ac?`<p class="yeni"><b>Yeni açıldı: ${ac[0]}</b><br>${ac[1]}</p>`:""}<p style="margin-bottom:6px">Bir güç kartı seç. Etkisi bu oyun boyunca kalır.</p></div>
  <div class="kartlar">${kk.map((k,i)=>`<button class="gkart" data-a="k" data-i="${i}" style="--kc:${k.c}"><span class="kn" style="color:${NADR[k.n]}">${NAD[k.n]}${pk(k.id)?` · ${pk(k.id)+1}. kez`:""}</span><b>${k.ad}</b><span>${k.a}</span></button>`).join("")}</div>`,
- {k:el=>{const k=kk[+el.dataset.i];S.pk=S.pk||{};S.pk[k.id]=(S.pk[k.id]||0)+1;if(k.id==="unlu")itb(6);if(k.id==="kumbara")pa(M(60));hb(`Güç kartı: ${k.ad}.`);toast(`<b>${k.ad}</b> seçildi!`);sonraki()}},"#c98a1c")}
+ {k:el=>{const k=kk[+el.dataset.i];S.pk=S.pk||{};S.pk[k.id]=(S.pk[k.id]||0)+1;if(k.id==="unlu")itb(6);if(k.id==="kumbara")pa(M(60));hb(`Güç kartı: ${k.ad}.`);toast(`<b>${k.ad}</b> seçildi`);sonraki()}},"#c98a1c")}
 function gunlukOdul(){const g=bugun(),L=LS.get("sh-gun")||{son:"",seri:0};if(L.son===g)return null;const d=new Date();d.setDate(d.getDate()-1);const dun=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
  L.seri=L.son===dun?L.seri+1:1;L.son=g;const j=Math.min(5,L.seri);LS.set("sh-gun",L);const m=META();m.j+=j;metaKaydet(m);return{j,seri:L.seri}}
 function sayAnim(el,a,b){const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/650),e=1-Math.pow(1-k,3);el.textContent=kisa(a+(b-a)*e);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
@@ -755,7 +755,7 @@ const SB={u:"https://nxtrsruvazjjjiexahjh.supabase.co/rest/v1/skorlar",k:"eyJhbG
 const sbH=()=>({apikey:SB.k,Authorization:"Bearer "+SB.k});
 async function sbGonder(r){try{const x=await fetch(SB.u,{method:"POST",headers:{...sbH(),"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(r)});return x.ok}catch(e){return false}}
 async function sbListe(gun){try{const q=gun?`?select=ad,sirket,skor,yil,zorluk&gunluk=eq.${gun}&order=skor.desc&limit=10`:"?select=ad,sirket,skor,yil,zorluk,gunluk&order=skor.desc&limit=10";const x=await fetch(SB.u+q,{headers:sbH()});return x.ok?await x.json():null}catch(e){return null}}
-const dunyaHtml=(L,ben)=>L===null?'<p class="not">Dünya sıralamasına şu an bağlanılamadı.</p>':!L.length?'<p class="not">Henüz kimse puan göndermedi. İlk sen ol!</p>':`<ol class="rek">${L.map((r,i)=>`<li class="${ben&&r.skor===ben.skor&&r.ad===ben.ad?"ben":""}"><b>${i+1}.</b><span>${esc(r.ad)} · ${esc(r.sirket)}<br><small style="color:var(--mut)">${r.yil} · ${esc(r.zorluk)}${r.gunluk?" · günlük":""}</small></span><b>${Number(r.skor).toLocaleString("tr-TR")}</b></li>`).join("")}</ol>`;
+const dunyaHtml=(L,ben)=>L===null?'<p class="not">Dünya sıralamasına şu an bağlanılamadı.</p>':!L.length?'<p class="not">Henüz kimse puan göndermedi. İlk sen ol.</p>':`<ol class="rek">${L.map((r,i)=>`<li class="${ben&&r.skor===ben.skor&&r.ad===ben.ad?"ben":""}"><b>${i+1}.</b><span>${esc(r.ad)} · ${esc(r.sirket)}<br><small style="color:var(--mut)">${r.yil} · ${esc(r.zorluk)}${r.gunluk?" · günlük":""}</small></span><b>${Number(r.skor).toLocaleString("tr-TR")}</b></li>`).join("")}</ol>`;
 async function dunyaDoldur(sel,gun,ben){const el=$(sel);if(!el)return;el.innerHTML='<p class="not">Dünya sıralaması yükleniyor...</p>';const L=await sbListe(gun);const e2=$(sel);if(e2)e2.innerHTML=dunyaHtml(L,ben)}
 /* yönlendirmeli ilk yıllar */
 const EGT=[
@@ -775,11 +775,11 @@ function kaliteKontrol(){
  S.sonMini=S.yil;const n=20,boz=new Set();while(boz.size<6)boz.add(Math.floor(R()*n));
  let bul=0,yan=0,bitti=false;
  const son=()=>{if(bitti)return;bitti=true;oyunDur();const o=anlik(),puan=bul-yan;let t;
-  if(puan>=5){itb(6);xpEkle(30);ek("talep",1.08,1,"Kusursuz kalite");S.flag.kk=1;t=`Harika! ${bul} hatalı çipi yakaladın. Müşteriler kalitene hayran.`;konfeti()}
+  if(puan>=5){itb(6);xpEkle(30);ek("talep",1.08,1,"Kusursuz kalite");S.flag.kk=1;t=`${bul} hatalı çipi yakaladın. Müşteriler kalitene hayran.`;konfeti()}
   else if(puan>=3){itb(2);xpEkle(15);t=`Fena değil. ${bul} hatalı çip yakalandı, birkaçı kaçtı.`}
   else{itb(-6);ek("talep",.9,1,"Geri çağırma");t="Hatalı çipler piyasaya çıktı, ürünler geri çağrıldı. Sosyal medya yıkılıyor."}
-  sonuc(puan>=5?"Kalite şampiyonu!":puan>=3?"İdare eder":"Geri çağırma!",t,fark(o),"#16a34a")};
- goster(`<p class="et">Mini oyun · kalite kontrol</p><h2>Çatlak çipleri yakala!</h2><p>Kırmızı çatlaklı 6 çip var. Hepsine dokun ama sağlam çiplere dokunma. Süren ${9+4*pk("kalite")} saniye!</p><div class="sure"><i id="kk-s"></i></div>
+  sonuc(puan>=5?"Kalite şampiyonu":puan>=3?"İdare eder":"Geri çağırma",t,fark(o),"#16a34a",null,"kalite kontrol")};
+ goster(`<p class="et">Mini oyun · kalite kontrol</p><h2>Çatlak çipleri yakala</h2><p>Kırmızı çatlaklı 6 çip var. Hepsine dokun ama sağlam çiplere dokunma. Süren ${9+4*pk("kalite")} saniye.</p><div class="sure"><i id="kk-s"></i></div>
  <div class="kk">${Array.from({length:n},(_,i)=>`<button data-a="t" data-i="${i}" aria-label="Çip ${i+1}"><svg viewBox="0 0 24 24" style="color:${S.urun.renk}"><use href="#i-cip"/>${boz.has(i)?'<path d="M8.5 7.5l3.2 3.6-2.4 2.2 3.6 3.4 1.6-2.1 2.2 1.8" stroke="#ff2d55" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>':""}</svg></button>`).join("")}</div>
  <p id="kk-d" class="not" style="margin:0">Bulunan: 0/6</p><div class="sec"><button data-a="oto">Ekibe bırak (şansa kalır)</button></div>`,
  {t:el=>{if(bitti)return;const i=+el.dataset.i;el.disabled=true;if(boz.has(i)){bul++;el.classList.add("bulundu");ses("dogru")}else{yan++;el.classList.add("hata");ses("hata");titre(60)}$("#kk-d").textContent=`Bulunan: ${bul}/6 · yanlış: ${yan}`;if(bul===6)son()},
@@ -791,27 +791,27 @@ function sunum(){
  const yeniZ=()=>{const w=24-tur*5+8*pk("sahne"),a=8+R()*(84-w);zone=[a,a+w]};yeniZ();
  const dongu=()=>{last=performance.now();const f=t=>{const dt=Math.min(3,(t-last)/16.7);last=t;pos+=dir*hiz*dt;if(pos>=100){pos=100;dir=-1}if(pos<=0){pos=0;dir=1}const g=$("#ig");if(!g)return;g.style.left=pos+"%";OYr=requestAnimationFrame(f)};OYr=requestAnimationFrame(f)};
  const bit=()=>{if(bitti)return;bitti=true;oyunDur();ek("talep",1.1+isa*.12,1,"Lansman heyecanı");xpEkle(10+isa*10);lansman(isa)};
- const dur=()=>{if(bitti)return;const hit=pos>=zone[0]&&pos<=zone[1];if(hit){isa++;ses("alkis");titre(30);toast("<b>Kalabalık coştu!</b> Alkışlar yükseliyor.")}else{ses("hata");toast("Salondan ses gelmedi... biri esnedi.")}tur++;if(tur>=3)return bit();hiz+=.45;yeniZ();ciz();dongu()};
- const ciz=()=>goster(`<p class="et">Mini oyun · lansman sunumu</p><h2>${esc(u.ad)} sahnede!</h2><div class="cift">${cip(u.ad,u.renk,104,"parla")}</div>
-  <p style="text-align:center;margin:4px 0">İbre yeşil alana girdiği an <b>Şimdi!</b> düğmesine bas. Tur ${tur+1}/3 · coşku <b style="color:#f2a01c">${"★".repeat(isa)}${"☆".repeat(3-isa)}</b></p>
+ const dur=()=>{if(bitti)return;const hit=pos>=zone[0]&&pos<=zone[1];if(hit){isa++;ses("alkis");titre(30);toast("<b>Kalabalık coştu</b> Alkışlar yükseliyor.")}else{ses("hata");toast("Salondan ses gelmedi... biri esnedi.")}tur++;if(tur>=3)return bit();hiz+=.45;yeniZ();ciz();dongu()};
+ const ciz=()=>goster(`<p class="et">Mini oyun · lansman sunumu</p><h2>${esc(u.ad)} sahnede</h2><div class="cift">${cip(u.ad,u.renk,104,"parla")}</div>
+  <p style="text-align:center;margin:4px 0">İbre yeşil alana girdiği an <b>Şimdi</b> düğmesine bas. Tur ${tur+1}/3 · coşku <b style="color:#f2a01c">${"★".repeat(isa)}${"☆".repeat(3-isa)}</b></p>
   <div class="ibre"><div class="yesil" style="left:${zone[0]}%;width:${zone[1]-zone[0]}%"></div><div class="ig" id="ig" style="left:${pos}%"></div></div>
-  <div class="sec"><button class="ana" data-a="dur" style="font-size:22px;min-height:60px;font-family:var(--h)">Şimdi!</button><button data-a="gec">Sunumu kısa kes</button></div>`,{dur,gec:bit},u.renk);
+  <div class="sec"><button class="ana" data-a="dur" style="font-size:22px;min-height:60px;font-family:var(--h)">Şimdi</button><button data-a="gec">Sunumu kısa kes</button></div>`,{dur,gec:bit},u.renk);
  ciz();dongu();
 }
 function pazarlik(){
  S.sonMini=S.yil;const m=pick(["Mobiq","Nimbus Bulut","Pixelon","Otonova"]),cn=R()<.5?"k":"e",mk={id:"pz"+m+cn,ad:adVer(cn),cins:cn,yas:41,unv:`${m} satın alma müdürü`};
  let sabir=3,iste=0,tur=0;const SOZ=["Bu fiyat kabul edilemez! Benimle dalga mı geçiyorsunuz?","Hmm... biraz fazla değil mi? Bir daha düşünün.","Patronum beni kovar ama... neyse, bakalım."];
  const anlas=()=>{const o=anlik(),f=(90+iste)/100;xpEkle(25);ek("talep",1.15,3,`${m} sözleşmesi`);ek("fiyat",f,3,`${m} fiyatı`);if(iste>=40){itb(3);S.flag.pz=1;konfeti()}
-  sonuc(iste>=40?"Efsane pazarlık!":"Anlaşma tamam",`${m} ile normal fiyatın %${90+iste}'ine 3 yıllık sözleşme imzalandı.`,fark(o),"#7c3aed")};
+  sonuc(iste>=40?"Efsane pazarlık":"Anlaşma tamam",`${m} ile normal fiyatın %${90+iste}'ine 3 yıllık sözleşme imzalandı.`,fark(o),"#2f5f8f",null,"pazarlık")};
  const ciz=soz=>goster(`<p class="et">Mini oyun · pazarlık</p>${sahne(mk,soz)}<h2>${m} 3 yıllık sözleşme istiyor</h2>
   <p>Teklif: normal fiyatın <b>%${90+iste}</b>'i. Daha fazlasını isteyebilirsin ama müşterinin sabrı sınırlı.</p><p style="margin:0">Sabır: <span class="kalp">${"♥".repeat(sabir)}${"♡".repeat(3-sabir)}</span></p>
-  <div class="sec"><button class="secb" data-a="kabul" style="border-color:#16a34a"><b>Anlaştık!</b><span>Fiyat %${90+iste} · 3 yıl talep +%15</span></button>
+  <div class="sec"><button class="secb" data-a="kabul" style="border-color:#16a34a"><b>Anlaştık</b><span>Fiyat %${90+iste} · 3 yıl talep +%15</span></button>
   ${iste<60?`<button class="secb" data-a="ar" data-v="10"><b>Biraz daha (+%10)</b><span>Büyük ihtimalle kabul eder</span></button><button class="secb" data-a="ar" data-v="25"><b>Cesur ol (+%25)</b><span>Riskli</span></button><button class="secb" data-a="ar" data-v="40"><b>Ya hep ya hiç (+%40)</b><span>Çok riskli</span></button>`:""}
   <button data-a="red">Teşekkürler, almayalım</button></div>`,
-  {kabul:anlas,red:()=>sonuc("Pazarlık bitti","Teklifi geri çevirdin. Müşteri şaşkın."),
+  {kabul:anlas,red:()=>sonuc("Pazarlık bitti","Teklifi geri çevirdin. Müşteri şaşkın.",undefined,undefined,null,"pazarlık"),
    ar:el=>{const v=+el.dataset.v,p=cl(.95-v*.015-tur*.07,.1,.95);tur++;
     if(R()<p){iste=Math.min(60,iste+v);ciz(pick(["Tamam tamam, kabul. Ama bu son!","Pazarlıkta iyisiniz... peki, olsun.","Of, peki. Ama kahveleri siz ısmarlıyorsunuz."]))}
-    else{sabir--;if(sabir<=0){const o=anlik();itb(-2);return sonuc(`${m} masadan kalktı`,"Fazla zorladın, müşteri rakibe gitti.",fark(o),"#7c3aed")}ciz(SOZ[sabir]||SOZ[0])}}},"#7c3aed");
+    else{sabir--;if(sabir<=0){const o=anlik();itb(-2);return sonuc(`${m} masadan kalktı`,"Fazla zorladın, müşteri rakibe gitti.",fark(o),"#2f5f8f",null,"pazarlık")}ciz(SOZ[sabir]||SOZ[0])}}},"#2f5f8f");
  ciz("Merhaba! Çiplerinizi büyük miktarda almak istiyoruz. Tabii uygun bir fiyata...");
 }
 const SK={rook:{...KIM.baskan,h:"BaskanRook",tik:1},emre:{id:"emre",ad:"Oyuncu Emre",h:"OyuncuEmre",yas:22,cins:"e"},viktor:{id:"novac",ad:"Viktor Hale",h:"ViktorNovacore",yas:52,kadro:"viktor",tik:1},
@@ -901,10 +901,10 @@ function maske(id){ses("damga");titre([80,50,120]);const a=AJ[id],evli=!!(S.ceo.
  goster(`<p class="et">Karşı istihbarat · ${S.yil}</p>${ajanSahne(a,a.maske,1)}<h2>Maske düştü</h2><p>${esc(a.ad)} ${esc(a.soy)} aslında ${rkAd(a.rk)}'ın ajanıymış.${evli?` Yıllardır ${esc(S.sirket.ad)}'ın sırlarını evinden taşıyormuş.`:""}</p>
  <div class="sec">${evli?`<button class="secb" data-a="bos"><b>Boşan ve teslim et</b><span>Kasanın %15'i mal paylaşımına gider · rakip zayıflar</span></button>`:`<button class="secb" data-a="tes"><b>Polise teslim et</b><span>İtibar +6 · rakip zayıflar</span></button>`}
  <button class="secb" data-a="cift"><b>Çift ajan yap</b><span>%${Math.round(sans*100)} başarı · rakipten bilgi çalarsın, başaramazsan kaçar</span></button></div>`,
- {bos:()=>{const o=anlik();pa(-Math.max(0,S.para*.15));itb(2);rk(-.6,a.rk);S.aile.forEach(k=>k.sad-=8);ajanBitir(id,"Teslim edildi",true);sonuc("Boşandın",`${a.ad} gözaltına alındı. Mahkeme mal paylaşımına karar verdi.`,fark(o),"#c8102e")},
-  tes:()=>{const o=anlik();itb(6);rk(-.5,a.rk);ajanBitir(id,"Teslim edildi",false);sonuc("Teslim edildi",`${a.ad} gözaltına alındı. Basın seni kahraman ilan etti.`,fark(o),"#c8102e")},
-  cift:()=>{const o=anlik();if(R()<sans){S.tech+=1.2;rk(-.8,a.rk);S.ajan={...(S.ajan||{id}),durum:"cift"};S.dosya.push({id,kod:a.kod,rk:a.rk,yil:S.yil,sonuc:"Çift ajan oldu"});S.flag.cift=1;hb(`${a.kod} artık senin için çalışıyor.`);kontrol();sonuc("Çift ajan",`${a.ad} artık senin için çalışıyor. ${rkAd(a.rk)}'ın sırları masanda.`,fark(o),"#2d7f6e")}
-   else{itb(-8);rk(1,a.rk);ajanBitir(id,"Kaçtı",evli);sonuc("Kaçtı","Plan suya düştü. Ajan bir gece ülkeden kaçtı.",fark(o),"#c8102e")}}},"#c8102e");
+ {bos:()=>{const o=anlik();pa(-Math.max(0,S.para*.15));itb(2);rk(-.6,a.rk);S.aile.forEach(k=>k.sad-=8);ajanBitir(id,"Teslim edildi",true);sonuc("Boşandın",`${a.ad} gözaltına alındı. Mahkeme mal paylaşımına karar verdi.`,fark(o),"#c8102e",null,"ajan operasyonu")},
+  tes:()=>{const o=anlik();itb(6);rk(-.5,a.rk);ajanBitir(id,"Teslim edildi",false);sonuc("Teslim edildi",`${a.ad} gözaltına alındı. Basın seni kahraman ilan etti.`,fark(o),"#c8102e",null,"ajan operasyonu")},
+  cift:()=>{const o=anlik();if(R()<sans){S.tech+=1.2;rk(-.8,a.rk);S.ajan={...(S.ajan||{id}),durum:"cift"};S.dosya.push({id,kod:a.kod,rk:a.rk,yil:S.yil,sonuc:"Çift ajan oldu"});S.flag.cift=1;hb(`${a.kod} artık senin için çalışıyor.`);kontrol();sonuc("Çift ajan",`${a.ad} artık senin için çalışıyor. ${rkAd(a.rk)}'ın sırları masanda.`,fark(o),"#2d7f6e",null,"ajan operasyonu")}
+   else{itb(-8);rk(1,a.rk);ajanBitir(id,"Kaçtı",evli);sonuc("Kaçtı","Plan suya düştü. Ajan bir gece ülkeden kaçtı.",fark(o),"#c8102e",null,"ajan operasyonu")}}},"#c8102e");
 }
 function arsHtml(){
  return `<div style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:8px"><h3 style="margin:0">Yetenek ağacı</h3><span class="apb">${S.ap} araştırma puanı</span></div>
@@ -991,7 +991,7 @@ function arsAc(id){const n=ARS.find(x=>x.id===id);if(!n||ar(id)||S.ap<n.m||!arsO
  const h1=hesap();hb(`Yetenek ağacı: ${n.ad} açıldı.`);konfeti();kontrol();
  return{n,k0:h0.kar,k1:h1.kar,p0:h0.pay,p1:h1.pay,u0:h0.uretim,u1:h1.uretim,o}}
 function arsSonuc(r){const fk=(a,b,f)=>`<span>${a}</span><b>${f(r[b+"0"])}</b><span>→</span><b class="${r[b+"1"]>=r[b+"0"]?"ok2":"no2"}">${f(r[b+"1"])}</b>`;
- goster(`<p class="et">Yetenek ağacı</p><h2>${r.n.ad} açıldı!</h2><p>${r.n.a}.</p><div class="once">${fk("Yıllık kâr","k",fm)}${fk("Üretim","u",v=>v+" bin")}${fk("Pazar payı","p",v=>"%"+Math.round(v*100))}</div>${fark(r.o)}
+ goster(`<p class="et">Yetenek ağacı</p><h2>${r.n.ad} açıldı</h2><p>${r.n.a}.</p><div class="once">${fk("Yıllık kâr","k",fm)}${fk("Üretim","u",v=>v+" bin")}${fk("Pazar payı","p",v=>"%"+Math.round(v*100))}</div>${fark(r.o)}
  <p class="not">Bazı teknolojiler (kriz dayanıklılığı, tasarım indirimi, şans) etkisini olaylar ve tasarımlar sırasında gösterir.</p><div class="sec"><button class="ana" data-a="ok">Ağaca dön</button></div>`,{ok:()=>agacGoster("yetenek")},"#16a34a")}
 const DAL={uretim:"Üretim",tedarik:"Tedarik",urun:"Ürün",pazar:"Pazar"};
 const ORT=[
@@ -1281,10 +1281,10 @@ const ro=new ResizeObserver(()=>spark());ro.observe($("#panel"));
 function sira(f){Q.push(f);if(!acik)sonraki()}
 function sonraki(){const f=Q.shift();if(!f){$("#modal").hidden=true;acik=false;MA={};render();return}acik=true;f()}
 function goster(html,acts,renk){oyunDur();$("#mbox").className="";$("#mbox").style.setProperty("--kc",renk||"var(--cu)");$("#mbox").innerHTML=html;MA=acts;$("#modal").hidden=false;$("#mbox").scrollTop=0;const b=$("#mbox button:not(:disabled)");if(b&&!$("#mbox input"))b.focus()}
-function sonuc(baslik,metin,ekh,renk,k){const kv=/class="sncv kotu"/.test(ekh||""),iv=/class="sncv iyi"/.test(ekh||"");if(kv){ses("hata");titre([60,40,60])}else if(iv)ses("para");
+function sonuc(baslik,metin,ekh,renk,k,et){const etk=et||"seçimin";const kv=/class="sncv kotu"/.test(ekh||""),iv=/class="sncv iyi"/.test(ekh||"");if(kv){ses("hata");titre([60,40,60])}else if(iv)ses("para");
  const il=ilisLog();
- if(k){goster(diyalog({k,konus:!!k._tepki,soz:k._tepki,ust:`${S.yil} · seçimin: ${esc(baslik)}`,metin,govde:ekh||"",alt:`<div class="dlg-sec"><button class="ana dsec-ok" data-a="ok">Devam</button></div>`,kayit:il}),{ok:sonraki},renk);$("#mbox").classList.add("dlgk");return}
- goster(`<p class="et">${S.yil} · seçimin: ${esc(baslik)}</p>${ekh||""}<p class="snm">${esc(metin)}</p>${il?`<div class="ilog">${il}</div>`:""}<div class="sec"><button class="ana" data-a="ok">Devam</button></div>`,{ok:sonraki},renk)}
+ if(k){goster(diyalog({k,konus:!!k._tepki,soz:k._tepki,ust:`${S.yil} · ${etk}: ${esc(baslik)}`,metin,govde:ekh||"",alt:`<div class="dlg-sec"><button class="ana dsec-ok" data-a="ok">Devam</button></div>`,kayit:il}),{ok:sonraki},renk);$("#mbox").classList.add("dlgk");return}
+ goster(`<p class="et">${S.yil} · ${etk}: ${esc(baslik)}</p>${ekh||""}<p class="snm">${esc(metin)}</p>${il?`<div class="ilog">${il}</div>`:""}<div class="sec"><button class="ana" data-a="ok">Devam</button></div>`,{ok:sonraki},renk)}
 /* ilişkiler */
 const ILAD=v=>v>=40?"Dost":v>=15?"Sıcak":v>-15?"Nötr":v>-40?"Soğuk":"Düşman";
 function ilis(id,d){if(!d||!KADRO[id])return;S.il=S.il||{};if(S.tmp.karar){S.ilsb=S.ilsb||{};S.ilsb[id]={y:S.yil,t:S.tmp.karar}}const a=S.il[id]||0,b=Math.max(-100,Math.min(100,a+d));S.il[id]=b;(S.tmp.ilog=S.tmp.ilog||[]).push({id,a,b})}
@@ -1347,7 +1347,7 @@ function sihirbaz(){
   ileri:()=>{if(W.st<2){W.st++;sihirbaz()}else{W.gunluk=false;basla()}},
   inp:el=>{const m={"w-ad":"ad","w-soy":"soy","w-sir":"sir"}[el.id];if(m)W[m]=el.value}});
 }
-function yeni(){const go=gunlukOdul();if(go)setTimeout(()=>{toast(`<b>Günlük ödül:</b> +${go.j} jeton${go.seri>1?` · ${go.seri} gün üst üste!`:""}`);ses("para")},700);Q=[];S=null;W={st:0,ad:"",soy:"",cins:"e",yz:0,sir:"",renk:0,seg:"oyun",zr:"normal",oz:iki(),bas:"garaj",gunluk:false};sira(sihirbaz)}
+function yeni(){const go=gunlukOdul();if(go)setTimeout(()=>{toast(`<b>Günlük ödül:</b> +${go.j} jeton${go.seri>1?` · ${go.seri} gün üst üste`:""}`);ses("para")},700);Q=[];S=null;W={st:0,ad:"",soy:"",cins:"e",yz:0,sir:"",renk:0,seg:"oyun",zr:"normal",oz:iki(),bas:"garaj",gunluk:false};sira(sihirbaz)}
 /* aile olayları */
 function esAra(){
  const c=S.ceo;
@@ -1359,13 +1359,13 @@ function esAra(){
  goster(`<p class="et">Aile</p><h2>Seninle tanışmak isteyenler</h2><div class="sec">${ad.map((a,i)=>`<div class="aday"><div class="ust1">${yuz(a,56)}<div><b>${esc(a.ad)} · ${a.yas} yaş</b><p class="not" style="margin:0">${ESOZ[a.oz].ad}: ${ESOZ[a.oz].a}</p>${a.ajanId?'<p class="ipucu">Geçmişi belirsiz · seninle zaten görüşüyor</p>':""}</div></div><button class="ana" data-a="ev" data-i="${i}" ${S.para<M(15)?"disabled":""}>Evlen · düğün ${M(15)}M</button></div>`).join("")}
   <button data-a="deg">Tercihimi değiştir</button><button data-a="iptal">Şimdi değil</button></div>`,
  {ev:el=>{const a=ad[+el.dataset.i],o=anlik();pa(-M(15));if(a.oz==="varlikli")pa(M(120));if(a.oz==="sosyal")itb(8);c.es=a;if(a.ajanId){S.ajan.durum="evli";S.ajan.ey=S.yil}{const n=ugum(c.id);if(n)n.es=a.ad}hb(`${tam()} ile ${a.ad} evlendi.`);konfeti();kontrol();
-   goster(`<p class="et">${S.yil}</p><h2>Düğün var!</h2><div class="cift">${yuz(c,72)}<svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.8-8 11-8 11z" fill="#ff5566"/></svg>${yuz(a,72)}</div><p style="text-align:center">${esc(c.ad)} ile ${esc(a.ad)} evlendi. Tüm şirket kutlamada.</p>${fark(o)}<div class="sec"><button class="ana" data-a="ok">Devam</button></div>`,{ok:sonraki},"#ff5566")},
+   goster(`<p class="et">${S.yil}</p><h2>Düğün var</h2><div class="cift">${yuz(c,72)}<svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.8-8 11-8 11z" fill="#ff5566"/></svg>${yuz(a,72)}</div><p style="text-align:center">${esc(c.ad)} ile ${esc(a.ad)} evlendi. Tüm şirket kutlamada.</p>${fark(o)}<div class="sec"><button class="ana" data-a="ok">Devam</button></div>`,{ok:sonraki},"#ff5566")},
   deg:()=>{c.tercih=null;esAra()},iptal:sonraki},"#ff5566");
 }
 function dogum(evlat){
  const cn=R()<.5?"k":"e",yas=evlat?2+Math.floor(R()*6):0;let ad=adVer(cn);
  const bebek={id:R().toString(36).slice(2,8),yas,cins:cn,ad};
- goster(`<p class="et">${S.yil} · Aile</p><h2>${evlat?"Ailene yeni bir çocuk katıldı":"Bebeğin oldu!"}</h2><div class="cift">${yuz(bebek,84,"konus")}</div>
+ goster(`<p class="et">${S.yil} · Aile</p><h2>${evlat?"Ailene yeni bir çocuk katıldı":"Bebeğin oldu"}</h2><div class="cift">${yuz(bebek,84,"konus")}</div>
   <p style="text-align:center">${evlat?`${yas} yaşında bir çocuğu evlat edindin.`:"Hanedana yeni bir üye katıldı."} Adını sen koy.</p>
   <div class="form" style="grid-template-columns:1fr auto;align-items:end"><label>Adı<input id="b-ad" maxlength="14" value="${esc(ad)}" autocomplete="off"></label><button data-a="rs">Başka bir ad</button></div>
   <div class="sec"><button class="ana" data-a="ok">Adını koy</button></div>`,
@@ -1390,7 +1390,7 @@ function tasarim(){
 function lansman(isa=0){
  const u=S.urun,ort=S.rakip.reduce((a,r)=>a+r.kal,0)/3,puan=cl(6+(kalite()-ort)*1.3+isa*.6,2,10);
  if(u.kon==="pre")itb(4);
- goster(`<p class="et">Lansman · ${S.yil}</p><h2>${esc(u.ad)} sahnede!</h2><div class="cift">${cip(u.ad,u.renk,170,"parla")}</div>
+ goster(`<p class="et">Lansman · ${S.yil}</p><h2>${esc(u.ad)} sahnede</h2><div class="cift">${cip(u.ad,u.renk,170,"parla")}</div>
   <p style="text-align:center">${esc(tam())} sahneye çıktı ve ${esc(u.ad)}'i tanıttı. Teknoloji basını inceleme puanını verdi: <b>${puan.toFixed(1)}/10</b>.</p>
   <div class="dl" style="justify-content:center"><span>Kalite ${kalite().toFixed(1)}</span><span>${KON[u.kon].ad}</span><span>${SEG[u.seg].ad}</span><span>Coşku ${"★".repeat(isa)}${"☆".repeat(3-isa)}</span><span>Lansman heyecanı · 1 yıl talep +%${Math.round((.1+isa*.12)*120)}</span></div>
   <div class="sec"><button class="ana" data-a="ok">Harika</button></div>`,{ok:sonraki},u.renk);
@@ -1412,7 +1412,7 @@ const ARCT={
 const TUSAD={l:"◀",r:"▶",u:"▲",d:"▼",f:"Ateş"};
 function arcade(o){
  S.sonMini=S.yil;const T=ARCT[o.tur],renk=o.renk||"#e48a48";
- const bitir=r=>{ARC.g=null;ARC.k={};oyunDur();const o0=anlik(),[b,t]=o.bitti(r);xpEkle(r.kazandi?40:r.oran>=.5?20:8);if(r.kazandi){ses("basari");konfeti()}sonuc(b,t,fark(o0),renk)};
+ const bitir=r=>{ARC.g=null;ARC.k={};oyunDur();const o0=anlik(),[b,t]=o.bitti(r);xpEkle(r.kazandi?40:r.oran>=.5?20:8);if(r.kazandi){ses("basari");konfeti()}sonuc(b,t,fark(o0),renk,null,"mini oyun")};
  goster(`<div class="arc"><p class="arc-et">Mini oyun · ${T.ad}</p><h2>${esc(o.baslik)}</h2><p class="arc-m">${esc(o.metin)}</p>
   <div class="arc-yuz">${(o.dusman||[]).slice(0,5).map(k=>yuz(k,40)).join("")}</div>
   <p class="arc-m arc-k">${T.kontrol}. ${o.sure} saniye</p>
@@ -1576,10 +1576,10 @@ const OL=[
 {id:"mn_burokrasi",c:"reg",w:3,kim:"lucas",soz:"Yeni pazar için ruhsat lazım. Ya kırk form doldurursun ya da duvarı yıkarız",b:"Ruhsat bürokrasisi",m:"Yeni bir ülkede satış için ruhsat gerekiyor.",s:[
  {r:{lucas:3},y:"Duvarı yık",i:"Mini oyun · bürokrasi duvarı",f:()=>{sira(arcBurokrasi);return "Kolları sıvadın."}},
  {y:"Sırada bekle",i:"Hiçbir şey olmaz",f:()=>"Dosyan sıraya girdi."}]},
-{id:"hatali",c:"ic",w:4,kim:"riza",soz:"Hattan çıkan son partide sorun var. Bazı çipler çatlak!",b:"Hatalı parti alarmı",m:"Kalite kontrolde çatlak çipler fark edildi. Piyasaya çıkmadan yakalamak lazım.",s:[
+{id:"hatali",c:"ic",w:4,kim:"riza",soz:"Hattan çıkan son partide sorun var. Bazı çipler çatlak.",b:"Hatalı parti alarmı",m:"Kalite kontrolde çatlak çipler fark edildi. Piyasaya çıkmadan yakalamak lazım.",s:[
  {r:{riza:8},y:"Kalite kontrole bizzat gir",i:"Mini oyun · başarırsan itibar ve talep artar",f:()=>{sira(kaliteKontrol);return "Önlüğünü giydin, hattın başına geçtin."}},
  {r:{riza:2},y:"Bütün partiyi imha et",i:"#25 · güvenli ama pahalı",f:()=>{pa(-M(25));return "Tüm parti imha edildi. Pahalı ama temiz."}}]},
-{id:"pazar",c:"tal",w:4,kim:"nermin",soz:"Büyük bir müşteri pazarlık masasına oturmak istiyor. Fiyatı sen belirle!",b:"Pazarlık masası",m:"Dev bir şirket 3 yıllık toplu alım için seninle pazarlık etmek istiyor.",s:[
+{id:"pazar",c:"tal",w:4,kim:"nermin",soz:"Büyük bir müşteri pazarlık masasına oturmak istiyor. Fiyatı sen belirle.",b:"Pazarlık masası",m:"Dev bir şirket 3 yıllık toplu alım için seninle pazarlık etmek istiyor.",s:[
  {r:{nermin:3},y:"Masaya otur",i:"Mini oyun · fiyatı sen belirle",f:()=>{sira(pazarlik);return "Ceketini düzelttin, toplantı odasına girdin."}},
  {y:"Satış ekibine bırak",i:"Standart anlaşma",f:()=>{ek("talep",1.1,2,"Toplu satış");ek("fiyat",.92,2,"Toplu indirim");return "Ekip standart bir anlaşma yaptı."}}]},
 {id:"tanis",c:"ic",w:5,gz:"Gizemli bir tanışma",k:()=>ajanUygun(),h:()=>{S.tmp.aj=ajanSec()},ajan:()=>AJ[S.tmp.aj],kim:"nermin",soz:()=>AJ[S.tmp.aj].soz,b:()=>`${AJ[S.tmp.aj].ad} ile tanıştın`,
@@ -1822,7 +1822,7 @@ function sizinti(iddia,ajanId){
  const suc=ajanId?ss.length-1:iddia&&R()<.6?ss.length-1:Math.floor(R()*ss.length);
  let tur=0;const log=[],sec=new Set();
  const temiz=i=>log.some(l=>l.c?!l.k.includes(i):l.k.includes(i));
- const bitis=(dogru,txt)=>{const o=anlik();if(dogru){itb(8);rk(-.4);S.flag.yak=1;hb(`Sızıntı kapandı: ${ss[suc].ad} yakalandı.`);konfeti()}else{itb(-10);rk(1);hb("Yanlış kişi suçlandı, gerçek sızdıran işine devam ediyor.")}if(dogru&&ajanId)sira(()=>maske(ajanId));sonuc(dogru?"Sızdıranı buldun":"Yanlış kişi",txt,fark(o))};
+ const bitis=(dogru,txt)=>{const o=anlik();if(dogru){itb(8);rk(-.4);S.flag.yak=1;hb(`Sızıntı kapandı: ${ss[suc].ad} yakalandı.`);konfeti()}else{itb(-10);rk(1);hb("Yanlış kişi suçlandı, gerçek sızdıran işine devam ediyor.")}if(dogru&&ajanId)sira(()=>maske(ajanId));sonuc(dogru?"Sızdıranı buldun":"Yanlış kişi",txt,fark(o),undefined,null,"soruşturma")};
  const ciz=()=>goster(`<p class="et">Mini oyun · sızıntı avı</p><h2>Sahte bilgiyle tuzak kur</h2>
  <p>Seçtiğin kişilere uydurma bir bilgi ver. Bilgi rakipte ortaya çıkarsa sızdıran o grupta demektir. En fazla 3 tuzak kurabilirsin, sonra birini suçla.</p>
  <p class="not" style="margin:0">İpucu: şüphelilerin yarısına bilgi ver. Her tuzak şüpheli sayısını yarıya indirir.</p>
@@ -1839,7 +1839,7 @@ function sizinti(iddia,ajanId){
 /* veraset */
 function veraset(zor,sebep){
  const fam=S.aile.filter(k=>k.yas>=21),ex=S.yon.filter(e=>e.yas<66),es=esik();
- if(!fam.length&&!ex.length){if(zor)return bitir("varis");return sonuc("Uygun aday yok","Koltuğa oturacak kimse yok.")}
+ if(!fam.length&&!ex.length){if(zor)return bitir("varis");return sonuc("Uygun aday yok","Koltuğa oturacak kimse yok.",undefined,undefined,null,"veraset")}
  const kart=(k,isEx)=>{const d=isEx?destekY(k):destek(k);return `<div class="aday"><div class="ust1">${yuz(k,52)}<div><b>${esc(k.ad)}${isEx?" "+esc(k.soy):""} · ${k.yas} yaş · ${isEx?k.rol:ROL[k.rol]}</b><p class="not" style="margin:0">Yetenek ${"●".repeat(k.yet)}${"○".repeat(5-k.yet)}${isEx?"":` · hazırlık %${Math.round(k.haz)}`} · kurul desteği <b style="color:${d>=es?"var(--ok)":"var(--red)"}">%${d}</b></p></div></div>
   <div class="tags">${k.oz.map(o=>`<span class="tag">${OZ[o].ad}: ${OZ[o].a}</span>`).join("")}${isEx?'<span class="tag dis">Aile dışı · soyadı değişir</span>':""}</div>
   <button class="ana" data-a="sec" data-id="${k.id}" data-ex="${isEx?1:0}">${esc(k.ad)} devralsın</button></div>`};
@@ -1847,10 +1847,10 @@ function veraset(zor,sebep){
  ${fam.length?`<p class="grup">Aile</p><div class="sec" style="margin-top:6px">${fam.map(k=>kart(k,0)).join("")}</div>`:""}
  <p class="grup">Yöneticiler</p><div class="sec" style="margin-top:6px">${ex.map(e=>kart(e,1)).join("")}</div>${zor?"":'<div class="sec"><button data-a="vaz">Vazgeç, koltukta kal</button></div>'}`,
  {vaz:sonraki,sec:el=>{const isEx=el.dataset.ex==="1",k=(isEx?S.yon:S.aile).find(x=>x.id===el.dataset.id),d=isEx?destekY(k):destek(k);
-  if(d>=es){devret(k,isEx);return sonuc(`${k.ad} yeni CEO`,`Kurul %${d} destekle onayladı.${isEx?" Şirket artık aile dışında.":" Diğer aile üyeleri biraz kırgın."}`)}
+  if(d>=es){devret(k,isEx);return sonuc(`${k.ad} yeni CEO`,`Kurul %${d} destekle onayladı.${isEx?" Şirket artık aile dışında.":" Diğer aile üyeleri biraz kırgın."}`,undefined,undefined,null,"veraset")}
   goster(`<p class="et">Yönetim kurulu</p><h2>Kurul ${esc(k.ad)}'ı onaylamıyor</h2><p>Destek sadece %${d}. Kurul dışarıdan profesyonel bir CEO getirmek istiyor.</p>
   <div class="sec"><button class="secb" data-a="zorla"><b>Zorla ata</b><span>İtibar −15 · hisse −%20 · herkes küser</span></button><button class="secb" data-a="geri"><b>Başka bir aday seç</b><span>Listeye geri dön</span></button><button class="secb" data-a="dis"><b>Dışarıdan CEO'yu kabul et</b><span>Şirketin kontrolünü kaybedersin, oyun biter</span></button></div>`,
-  {zorla:()=>{itb(-15);S.hisse*=.8;S.aile.forEach(x=>x.sad-=15);devret(k,isEx);sonuc(`${k.ad} yeni CEO`,"Kurula rağmen koltuğu aldı. Şirkette gerginlik var.")},geri:()=>veraset(zor,sebep),dis:()=>bitir("kurul")},"#c8102e")}});
+  {zorla:()=>{itb(-15);S.hisse*=.8;S.aile.forEach(x=>x.sad-=15);devret(k,isEx);sonuc(`${k.ad} yeni CEO`,"Kurula rağmen koltuğu aldı. Şirkette gerginlik var.",undefined,undefined,null,"veraset")},geri:()=>veraset(zor,sebep),dis:()=>bitir("kurul")},"#c8102e")}});
 }
 function devret(k,isEx){
  if(S.ajan&&S.ajan.durum==="evli")S.ajan.durum="gitti";
